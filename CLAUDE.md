@@ -13,3 +13,5 @@ GitHub Actions is turned off for this repo in its settings (since 2026-10-21, on
 - Run builds, tests and checks locally before pushing — nothing runs on GitHub's side.
 
 **This repo:** no GitHub Pages site is configured. If one is needed, set it up as "Deploy from a branch" as described above.
+
+**HARD RULE: Never use Git LFS or GitHub Actions in this repo, under any circumstances. See AGENTS-NO-LFS-NO-ACTIONS.md.**
