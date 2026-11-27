@@ -1,0 +1,4 @@
+# STRICT RULE FOR ALL AI AGENTS AND HUMANS (owner: Charith Perera)
+**NEVER use Git LFS in this repository, under ANY circumstances.** No `git lfs track`, no `filter=lfs` in .gitattributes, no LFS pointers, no `git lfs install/push/pull/fetch`. LFS costs real money (storage and bandwidth billing) and is FORBIDDEN on this account. Large files: keep every file under 100 MB, keep the repo under 1 GB, and put large or regenerable data in the project's cloud store (Box/OneDrive/Google Drive) or GitHub Releases, recorded in the storage ledger, never LFS.
+**NEVER use GitHub Actions.** Actions are disabled. Do not create or edit `.github/workflows/*`. Build locally; deploy GitHub Pages from a branch with an empty `.nojekyll`.
+If a task seems to need LFS or Actions: STOP and ask the owner. Breaking this rule is never acceptable.
