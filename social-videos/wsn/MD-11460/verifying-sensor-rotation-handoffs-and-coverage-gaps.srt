@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Why keep two sensors watching the same spot?
+
+2
+00:00:04,500 --> 00:00:10,500
+This spot needs two sensors watching it through separate routes.
+
+3
+00:00:10,500 --> 00:00:17,700
+Check that replacement sensors watch the required area before letting the working sensors sleep.
+
+4
+00:00:17,700 --> 00:00:24,300
+The app can still show an old report after sensors stop watching.
+
+5
+00:00:24,300 --> 00:00:31,200
+Check replacement sensors are watching the required area before letting working sensors sleep.
+
+6
+00:00:31,200 --> 00:00:35,200
+Read the full lesson on iotclass.org

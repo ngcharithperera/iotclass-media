@@ -1,0 +1,56 @@
+{
+ "id": "nursery-alert-persistence-and-delivery",
+ "module": "apps-connected-health",
+ "language": "en",
+ "title": "Fictional Nursery Alert Timing",
+ "description": "At baseline, the rule evaluates the processed reading. Averaging describes how the readings are processed. Persistence and delivery each have their own clock. The reading has fallen, but remains above the illustrated urgent threshold. Show the warning trend and continue monitoring. At exactly ten seconds below the threshold, the strict rule is still unmet. The table marks the boundary and the design takeaway specifies how to test it. Continued low readings can satisfy the rule at an eligible evaluation after the boundary. In this walkthrough, the urgent decision starts the phone-delivery clock. The example reading rises into the 82–95% band. Resolution still requires the configured recovery window and a recorded caregiver response.\n\nRead the chapter: https://iotclass.org/apps-connected-health/nursery-safety-reliability.html\nInteractive animation: https://iotclass.org/animations/nursery-alert-persistence-and-delivery.html",
+ "chapter_link": "https://iotclass.org/apps-connected-health/nursery-safety-reliability.html",
+ "animation_link": "https://iotclass.org/animations/nursery-alert-persistence-and-delivery.html",
+ "playlist": "IoT Class: apps-connected-health",
+ "thumbnail": "nursery-alert-persistence-and-delivery-16x9-thumb.png",
+ "source_ref": "MD-11249",
+ "platforms": {
+  "youtube": {
+   "file": "nursery-alert-persistence-and-delivery-16x9.mp4",
+   "captions": "nursery-alert-persistence-and-delivery-16x9.srt",
+   "title": "Fictional Nursery Alert Timing",
+   "description": "At baseline, the rule evaluates the processed reading. Averaging describes how the readings are processed. Persistence and delivery each have their own clock. The reading has fallen, but remains above the illustrated urgent threshold. Show the warning trend and continue monitoring. At exactly ten seconds below the threshold, the strict rule is still unmet. The table marks the boundary and the design takeaway specifies how to test it. Continued low readings can satisfy the rule at an eligible evaluation after the boundary. In this walkthrough, the urgent decision starts the phone-delivery clock. The example reading rises into the 82–95% band. Resolution still requires the configured recovery window and a recorded caregiver response.\n\nRead the chapter: https://iotclass.org/apps-connected-health/nursery-safety-reliability.html\nInteractive animation: https://iotclass.org/animations/nursery-alert-persistence-and-delivery.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AppsConnectedHealth"
+   ],
+   "playlist": "IoT Class: apps-connected-health",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "nursery-alert-persistence-and-delivery-9x16.mp4",
+   "captions": "nursery-alert-persistence-and-delivery-9x16.srt",
+   "title": "Fictional Nursery Alert Timing #Shorts",
+   "description": "At baseline, the rule evaluates the processed reading. Averaging describes how the readings are processed. Persistence and delivery each have their own clock. The reading has fallen, but remains above the illustrated urgent threshold. Show the warning trend and continue monitoring. At exactly ten seconds below the threshold, the strict rule is still unmet. The table marks the boundary and the design takeaway specifies how to test it. Continued low readings can satisfy the rule at an eligible evaluation after the boundary. In this walkthrough, the urgent decision starts the phone-delivery clock. The example reading rises into the 82–95% band. Resolution still requires the configured recovery window and a recorded caregiver response.\n\nRead the chapter: https://iotclass.org/apps-connected-health/nursery-safety-reliability.html\nInteractive animation: https://iotclass.org/animations/nursery-alert-persistence-and-delivery.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AppsConnectedHealth",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "nursery-alert-persistence-and-delivery-9x16.mp4",
+   "caption": "Fictional Nursery Alert Timing #IoT #InternetOfThings #IoTClass #AppsConnectedHealth https://iotclass.org/apps-connected-health/nursery-safety-reliability.html"
+  },
+  "instagram_reels": {
+   "file": "nursery-alert-persistence-and-delivery-9x16.mp4",
+   "caption": "Fictional Nursery Alert Timing\n\nAt baseline, the rule evaluates the processed reading. Averaging describes how the readings are processed. Persistence and delivery each have their own clock. The reading has fallen, but remains above the illustrated urgent threshold. Show the warning trend and continue monitoring. At exactly ten seconds below the threshold, the strict rule is still unmet. The table marks the boundary and the design takeaway specifies how to test it. Continued low readings can satisfy the rule at an eligible evaluation after the boundary. In this walkthrough, the urgent decision starts the phone-delivery clock. The example reading rises into the 82–95% band. Resolution still requires the configured recovery window and a recorded caregiver response.\n\n#IoT #InternetOfThings #IoTClass #AppsConnectedHealth\nChapter link: https://iotclass.org/apps-connected-health/nursery-safety-reliability.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

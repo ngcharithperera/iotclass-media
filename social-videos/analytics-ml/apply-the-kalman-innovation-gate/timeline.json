@@ -1,0 +1,36 @@
+{
+ "slug": "apply-the-kalman-innovation-gate",
+ "frames": [
+  {
+   "heading": "Apply the Kalman Innovation Gate",
+   "caption": "The filter estimates position along a line. The sensor measures that same position directly, so the predicted reading is the predicted position.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Apply the Kalman Innovation Gate",
+   "caption": "The innovation is the gap between the reading and what the filter expected the sensor to report.",
+   "start": 9,
+   "end": 17.45
+  },
+  {
+   "heading": "Apply the Kalman Innovation Gate",
+   "caption": "Squaring the gap and dividing by its expected variance lets the gate judge the disagreement in light of the uncertainty.",
+   "start": 17.45,
+   "end": 26.45
+  },
+  {
+   "heading": "Apply the Kalman Innovation Gate",
+   "caption": "This example quarantines the reading and publishes the prediction with its variance and a degraded status.",
+   "start": 26.45,
+   "end": 34.55
+  },
+  {
+   "heading": "Apply the Kalman Innovation Gate",
+   "caption": "Both attempts publish the same position and variance. The records show whether a reading failed the gate or never arrived.",
+   "start": 34.55,
+   "end": 43.55
+  }
+ ],
+ "title": "Apply the Kalman Innovation Gate"
+}

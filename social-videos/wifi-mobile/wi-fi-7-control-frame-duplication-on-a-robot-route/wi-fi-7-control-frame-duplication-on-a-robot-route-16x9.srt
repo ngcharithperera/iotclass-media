@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,050
+In the baseline, busy video traffic delays a control frame on 5 GHz.
+
+2
+00:00:07,050 --> 00:00:16,050
+With Multi-Link Operation, the controller in this example sends a copy of the selected control frame on each link.
+
+3
+00:00:16,050 --> 00:00:23,100
+When 6 GHz delivers first, it can mask the delay on 5 GHz.
+
+4
+00:00:23,100 --> 00:00:30,500
+In this example, the receiver discards the later duplicate after delivering the first copy.
+
+5
+00:00:30,500 --> 00:00:39,500
+If 6 GHz disappears while 5 GHz is busy, the control frame may still be late and the fallback needs testing.
+
+6
+00:00:39,500 --> 00:00:48,500
+Use the same workload with and without duplication on the real route and under faults to compare long delays, missed deadlines and undelivered control frames.

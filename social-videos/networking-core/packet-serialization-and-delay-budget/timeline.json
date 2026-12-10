@@ -1,0 +1,36 @@
+{
+ "slug": "packet-serialization-and-delay-budget",
+ "frames": [
+  {
+   "heading": "Packet Serialization and the Delay Budget",
+   "caption": "Count all the bits placed on the link, including any header bits.",
+   "start": 0,
+   "end": 6.699999999999999
+  },
+  {
+   "heading": "Packet Serialization and the Delay Budget",
+   "caption": "At 100 Mbps, putting the complete packet onto the link takes 8 µs.",
+   "start": 6.699999999999999,
+   "end": 13.75
+  },
+  {
+   "heading": "Packet Serialization and the Delay Budget",
+   "caption": "The faster link saves 7.2 µs of serialization for the same packet.",
+   "start": 13.75,
+   "end": 20.45
+  },
+  {
+   "heading": "Packet Serialization and the Delay Budget",
+   "caption": "The 100 m cable keeps the same propagation time when the link rate changes. Queueing is the largest component in this loaded-path example.",
+   "start": 20.45,
+   "end": 29.45
+  },
+  {
+   "heading": "Packet Serialization and the Delay Budget",
+   "caption": "A faster link may relieve queues. Measure the dominant delay and test the remedy under load.",
+   "start": 29.45,
+   "end": 37.55
+  }
+ ],
+ "title": "Packet Serialization and the Delay Budget"
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "rechecking-a-drone-tour-and-return-reserve",
+ "frames": [
+  {
+   "heading": "Rechecking a Drone Tour After a Slow Transfer",
+   "caption": "The proposed tour passes the launch time check with 20% held back.",
+   "start": 0,
+   "end": 6.699999999999999
+  },
+  {
+   "heading": "Rechecking a Drone Tour After a Slow Transfer",
+   "caption": "After each stop, the planner updates the battery state and estimates the return from the aircraft’s current position.",
+   "start": 6.699999999999999,
+   "end": 15.5
+  },
+  {
+   "heading": "Rechecking a Drone Tour After a Slow Transfer",
+   "caption": "A weak link can lengthen the transfer. The timeout ends this attempt, and the retry still counts against the remaining battery.",
+   "start": 15.5,
+   "end": 24.5
+  },
+  {
+   "heading": "Rechecking a Drone Tour After a Slow Transfer",
+   "caption": "The headwind extends the homeward flight at fixed airspeed. Returning from B still fits, while collecting at C and D before returning from D exceeds the remaining battery.",
+   "start": 24.5,
+   "end": 33.5
+  },
+  {
+   "heading": "Rechecking a Drone Tour After a Slow Transfer",
+   "caption": "The shorter route through C fits without a retry allowance. Adding that allowance uses more energy than remains, so the drone returns now and defers the missed stops.",
+   "start": 33.5,
+   "end": 42.5
+  },
+  {
+   "heading": "Rechecking a Drone Tour After a Slow Transfer",
+   "caption": "The aircraft returned safely. Recovery remains incomplete until the missing readings are accounted for.",
+   "start": 42.5,
+   "end": 49.9
+  }
+ ],
+ "title": "Rechecking a Drone Tour After a Slow Transfer"
+}

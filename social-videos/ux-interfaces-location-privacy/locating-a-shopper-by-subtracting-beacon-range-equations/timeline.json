@@ -1,0 +1,48 @@
+{
+ "slug": "locating-a-shopper-by-subtracting-beacon-range-equations",
+ "frames": [
+  {
+   "heading": "Start with known beacon locations",
+   "caption": "The beacon coordinates are known. The shopper’s coordinates are the unknowns.",
+   "start": 0,
+   "end": 6.35
+  },
+  {
+   "heading": "Draw the equal range at A",
+   "caption": "Every point on A’s circle is 5 m from A and fits its ideal range.",
+   "start": 6.35,
+   "end": 14.1
+  },
+  {
+   "heading": "Subtract A’s equation from B’s",
+   "caption": "B narrows the possibilities to the crossings. Subtracting A’s equation from B’s gives their shared x-coordinate.",
+   "start": 14.1,
+   "end": 22.2
+  },
+  {
+   "heading": "Subtract A’s equation from C’s",
+   "caption": "Subtracting A’s equation from C’s gives the y-coordinate. The resulting point lies on all three circles.",
+   "start": 22.2,
+   "end": 30.299999999999997
+  },
+  {
+   "heading": "Check the distance back to each anchor",
+   "caption": "Check the answer independently. Each beacon is 5 m from the marked point.",
+   "start": 30.299999999999997,
+   "end": 37.349999999999994
+  },
+  {
+   "heading": "Switch to inconsistent range measurements",
+   "caption": "Use one consistent set of ranges for the plot and equations. Here every radius is recomputed from the displayed approximate RSSI.",
+   "start": 37.349999999999994,
+   "end": 46.349999999999994
+  },
+  {
+   "heading": "Compare squared residuals with radial gaps",
+   "caption": "Equation subtraction gives an estimate inside all three circles. The equal squared residuals and the differing radial gaps describe different mismatches. Validate at known site points before reporting a room or confidence bound.",
+   "start": 46.349999999999994,
+   "end": 55.349999999999994
+  }
+ ],
+ "title": "Locating a Shopper by Subtracting Beacon Range Equations"
+}

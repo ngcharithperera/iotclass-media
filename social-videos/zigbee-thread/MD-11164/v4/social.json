@@ -1,0 +1,115 @@
+{
+ "slug": "locating-missing-zigbee-monitoring-reports",
+ "hook": "Do reports go missing when the machines get noisy?",
+ "beats": [
+  {
+   "text": "Compare the same report in the same area when machines are quiet and when they are noisy.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "monitoring report"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Quiet machines"
+     },
+     {
+      "icon": "document",
+      "label": "Noisy machines"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Check whether the report disappeared while travelling from one device to the next.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "radio-hop loss"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Report sent"
+     },
+     {
+      "icon": "cross",
+      "label": "Lost here?"
+     },
+     {
+      "icon": "device",
+      "label": "Next device"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Check whether the report reached the machine that needs it in time.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "controller"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Same report"
+     },
+     {
+      "icon": "device",
+      "label": "Machine reached"
+     },
+     {
+      "icon": "clock",
+      "label": "In time?"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Follow the same report to find where it goes missing or arrives late.",
+  "cites": [
+   2,
+   4
+  ],
+  "key_terms": [
+   "report"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html"
+ },
+ "meta": {
+  "title": "Where Do Missing Monitoring Reports Go?",
+  "description": "Compare reports during quiet and noisy machine operation. Follow the same report between devices and check whether it reaches the machine that needs it in time.",
+  "tags": [
+   "zigbee",
+   "monitoring",
+   "iot",
+   "troubleshooting",
+   "industrial",
+   "reports"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 3
+}

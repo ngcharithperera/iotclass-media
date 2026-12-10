@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can one night prove a sleep trend?
+
+2
+00:00:04,500 --> 00:00:11,100
+One night shows how often sleep labels match a laboratory sleep test.
+
+3
+00:00:11,100 --> 00:00:18,300
+Compare each week's average hours asleep using the band and repeated laboratory sleep tests.
+
+4
+00:00:18,300 --> 00:00:25,200
+Check whether the two methods show similar weekly changes across people and conditions.
+
+5
+00:00:25,200 --> 00:00:32,700
+Choose a sleep claim only when the study matches the decision you want to make.
+
+6
+00:00:32,700 --> 00:00:36,700
+Read the full lesson on iotclass.org

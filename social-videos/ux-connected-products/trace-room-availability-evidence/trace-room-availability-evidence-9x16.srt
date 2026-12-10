@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,400
+The sensor measures motion. The review starts with that observation and its capture time.
+
+2
+00:00:07,400 --> 00:00:15,150
+The gateway infers availability from motion and passes along the observation that supports its inference.
+
+3
+00:00:15,150 --> 00:00:24,150
+The broker is holding an inferred availability update. The dashboard still shows an earlier result with its own evidence.
+
+4
+00:00:24,150 --> 00:00:33,150
+The rule requests a change to the room indicator. A report from the indicator would show whether the command was applied.
+
+5
+00:00:33,150 --> 00:00:42,150
+During the outage, the display depends on the evidence it still has. Which actions can the device or gateway still perform locally?
+
+6
+00:00:42,150 --> 00:00:50,600
+An update delivered after reconnect can carry expired evidence. Without any usable evidence, the display reports Unknown.

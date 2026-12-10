@@ -1,0 +1,2 @@
+# Empty trailing columns are significant in source TSV manifests.
+social-videos/*.tsv whitespace=-blank-at-eol

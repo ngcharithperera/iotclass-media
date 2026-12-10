@@ -1,0 +1,48 @@
+{
+ "slug": "finding-the-first-failed-wifi-publish-stage",
+ "frames": [
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "The scanner hears the intended AP strongly and the sensor’s publish fails. Before stepping, decide what client evidence you need to locate the first failure.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "Check the actual sensor’s AP identity, association and authentication before looking at its address.",
+   "start": 9,
+   "end": 16.4
+  },
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "The client did not obtain a DHCP lease. The access point record shows that the client was assigned to the wrong virtual LAN (VLAN).",
+   "start": 16.4,
+   "end": 25.4
+  },
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "With attachment and local reachability confirmed, a failed upstream test shifts the investigation to the backhaul path.",
+   "start": 25.4,
+   "end": 33.849999999999994
+  },
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "The service is reachable and its log records a rejected publish. Inspect the application evidence.",
+   "start": 33.849999999999994,
+   "end": 41.599999999999994
+  },
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "The first recorded fault is a restart during transmit. Its cause is still open. Check installed power behavior and record the antenna and enclosure.",
+   "start": 41.599999999999994,
+   "end": 50.599999999999994
+  },
+  {
+   "heading": "Finding the First Failed Publish Check",
+   "caption": "Correct the VLAN mapping. Then verify lease acquisition and repeat the original publish before accepting recovery.",
+   "start": 50.599999999999994,
+   "end": 58.699999999999996
+  }
+ ],
+ "title": "Finding the First Failed Publish Check"
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "trace-commissioning-load-on-shared-routers",
+ "frames": [
+  {
+   "heading": "Trace Commissioning Load on Shared Routers",
+   "caption": "The normal payload profile is 40 bytes per node every five minutes. The payload describes the reading data. Other network traffic also uses the links.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Trace Commissioning Load on Shared Routers",
+   "caption": "Commissioning brings devices onto the network. When devices commission in the same window, their setup traffic can overlap.",
+   "start": 9,
+   "end": 17.8
+  },
+  {
+   "heading": "Trace Commissioning Load on Shared Routers",
+   "caption": "In this mesh example, several sources share part of the route. The router before a constrained link can become the place where messages wait.",
+   "start": 17.8,
+   "end": 26.8
+  },
+  {
+   "heading": "Trace Commissioning Load on Shared Routers",
+   "caption": "A queue grows while messages arrive faster than the link can forward them and there is room to hold them. Check both airtime and how many messages are waiting.",
+   "start": 26.8,
+   "end": 35.8
+  },
+  {
+   "heading": "Trace Commissioning Load on Shared Routers",
+   "caption": "Stagger the starts in the proposed trial and keep the test alarm the same. Compare peak router queue depth and the time from the alarm event to the operator’s result.",
+   "start": 35.8,
+   "end": 44.8
+  }
+ ],
+ "title": "Trace Commissioning Load on Shared Routers"
+}

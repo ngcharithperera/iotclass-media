@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,350
+The device changes from ON to OFF and publishes the update.
+
+2
+00:00:06,350 --> 00:00:14,100
+The broker stores the retained OFF message while both screens still show the earlier report.
+
+3
+00:00:14,100 --> 00:00:20,800
+Both clients can acknowledge receipt while their screen updates are still pending.
+
+4
+00:00:20,800 --> 00:00:29,250
+The app displays OFF. The dashboard keeps its old value visibly marked stale while processing is delayed.
+
+5
+00:00:29,250 --> 00:00:37,350
+Both clients sent PUBACK. Which screen shows the latest reported OFF, and how can you tell?
+
+6
+00:00:37,350 --> 00:00:46,350
+Only the app shows the latest OFF. The dashboard has acknowledged receipt and still marks its old display value stale.
+
+7
+00:00:46,350 --> 00:00:52,350
+The dashboard applies the update. Both screens now display OFF.

@@ -1,0 +1,106 @@
+{
+ "slug": "testing-cold-room-design-assumptions",
+ "hook": "Can one test prove every cold-room assumption?",
+ "beats": [
+  {
+   "text": "Test each belief about the cold room separately.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "assumption"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "One belief"
+     },
+     {
+      "icon": "magnifier",
+      "label": "One test"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Compare how warnings reach people: who hears, who can act, and who must respond?",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "alert path"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Who hears?"
+     },
+     {
+      "icon": "person",
+      "label": "Who acts?"
+     },
+     {
+      "icon": "person",
+      "label": "Who responds?"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Before letting people use it, name who will help when something goes wrong.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "support path"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Before use"
+     },
+     {
+      "icon": "person",
+      "label": "Who helps?"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Test each belief, and decide who will help before people start using the system.",
+  "cites": [
+   1,
+   4
+  ],
+  "key_terms": [
+   "assumption",
+   "support path"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/design-methodology/design-thinking-introduction.html"
+ },
+ "meta": {
+  "title": "Testing Cold-Room Design Assumptions",
+  "description": "Each cold-room design belief needs its own test. Compare who receives warnings and can act, then decide who will help when something goes wrong before people use the system.",
+  "tags": [
+   "iot",
+   "design",
+   "testing",
+   "coldroom",
+   "alerts",
+   "support"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear, practical question about whether one test can cover every design belief.",
+ "batch": 1
+}

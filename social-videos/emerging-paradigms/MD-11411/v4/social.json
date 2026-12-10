@@ -1,0 +1,118 @@
+{
+ "slug": "distinguish-link-relay-site-independence",
+ "hook": "Can two different routes fail at the same point?",
+ "beats": [
+  {
+   "text": "Different connections can still pass through the same middle device.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "same relay"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "route one"
+     },
+     {
+      "icon": "device",
+      "label": "same relay"
+     },
+     {
+      "icon": "device",
+      "label": "route two"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If that middle device fails, both routes stop, even when their connections differ.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "link-disjoint"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "route one"
+     },
+     {
+      "icon": "cross",
+      "label": "shared device fails"
+     },
+     {
+      "icon": "device",
+      "label": "route two"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Separate middle devices help, but one shared cause can still stop both routes.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "shared dependency"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "middle one"
+     },
+     {
+      "icon": "device",
+      "label": "middle two"
+     },
+     {
+      "icon": "warning",
+      "label": "shared cause"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A backup is safer when it avoids the same devices and causes of failure.",
+  "cites": [
+   3,
+   4
+  ],
+  "key_terms": [
+   "shared dependency"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html"
+ },
+ "meta": {
+  "title": "Why different routes can fail together",
+  "description": "Two routes may use different connections yet share a middle device or another cause of failure. See why a safer backup must avoid both.",
+  "tags": [
+   "networking",
+   "routes",
+   "backup",
+   "reliability",
+   "devices"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 3
+}

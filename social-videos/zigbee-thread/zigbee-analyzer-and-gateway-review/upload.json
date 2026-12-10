@@ -1,0 +1,56 @@
+{
+ "id": "zigbee-analyzer-and-gateway-review",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Comparing Zigbee Analyzer and Gateway Evidence",
+ "description": "Start with the room sensor’s intermittent report and mark the window you want to review. The analyzer records repeated attempts, a parent-path change and a device-health clue within the reviewed window. The gateway log records a support-visible gap. Establish a common review window before comparing it with the analyzer activity. The analyzer activity and gateway gap fall within the same review window for this endpoint. Name the owner, record the chosen retest and collect field context before changing the deployment record. Placement retest, parent-dependency review and continued observation remain options.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html\nInteractive animation: https://iotclass.org/animations/zigbee-analyzer-and-gateway-review.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html",
+ "animation_link": "https://iotclass.org/animations/zigbee-analyzer-and-gateway-review.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "zigbee-analyzer-and-gateway-review-16x9-thumb.png",
+ "source_ref": "MD-11167",
+ "platforms": {
+  "youtube": {
+   "file": "zigbee-analyzer-and-gateway-review-16x9.mp4",
+   "captions": "zigbee-analyzer-and-gateway-review-16x9.srt",
+   "title": "Comparing Zigbee Analyzer and Gateway Evidence",
+   "description": "Start with the room sensor’s intermittent report and mark the window you want to review. The analyzer records repeated attempts, a parent-path change and a device-health clue within the reviewed window. The gateway log records a support-visible gap. Establish a common review window before comparing it with the analyzer activity. The analyzer activity and gateway gap fall within the same review window for this endpoint. Name the owner, record the chosen retest and collect field context before changing the deployment record. Placement retest, parent-dependency review and continued observation remain options.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html\nInteractive animation: https://iotclass.org/animations/zigbee-analyzer-and-gateway-review.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "zigbee-analyzer-and-gateway-review-9x16.mp4",
+   "captions": "zigbee-analyzer-and-gateway-review-9x16.srt",
+   "title": "Comparing Zigbee Analyzer and Gateway Evidence #Shorts",
+   "description": "Start with the room sensor’s intermittent report and mark the window you want to review. The analyzer records repeated attempts, a parent-path change and a device-health clue within the reviewed window. The gateway log records a support-visible gap. Establish a common review window before comparing it with the analyzer activity. The analyzer activity and gateway gap fall within the same review window for this endpoint. Name the owner, record the chosen retest and collect field context before changing the deployment record. Placement retest, parent-dependency review and continued observation remain options.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html\nInteractive animation: https://iotclass.org/animations/zigbee-analyzer-and-gateway-review.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "zigbee-analyzer-and-gateway-review-9x16.mp4",
+   "caption": "Comparing Zigbee Analyzer and Gateway Evidence #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html"
+  },
+  "instagram_reels": {
+   "file": "zigbee-analyzer-and-gateway-review-9x16.mp4",
+   "caption": "Comparing Zigbee Analyzer and Gateway Evidence\n\nStart with the room sensor’s intermittent report and mark the window you want to review. The analyzer records repeated attempts, a parent-path change and a device-health clue within the reviewed window. The gateway log records a support-visible gap. Establish a common review window before comparing it with the analyzer activity. The analyzer activity and gateway gap fall within the same review window for this endpoint. Name the owner, record the chosen retest and collect field context before changing the deployment record. Placement retest, parent-dependency review and continued observation remain options.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

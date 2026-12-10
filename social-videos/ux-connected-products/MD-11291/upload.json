@@ -1,0 +1,26 @@
+{
+ "id": "MD-11291",
+ "slug": "compare-bench-and-field-update-readiness",
+ "title": "Is Your Device Ready for an Update?",
+ "description": "A charger test is only a start. Check the device's actual power, wait for important use to end, and check the update's result.\n\nFull lesson: https://iotclass.org/ux-connected-products/power-source-boundaries.html",
+ "tags": [
+  "iot",
+  "devices",
+  "updates",
+  "power",
+  "battery",
+  "readiness"
+ ],
+ "chapter_link": "https://iotclass.org/ux-connected-products/power-source-boundaries.html",
+ "playlist": "IoT Class: Ux Connected Products",
+ "language": "en",
+ "files": {
+  "landscape": "compare-bench-and-field-update-readiness-16x9.mp4",
+  "9x16": "compare-bench-and-field-update-readiness-9x16.mp4",
+  "captions": "compare-bench-and-field-update-readiness.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1
+}

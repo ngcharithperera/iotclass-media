@@ -1,0 +1,56 @@
+{
+ "id": "labelling-windows-across-a-movement-change",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Labelling Windows Across a Movement Change",
+ "description": "The phone records 500 samples per axis at 50 Hz, grouped into five two-second windows. The bus starts moving halfway through window three, so this window contains both states. The windows wholly before the change are stationary. Those wholly after the change are vehicle. Mark the mixed window as a transition or exclude it under a written rule. The recorded samples stay in place. Labelling the whole segment vehicle assigns the later state to earlier stillness.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html\nInteractive animation: https://iotclass.org/animations/labelling-windows-across-a-movement-change.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html",
+ "animation_link": "https://iotclass.org/animations/labelling-windows-across-a-movement-change.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "labelling-windows-across-a-movement-change-16x9-thumb.png",
+ "source_ref": "MD-11242",
+ "platforms": {
+  "youtube": {
+   "file": "labelling-windows-across-a-movement-change-16x9.mp4",
+   "captions": "labelling-windows-across-a-movement-change-16x9.srt",
+   "title": "Labelling Windows Across a Movement Change",
+   "description": "The phone records 500 samples per axis at 50 Hz, grouped into five two-second windows. The bus starts moving halfway through window three, so this window contains both states. The windows wholly before the change are stationary. Those wholly after the change are vehicle. Mark the mixed window as a transition or exclude it under a written rule. The recorded samples stay in place. Labelling the whole segment vehicle assigns the later state to earlier stillness.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html\nInteractive animation: https://iotclass.org/animations/labelling-windows-across-a-movement-change.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "labelling-windows-across-a-movement-change-9x16.mp4",
+   "captions": "labelling-windows-across-a-movement-change-9x16.srt",
+   "title": "Labelling Windows Across a Movement Change #Shorts",
+   "description": "The phone records 500 samples per axis at 50 Hz, grouped into five two-second windows. The bus starts moving halfway through window three, so this window contains both states. The windows wholly before the change are stationary. Those wholly after the change are vehicle. Mark the mixed window as a transition or exclude it under a written rule. The recorded samples stay in place. Labelling the whole segment vehicle assigns the later state to earlier stillness.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html\nInteractive animation: https://iotclass.org/animations/labelling-windows-across-a-movement-change.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "labelling-windows-across-a-movement-change-9x16.mp4",
+   "caption": "Labelling Windows Across a Movement Change #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html"
+  },
+  "instagram_reels": {
+   "file": "labelling-windows-across-a-movement-change-9x16.mp4",
+   "caption": "Labelling Windows Across a Movement Change\n\nThe phone records 500 samples per axis at 50 Hz, grouped into five two-second windows. The bus starts moving halfway through window three, so this window contains both states. The windows wholly before the change are stationary. Those wholly after the change are vehicle. Mark the mixed window as a transition or exclude it under a written rule. The recorded samples stay in place. Labelling the whole segment vehicle assigns the later state to earlier stillness.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "locating-missing-zigbee-monitoring-reports",
+ "frames": [
+  {
+   "heading": "Compare the same report in the same zone",
+   "caption": "Compare the same required monitoring report in the same zone during quiet operation and during the noisy process.",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "Locate the busy-shift symptom",
+   "caption": "The depicted quiet run gives a comparison. Trace the busy-shift symptom through the delivery and service checkpoints to locate it.",
+   "start": 8.8,
+   "end": 17.8
+  },
+  {
+   "heading": "Inspect the receiving hop",
+   "caption": "Investigate radio-hop loss",
+   "start": 17.8,
+   "end": 21.8
+  },
+  {
+   "heading": "Inspect interpretation and controller timing",
+   "caption": "Match the same report across the gateway and controller. Compare its arrival with the monitoring requirement and check whether the gateway interpreted it as intended.",
+   "start": 21.8,
+   "end": 30.8
+  },
+  {
+   "heading": "Scope a service finding and release decision",
+   "caption": "Verify that a service outage affected the monitored path before assigning it as the cause. Record the evidence-backed decision for the tested zone and process.",
+   "start": 30.8,
+   "end": 39.8
+  }
+ ],
+ "title": "Locating Missing Zigbee Monitoring Reports"
+}

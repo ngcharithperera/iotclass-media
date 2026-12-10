@@ -1,0 +1,114 @@
+{
+ "slug": "predict-forwarding-after-dsdv-link-break",
+ "hook": "What happens when D's path to G breaks?",
+ "beats": [
+  {
+   "text": "A test message travels from D through F and E to G.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "application probe"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "D"
+     },
+     {
+      "icon": "device",
+      "label": "F and E"
+     },
+     {
+      "icon": "device",
+      "label": "G"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "F knows the path is broken, but D still sends a message to F.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "packet"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "D"
+     },
+     {
+      "icon": "device",
+      "label": "F"
+     },
+     {
+      "icon": "cross",
+      "label": "Stops here"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Once D gets the news, it stops sending messages for G to F.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "update"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "D"
+     },
+     {
+      "icon": "device",
+      "label": "F"
+     },
+     {
+      "icon": "cross",
+      "label": "Stops sending"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A device may use a broken path until news of the break reaches it.",
+  "cites": [
+   2,
+   3,
+   4
+  ],
+  "key_terms": [
+   "update"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html"
+ },
+ "meta": {
+  "title": "What happens when D's path to G breaks?",
+  "description": "Follow a message from D as a broken path is discovered and the news reaches D.",
+  "tags": [
+   "wireless",
+   "networks",
+   "routing",
+   "dsdv",
+   "link failure"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It asks a clear question, though the letter labels make it feel a little abstract.",
+ "batch": 2
+}

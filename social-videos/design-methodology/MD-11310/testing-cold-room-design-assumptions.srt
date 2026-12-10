@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can one test prove every cold-room assumption?
+
+2
+00:00:04,500 --> 00:00:09,900
+Test each belief about the cold room separately.
+
+3
+00:00:09,900 --> 00:00:17,100
+Compare how warnings reach people: who hears, who can act, and who must respond?
+
+4
+00:00:17,100 --> 00:00:24,000
+Before letting people use it, name who will help when something goes wrong.
+
+5
+00:00:24,000 --> 00:00:31,200
+Test each belief, and decide who will help before people start using the system.
+
+6
+00:00:31,200 --> 00:00:35,200
+Read the full lesson on iotclass.org

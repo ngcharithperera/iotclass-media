@@ -1,0 +1,56 @@
+{
+ "id": "checking-an-lldp-switch-port-mismatch",
+ "module": "networking-core",
+ "language": "en",
+ "title": "Checking an LLDP Switch-Port Mismatch",
+ "description": "The cable map records the switch and port where the gateway is expected to connect. The gateway can read the switch identity and sending port from the switch's LLDP advertisement. The cable has moved. Read a fresh advertisement to check where it now ends. The switch identity still matches the plan. The advertised port shows where the gateway is now connected. LLDP identifies the neighboring switch port. Check application health separately by testing whether the gateway's data reaches the application.\n\nRead the chapter: https://iotclass.org/networking-core/wired-comm-fundamentals.html\nInteractive animation: https://iotclass.org/animations/checking-an-lldp-switch-port-mismatch.html",
+ "chapter_link": "https://iotclass.org/networking-core/wired-comm-fundamentals.html",
+ "animation_link": "https://iotclass.org/animations/checking-an-lldp-switch-port-mismatch.html",
+ "playlist": "IoT Class: networking-core",
+ "thumbnail": "checking-an-lldp-switch-port-mismatch-16x9-thumb.png",
+ "source_ref": "MD-11123",
+ "platforms": {
+  "youtube": {
+   "file": "checking-an-lldp-switch-port-mismatch-16x9.mp4",
+   "captions": "checking-an-lldp-switch-port-mismatch-16x9.srt",
+   "title": "Checking an LLDP Switch-Port Mismatch",
+   "description": "The cable map records the switch and port where the gateway is expected to connect. The gateway can read the switch identity and sending port from the switch's LLDP advertisement. The cable has moved. Read a fresh advertisement to check where it now ends. The switch identity still matches the plan. The advertised port shows where the gateway is now connected. LLDP identifies the neighboring switch port. Check application health separately by testing whether the gateway's data reaches the application.\n\nRead the chapter: https://iotclass.org/networking-core/wired-comm-fundamentals.html\nInteractive animation: https://iotclass.org/animations/checking-an-lldp-switch-port-mismatch.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore"
+   ],
+   "playlist": "IoT Class: networking-core",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "checking-an-lldp-switch-port-mismatch-9x16.mp4",
+   "captions": "checking-an-lldp-switch-port-mismatch-9x16.srt",
+   "title": "Checking an LLDP Switch-Port Mismatch #Shorts",
+   "description": "The cable map records the switch and port where the gateway is expected to connect. The gateway can read the switch identity and sending port from the switch's LLDP advertisement. The cable has moved. Read a fresh advertisement to check where it now ends. The switch identity still matches the plan. The advertised port shows where the gateway is now connected. LLDP identifies the neighboring switch port. Check application health separately by testing whether the gateway's data reaches the application.\n\nRead the chapter: https://iotclass.org/networking-core/wired-comm-fundamentals.html\nInteractive animation: https://iotclass.org/animations/checking-an-lldp-switch-port-mismatch.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "checking-an-lldp-switch-port-mismatch-9x16.mp4",
+   "caption": "Checking an LLDP Switch-Port Mismatch #IoT #InternetOfThings #IoTClass #NetworkingCore https://iotclass.org/networking-core/wired-comm-fundamentals.html"
+  },
+  "instagram_reels": {
+   "file": "checking-an-lldp-switch-port-mismatch-9x16.mp4",
+   "caption": "Checking an LLDP Switch-Port Mismatch\n\nThe cable map records the switch and port where the gateway is expected to connect. The gateway can read the switch identity and sending port from the switch's LLDP advertisement. The cable has moved. Read a fresh advertisement to check where it now ends. The switch identity still matches the plan. The advertised port shows where the gateway is now connected. LLDP identifies the neighboring switch port. Check application health separately by testing whether the gateway's data reaches the application.\n\n#IoT #InternetOfThings #IoTClass #NetworkingCore\nChapter link: https://iotclass.org/networking-core/wired-comm-fundamentals.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

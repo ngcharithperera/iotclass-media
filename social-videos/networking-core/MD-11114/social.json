@@ -1,0 +1,100 @@
+{
+ "slug": "packet-serialization-and-delay-budget",
+ "hook": "Did you count the delivery details sent with your message?",
+ "beats": [
+  {
+   "text": "Count the whole message, including the extra delivery details sent with it.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "header bits"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Message"
+     },
+     {
+      "icon": "packet",
+      "label": "Delivery details"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "A faster connection takes less time to put the same message onto the wire.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "serialization"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Same message"
+     },
+     {
+      "icon": "clock",
+      "label": "Less sending time"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "In this busy example, waiting to be sent causes the biggest delay.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "Queueing"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Waiting messages"
+     },
+     {
+      "icon": "clock",
+      "label": "Biggest delay"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Find the biggest cause of delay, then test your fix while the connection is busy.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "delay"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/networking-core/network-lab-calculations-experiments.html"
+ },
+ "meta": {
+  "title": "Why a Faster Connection May Still Leave You Waiting",
+  "description": "Count the whole message, see what a faster connection changes, and learn why waiting can dominate delivery time. Measure the biggest delay before choosing a fix.",
+  "tags": [
+   "networking",
+   "iot",
+   "latency",
+   "packets",
+   "bandwidth",
+   "learning"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear, relatable question about message delivery, though it is more intriguing than urgent.",
+ "batch": 1
+}

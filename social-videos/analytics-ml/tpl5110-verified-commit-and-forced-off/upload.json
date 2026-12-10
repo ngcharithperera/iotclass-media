@@ -1,0 +1,56 @@
+{
+ "id": "tpl5110-verified-commit-and-forced-off",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "TPL5110 Wake, Verified Commit and Power Cutoff",
+ "description": "With the load disconnected, account for the timer, switch leakage and any intentionally retained domain. DRV low powers the load. The MCU starts from reset and rebuilds the state it needs without retained RAM. Keep DONE low until required work survives switched-rail removal and outputs are safe. Bound retries and record failed delivery. A clean DONE rising edge causes normal power removal. A hang produces no DONE edge. In repeating timer mode, missing DONE leads to forced-off. DRV goes high before the load rail falls, about 50 ms before the next scheduled wake. Allow time for legitimate cold boot, sensing and retries. When the application requires an earlier safe response, design and verify an independent watchdog action. Record wake-to-DONE and wake-to-forced-off in the fault test.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html\nInteractive animation: https://iotclass.org/animations/tpl5110-verified-commit-and-forced-off.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html",
+ "animation_link": "https://iotclass.org/animations/tpl5110-verified-commit-and-forced-off.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "tpl5110-verified-commit-and-forced-off-16x9-thumb.png",
+ "source_ref": "MD-11227",
+ "platforms": {
+  "youtube": {
+   "file": "tpl5110-verified-commit-and-forced-off-16x9.mp4",
+   "captions": "tpl5110-verified-commit-and-forced-off-16x9.srt",
+   "title": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "description": "With the load disconnected, account for the timer, switch leakage and any intentionally retained domain. DRV low powers the load. The MCU starts from reset and rebuilds the state it needs without retained RAM. Keep DONE low until required work survives switched-rail removal and outputs are safe. Bound retries and record failed delivery. A clean DONE rising edge causes normal power removal. A hang produces no DONE edge. In repeating timer mode, missing DONE leads to forced-off. DRV goes high before the load rail falls, about 50 ms before the next scheduled wake. Allow time for legitimate cold boot, sensing and retries. When the application requires an earlier safe response, design and verify an independent watchdog action. Record wake-to-DONE and wake-to-forced-off in the fault test.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html\nInteractive animation: https://iotclass.org/animations/tpl5110-verified-commit-and-forced-off.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "tpl5110-verified-commit-and-forced-off-9x16.mp4",
+   "captions": "tpl5110-verified-commit-and-forced-off-9x16.srt",
+   "title": "TPL5110 Wake, Verified Commit and Power Cutoff #Shorts",
+   "description": "With the load disconnected, account for the timer, switch leakage and any intentionally retained domain. DRV low powers the load. The MCU starts from reset and rebuilds the state it needs without retained RAM. Keep DONE low until required work survives switched-rail removal and outputs are safe. Bound retries and record failed delivery. A clean DONE rising edge causes normal power removal. A hang produces no DONE edge. In repeating timer mode, missing DONE leads to forced-off. DRV goes high before the load rail falls, about 50 ms before the next scheduled wake. Allow time for legitimate cold boot, sensing and retries. When the application requires an earlier safe response, design and verify an independent watchdog action. Record wake-to-DONE and wake-to-forced-off in the fault test.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html\nInteractive animation: https://iotclass.org/animations/tpl5110-verified-commit-and-forced-off.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "tpl5110-verified-commit-and-forced-off-9x16.mp4",
+   "caption": "TPL5110 Wake, Verified Commit and Power Cutoff #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html"
+  },
+  "instagram_reels": {
+   "file": "tpl5110-verified-commit-and-forced-off-9x16.mp4",
+   "caption": "TPL5110 Wake, Verified Commit and Power Cutoff\n\nWith the load disconnected, account for the timer, switch leakage and any intentionally retained domain. DRV low powers the load. The MCU starts from reset and rebuilds the state it needs without retained RAM. Keep DONE low until required work survives switched-rail removal and outputs are safe. Bound retries and record failed delivery. A clean DONE rising edge causes normal power removal. A hang produces no DONE edge. In repeating timer mode, missing DONE leads to forced-off. DRV goes high before the load rail falls, about 50 ms before the next scheduled wake. Allow time for legitimate cold boot, sensing and retries. When the application requires an earlier safe response, design and verify an independent watchdog action. Record wake-to-DONE and wake-to-forced-off in the fault test.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

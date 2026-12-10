@@ -1,0 +1,56 @@
+{
+ "id": "babycam-export-import-check",
+ "module": "ux-interfaces-location-privacy",
+ "language": "en",
+ "title": "Checking a BabyCam Export in the Receiving App",
+ "description": "Start with what the receiving app must do and what the person is entitled to move. Check scope before export. Art. 20 portability covers eligible records. Derived sleep insights can be offered separately. The first package has a local capture time. The recipient needs the source offset to determine the recording instant. Check the clip and Celsius preference separately. The recording instant is still unresolved. The source offset tells the receiver how to interpret the same local clock reading. Compare the decoded UTC instant with the source reference, then check the clip and Celsius preference in each trial.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/privacy-user-consent-rights-design.html\nInteractive animation: https://iotclass.org/animations/babycam-export-import-check.html",
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/privacy-user-consent-rights-design.html",
+ "animation_link": "https://iotclass.org/animations/babycam-export-import-check.html",
+ "playlist": "IoT Class: ux-interfaces-location-privacy",
+ "thumbnail": "babycam-export-import-check-16x9-thumb.png",
+ "source_ref": "MD-11147",
+ "platforms": {
+  "youtube": {
+   "file": "babycam-export-import-check-16x9.mp4",
+   "captions": "babycam-export-import-check-16x9.srt",
+   "title": "Checking a BabyCam Export in the Receiving App",
+   "description": "Start with what the receiving app must do and what the person is entitled to move. Check scope before export. Art. 20 portability covers eligible records. Derived sleep insights can be offered separately. The first package has a local capture time. The recipient needs the source offset to determine the recording instant. Check the clip and Celsius preference separately. The recording instant is still unresolved. The source offset tells the receiver how to interpret the same local clock reading. Compare the decoded UTC instant with the source reference, then check the clip and Celsius preference in each trial.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/privacy-user-consent-rights-design.html\nInteractive animation: https://iotclass.org/animations/babycam-export-import-check.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy"
+   ],
+   "playlist": "IoT Class: ux-interfaces-location-privacy",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "babycam-export-import-check-9x16.mp4",
+   "captions": "babycam-export-import-check-9x16.srt",
+   "title": "Checking a BabyCam Export in the Receiving App #Shorts",
+   "description": "Start with what the receiving app must do and what the person is entitled to move. Check scope before export. Art. 20 portability covers eligible records. Derived sleep insights can be offered separately. The first package has a local capture time. The recipient needs the source offset to determine the recording instant. Check the clip and Celsius preference separately. The recording instant is still unresolved. The source offset tells the receiver how to interpret the same local clock reading. Compare the decoded UTC instant with the source reference, then check the clip and Celsius preference in each trial.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/privacy-user-consent-rights-design.html\nInteractive animation: https://iotclass.org/animations/babycam-export-import-check.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "babycam-export-import-check-9x16.mp4",
+   "caption": "Checking a BabyCam Export in the Receiving App #IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy https://iotclass.org/ux-interfaces-location-privacy/privacy-user-consent-rights-design.html"
+  },
+  "instagram_reels": {
+   "file": "babycam-export-import-check-9x16.mp4",
+   "caption": "Checking a BabyCam Export in the Receiving App\n\nStart with what the receiving app must do and what the person is entitled to move. Check scope before export. Art. 20 portability covers eligible records. Derived sleep insights can be offered separately. The first package has a local capture time. The recipient needs the source offset to determine the recording instant. Check the clip and Celsius preference separately. The recording instant is still unresolved. The source offset tells the receiver how to interpret the same local clock reading. Compare the decoded UTC instant with the source reference, then check the clip and Celsius preference in each trial.\n\n#IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy\nChapter link: https://iotclass.org/ux-interfaces-location-privacy/privacy-user-consent-rights-design.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

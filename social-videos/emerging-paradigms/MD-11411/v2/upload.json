@@ -1,0 +1,27 @@
+{
+ "id": "MD-11411",
+ "slug": "distinguish-link-relay-site-independence",
+ "title": "When different routes share one failure",
+ "description": "Two routes may use different links yet depend on the same relay. See why backups need separate failure checks and tests.\n\nFull lesson: https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html",
+ "tags": [
+  "networking",
+  "routing",
+  "wireless",
+  "reliability",
+  "backup",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html",
+ "playlist": "IoT Class: Emerging Paradigms",
+ "language": "en",
+ "files": {
+  "landscape": "distinguish-link-relay-site-independence-16x9.mp4",
+  "9x16": "distinguish-link-relay-site-independence-9x16.mp4",
+  "captions": "distinguish-link-relay-site-independence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

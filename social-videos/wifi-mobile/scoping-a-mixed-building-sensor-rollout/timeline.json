@@ -1,0 +1,42 @@
+{
+ "slug": "scoping-a-mixed-building-sensor-rollout",
+ "frames": [
+  {
+   "heading": "Scoping a Mixed Building Wi-Fi Rollout",
+   "caption": "The proposal puts every new building sensor on the Wi-Fi used by laptops.",
+   "start": 0,
+   "end": 7.05
+  },
+  {
+   "heading": "Scoping a Mixed Building Wi-Fi Rollout",
+   "caption": "Both device classes need installed coverage, delivery and policy evidence. Mains devices need commissioning and power-interruption recovery checks. Battery devices need energy evidence across sleep, normal operation, reconnect and support.",
+   "start": 7.05,
+   "end": 16.05
+  },
+  {
+   "heading": "Scoping a Mixed Building Wi-Fi Rollout",
+   "caption": "Repeat the bench test in the installed position with the same sensor, antenna, enclosure and traffic.",
+   "start": 16.05,
+   "end": 24.15
+  },
+  {
+   "heading": "Scoping a Mixed Building Wi-Fi Rollout",
+   "caption": "For the selected installation, record coverage, joining, network policy and power evidence.",
+   "start": 24.15,
+   "end": 30.849999999999998
+  },
+  {
+   "heading": "Scoping a Mixed Building Wi-Fi Rollout",
+   "caption": "Identify who handles replacement and faults, then record what happens during the corresponding site tests.",
+   "start": 30.849999999999998,
+   "end": 38.599999999999994
+  },
+  {
+   "heading": "Scoping a Mixed Building Wi-Fi Rollout",
+   "caption": "If the cabinet tests pass, limit approval to that recorded installation. Request separate evidence for the other planned installations and retest the selected one after an enclosure change.",
+   "start": 38.599999999999994,
+   "end": 47.599999999999994
+  }
+ ],
+ "title": "Scoping a Mixed Building Wi-Fi Rollout"
+}

@@ -1,0 +1,26 @@
+slug	id	module	failed_gate	detail
+locating-a-shopper-by-subtracting-beacon-range-equations	MD-11141	ux-interfaces-location-privacy	novice/grounding gate	a first-year student cannot understand: beat2: subtracting the distance rules.
+locating-missing-zigbee-monitoring-reports	MD-11164	zigbee-thread	diagram-order gate	visual order does not follow the sentence
+checking-whether-sensor-data-are-too-old-for-fusion	MD-11215	analytics-ml	diagram-order gate	visual order does not follow the sentence
+separate-coap-valve-response-evidence	MD-11261	coap	novice/grounding gate	a first-year student cannot understand: beat2: ACK; beat3: Token; takeaway: checks.
+permission-change-radio-observations-and-stored-history	MD-11278	privacy-compliance	novice/grounding gate	a first-year student cannot understand: beat1: without your name; beat2: sends wirelessly; beat3: journey service.
+closing-and-restarting-temporary-wi-fi-setup	MD-11377	wifi-mobile	novice/grounding gate	a first-year student cannot understand: beat3: proof; takeaway: permission.
+diagnose-and-repair-a-duplicate-address	MD-11116	networking-core	novice/grounding gate	a first-year student cannot understand: beat2: static; takeaway: static.
+classify-and-summarize-classroom-sound	MD-11336	sensor-applications	diagram-order gate	visual order does not follow the sentence
+choose-greedy-aerial-next-hop-and-find-void	MD-11426	emerging-paradigms	novice/grounding gate	a first-year student cannot understand: beat3: progress.
+flood-gauge-cycle-energy	MD-11101	cellular-iot	novice/grounding gate	a first-year student cannot understand: hook: wakes; beat1: event log; beat2: registration; beat3: radio activity.
+campus-robot-positioning-sensor-roles	MD-11139	ux-interfaces-location-privacy	diagram-order gate	visual order does not follow the sentence
+mobile-sensing-fusion-inputs	MD-11218	analytics-ml	diagram-order gate	visual order does not follow the sentence
+apply-the-kalman-innovation-gate	MD-11303	analytics-ml	novice/grounding gate	a first-year student cannot understand: beat3: expected uncertainty; takeaway: uncertainty.
+redundant-coverage-field-and-path-evidence	MD-11462	wsn	diagram-order gate	visual order does not follow the sentence
+missing-vendor-interface-contract-retest	MD-11125	testing-validation	novice/grounding gate	a first-year student cannot understand: beat1: interface.
+babycam-export-import-check	MD-11147	ux-interfaces-location-privacy	novice/grounding gate	a first-year student cannot understand: beat2: source offset.
+thread-routing-zigbee-gateway-mapping	MD-11157	zigbee-thread	novice/grounding gate	a first-year student cannot understand: beat2: networks; beat3: rewrites; takeaway: rewrite.
+raw-feature-stream-rates	MD-11204	analytics-ml	diagram-order gate	visual order does not follow the sentence
+audio-score-debounce-cooldown	MD-11237	analytics-ml	novice/grounding gate	a first-year student cannot understand: beat1: decision scores; beat2: cutoff.
+labelling-windows-across-a-movement-change	MD-11242	analytics-ml	novice/grounding gate	a first-year student cannot understand: beat3: transition; takeaway: label.
+approving-a-destination-market-tracker-profile	MD-11357	wifi-mobile	novice/grounding gate	a first-year student cannot understand: beat1: approved settings; beat2: local rules; beat3: Matching approved settings; takeaway: approved.
+scoping-a-mixed-building-sensor-rollout	MD-11365	wifi-mobile	diagram-order gate	visual order does not follow the sentence
+rechecking-a-drone-tour-and-return-reserve	MD-11412	emerging-paradigms	diagram-order gate	visual order does not follow the sentence
+comparing-verified-and-measured-boot	MD-11439	security-threats	novice/grounding gate	a first-year student cannot understand: beat2: measured boot; beat3: verified boot.
+verifying-actuator-state-after-command-retry	MD-11455	wifi-mobile	novice/grounding gate	a first-year student cannot understand: beat2: spots; beat3: log; takeaway: log.

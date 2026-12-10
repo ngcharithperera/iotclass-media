@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,100
+The dots show when decision scores are available. The event rule checks them in time order.
+
+2
+00:00:08,100 --> 00:00:15,850
+An above-threshold score starts the check. A score at or below the line resets it.
+
+3
+00:00:15,850 --> 00:00:23,950
+At the next qualifying decision score after the duration elapses, the device reports and starts cooldown.
+
+4
+00:00:23,950 --> 00:00:31,000
+Cooldown suppresses a repeat report even when the scores could otherwise pass debounce.
+
+5
+00:00:31,000 --> 00:00:40,000
+Cooldown expires with the score below threshold. A fresh run starts debounce, confirms another report and starts another cooldown.

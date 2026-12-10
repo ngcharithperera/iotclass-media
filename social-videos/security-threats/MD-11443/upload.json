@@ -1,0 +1,26 @@
+{
+ "id": "MD-11443",
+ "slug": "testing-independence-of-management-controls",
+ "title": "Testing Independence of Management Controls",
+ "description": "See why it matters who can change approval and role rules, and how separate administration can limit shared risk.\n\nFull lesson: https://iotclass.org/security-threats/security-overview-architecture.html",
+ "tags": [
+  "security",
+  "controls",
+  "management",
+  "approval",
+  "testing",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/security-threats/security-overview-architecture.html",
+ "playlist": "IoT Class: Security Threats",
+ "language": "en",
+ "files": {
+  "landscape": "testing-independence-of-management-controls-16x9.mp4",
+  "9x16": "testing-independence-of-management-controls-9x16.mp4",
+  "captions": "testing-independence-of-management-controls.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "shelly",
+ "hook_score": 3,
+ "batch": 2
+}

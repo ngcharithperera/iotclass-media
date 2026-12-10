@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,450
+Both sensors need to deliver an event to an IP service. The boundary devices do different jobs.
+
+2
+00:00:08,450 --> 00:00:17,450
+Both hops use the same radio family. The Thread hop carries IPv6 compressed and adapted for that radio link. The Zigbee interaction uses a non-IP model.
+
+3
+00:00:17,450 --> 00:00:26,450
+The Thread Border Router routes IPv6 onto the outside IP network. The endpoints handle the meaning of the report.
+
+4
+00:00:26,450 --> 00:00:35,450
+A typical Zigbee gateway interprets the Zigbee interaction and maps it into an exchange the IP-side service can use.
+
+5
+00:00:35,450 --> 00:00:44,450
+Trace what crosses each boundary to explain why the shared radio family does not tell you how the report reaches the service.

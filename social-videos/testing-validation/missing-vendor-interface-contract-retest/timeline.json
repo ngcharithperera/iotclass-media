@@ -1,0 +1,48 @@
+{
+ "slug": "missing-vendor-interface-contract-retest",
+ "frames": [
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "The other building systems depended on Vendor E's energy interface, which was missing when the team needed it.",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "Vendor E delivered later than promised. The energy integration took 16 weeks against an estimate of 4 weeks, a 12-week gap.",
+   "start": 8.8,
+   "end": 17.8
+  },
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "Agree on the interface the building code will use. The adapter translates between that contract and the vendor API when it arrives.",
+   "start": 17.8,
+   "end": 26.8
+  },
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "A mock stands in for the missing interface so the building-side code can be exercised while real vendor compatibility remains pending.",
+   "start": 26.8,
+   "end": 35.8
+  },
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "The mock passed against the agreed contract. The real API exposes a reply the adapter has to translate.",
+   "start": 35.8,
+   "end": 44.599999999999994
+  },
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "Reopen the plan, reserve integration and commissioning time, and correct the adapter against the pinned contract.",
+   "start": 44.599999999999994,
+   "end": 52.699999999999996
+  },
+  {
+   "heading": "Testing a Missing Vendor Interface",
+   "caption": "Release evidence becomes available only after the corrected real integration passes compatibility and commissioning checks.",
+   "start": 52.699999999999996,
+   "end": 60.449999999999996
+  }
+ ],
+ "title": "Testing a Missing Vendor Interface"
+}

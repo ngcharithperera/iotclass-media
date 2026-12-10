@@ -1,0 +1,42 @@
+{
+ "slug": "trace-sleeping-node-command-outcomes",
+ "frames": [
+  {
+   "heading": "Did the sleeping node apply the command?",
+   "caption": "The gateway regularly receives reports when the node is awake. The node can still be asleep when a configuration command is sent.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Did the sleeping node apply the command?",
+   "caption": "The sleeping node misses the downlink. The gateway has no acknowledgement for the command.",
+   "start": 9,
+   "end": 16.4
+  },
+  {
+   "heading": "Did the sleeping node apply the command?",
+   "caption": "An unchecked command can be applied after the decision window. A node that checks expiry can discard the late command.",
+   "start": 16.4,
+   "end": 25.4
+  },
+  {
+   "heading": "Did the sleeping node apply the command?",
+   "caption": "The node applied the command, but its acknowledgement was lost. The gateway cannot infer the outcome from silence.",
+   "start": 25.4,
+   "end": 34.2
+  },
+  {
+   "heading": "Did the sleeping node apply the command?",
+   "caption": "A retry can repeat application. In the guarded example, the node recognises the command and acknowledges its recorded outcome without applying it again.",
+   "start": 34.2,
+   "end": 43.2
+  },
+  {
+   "heading": "Did the sleeping node apply the command?",
+   "caption": "When the window closes or retries run out, use the configured safe fallback and keep the command outcome marked unconfirmed.",
+   "start": 43.2,
+   "end": 52.2
+  }
+ ],
+ "title": "Did the sleeping node apply the command?"
+}

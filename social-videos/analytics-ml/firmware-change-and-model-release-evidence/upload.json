@@ -1,0 +1,56 @@
+{
+ "id": "firmware-change-and-model-release-evidence",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Release Evidence After a Firmware Change",
+ "description": "The release record ties this motor decision to the evaluated input path and target-board measurements. Firmware can change sampling order or radio duty cycle while the model checksum stays the same. A change in sampling order can alter the feature window. Compare the candidate input path with the evaluated recipe. A different radio schedule can change contention. Measure the whole decision path with the changed workload on the target board. If input quality is too poor for the model decision, use the documented fallback and log what triggered it. The candidate needs review until its retest evidence is collected and evaluated. The release owner uses the record to see what the earlier approval covered.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-edge-deployment.html\nInteractive animation: https://iotclass.org/animations/firmware-change-and-model-release-evidence.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-edge-deployment.html",
+ "animation_link": "https://iotclass.org/animations/firmware-change-and-model-release-evidence.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "firmware-change-and-model-release-evidence-16x9-thumb.png",
+ "source_ref": "MD-11239",
+ "platforms": {
+  "youtube": {
+   "file": "firmware-change-and-model-release-evidence-16x9.mp4",
+   "captions": "firmware-change-and-model-release-evidence-16x9.srt",
+   "title": "Release Evidence After a Firmware Change",
+   "description": "The release record ties this motor decision to the evaluated input path and target-board measurements. Firmware can change sampling order or radio duty cycle while the model checksum stays the same. A change in sampling order can alter the feature window. Compare the candidate input path with the evaluated recipe. A different radio schedule can change contention. Measure the whole decision path with the changed workload on the target board. If input quality is too poor for the model decision, use the documented fallback and log what triggered it. The candidate needs review until its retest evidence is collected and evaluated. The release owner uses the record to see what the earlier approval covered.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-edge-deployment.html\nInteractive animation: https://iotclass.org/animations/firmware-change-and-model-release-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "firmware-change-and-model-release-evidence-9x16.mp4",
+   "captions": "firmware-change-and-model-release-evidence-9x16.srt",
+   "title": "Release Evidence After a Firmware Change #Shorts",
+   "description": "The release record ties this motor decision to the evaluated input path and target-board measurements. Firmware can change sampling order or radio duty cycle while the model checksum stays the same. A change in sampling order can alter the feature window. Compare the candidate input path with the evaluated recipe. A different radio schedule can change contention. Measure the whole decision path with the changed workload on the target board. If input quality is too poor for the model decision, use the documented fallback and log what triggered it. The candidate needs review until its retest evidence is collected and evaluated. The release owner uses the record to see what the earlier approval covered.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-edge-deployment.html\nInteractive animation: https://iotclass.org/animations/firmware-change-and-model-release-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "firmware-change-and-model-release-evidence-9x16.mp4",
+   "caption": "Release Evidence After a Firmware Change #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/modeling-edge-deployment.html"
+  },
+  "instagram_reels": {
+   "file": "firmware-change-and-model-release-evidence-9x16.mp4",
+   "caption": "Release Evidence After a Firmware Change\n\nThe release record ties this motor decision to the evaluated input path and target-board measurements. Firmware can change sampling order or radio duty cycle while the model checksum stays the same. A change in sampling order can alter the feature window. Compare the candidate input path with the evaluated recipe. A different radio schedule can change contention. Measure the whole decision path with the changed workload on the target board. If input quality is too poor for the model decision, use the documented fallback and log what triggered it. The candidate needs review until its retest evidence is collected and evaluated. The release owner uses the record to see what the earlier approval covered.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/modeling-edge-deployment.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

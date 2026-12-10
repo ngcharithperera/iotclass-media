@@ -1,0 +1,42 @@
+{
+ "slug": "trace-a-motor-vibration-reading-to-the-radio-payload",
+ "frames": [
+  {
+   "heading": "Trace Motor Vibration to the Radio Payload",
+   "caption": "Read all axes together Each IMU read adds one value to each of the six axis buffers. The sensor is read at 100 Hz.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Trace Motor Vibration to the Radio Payload",
+   "caption": "Fill a one-second window At 100 Hz, a full one-second window contains 100 readings per axis, or 600 scalar values. The aggregator waits for a full window.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Trace Motor Vibration to the Radio Payload",
+   "caption": "Calculate from the oldest complete window Root mean square (RMS) describes each axis signal’s magnitude across the window, which can help track vibration energy. Peak absolute acceleration helps reveal impacts on each accelerometer axis. Each gyroscope axis contributes RMS.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Trace Motor Vibration to the Radio Payload",
+   "caption": "Export and consume only the summarized window The summary has nine statistic values, plus timestamp and sample count in the dictionary. The code clears only the samples it consumed.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Trace Motor Vibration to the Radio Payload",
+   "caption": "Compare numerical-value byte counts At one window per second, 1200 B/s becomes 18 B/s, about a 67× reduction for numerical values under the example’s two-byte encoding. The serialized record needs its own byte budget.",
+   "start": 36,
+   "end": 45
+  },
+  {
+   "heading": "Trace Motor Vibration to the Radio Payload",
+   "caption": "Read the cloud’s available evidence The cloud receives summaries. This rise in accel_x_rms may flag a developing bearing fault. At the example’s 1 Hz cadence, the one-second window must fill before its summary is available.",
+   "start": 45,
+   "end": 54
+  }
+ ],
+ "title": "Trace Motor Vibration to the Radio Payload"
+}

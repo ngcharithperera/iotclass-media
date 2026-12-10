@@ -1,0 +1,107 @@
+{
+ "slug": "nursery-alert-persistence-and-delivery",
+ "hook": "Why does an alert need two clocks?",
+ "beats": [
+  {
+   "text": "One clock tracks how long readings stay low; another tracks how long the alert takes to arrive.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "Persistence",
+    "delivery"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Readings stay low"
+     },
+     {
+      "icon": "clock",
+      "label": "Alert travels"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "In this fictional example, exactly ten seconds below the set limit is still too soon to trigger.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "threshold"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Exactly ten seconds"
+     },
+     {
+      "icon": "alarm",
+      "label": "Still waiting"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Once a later check triggers the alert, measure how long it takes to reach the phone.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "phone-delivery clock"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "alarm",
+      "label": "Alert starts"
+     },
+     {
+      "icon": "clock",
+      "label": "Measure travel time"
+     },
+     {
+      "icon": "device",
+      "label": "Phone"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Measure waiting for low readings separately from the alert's journey to the phone.",
+  "cites": [
+   1,
+   4
+  ],
+  "key_terms": [
+   "Persistence",
+   "delivery"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/apps-connected-health/nursery-safety-reliability.html"
+ },
+ "meta": {
+  "title": "Why a fictional nursery alert needs two clocks",
+  "description": "A fictional nursery example separates waiting for readings to stay low from measuring an alert's journey to a phone. Exactly ten seconds does not satisfy this example's strict rule.",
+  "tags": [
+   "iot",
+   "nursery",
+   "sensors",
+   "alerts",
+   "timing",
+   "reliability"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The two-clock question is clear and intriguing, inviting people to learn what each clock measures.",
+ "batch": 1
+}

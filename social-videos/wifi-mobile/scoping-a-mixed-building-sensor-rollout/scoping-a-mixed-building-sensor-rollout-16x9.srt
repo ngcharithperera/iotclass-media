@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,050
+The proposal puts every new building sensor on the Wi-Fi used by laptops.
+
+2
+00:00:07,050 --> 00:00:16,050
+Both device classes need installed coverage, delivery and policy evidence. Mains devices need commissioning and power-interruption recovery checks. Battery devices need energy evidence across sleep, normal operation, reconnect and support.
+
+3
+00:00:16,050 --> 00:00:24,150
+Repeat the bench test in the installed position with the same sensor, antenna, enclosure and traffic.
+
+4
+00:00:24,150 --> 00:00:30,850
+For the selected installation, record coverage, joining, network policy and power evidence.
+
+5
+00:00:30,850 --> 00:00:38,600
+Identify who handles replacement and faults, then record what happens during the corresponding site tests.
+
+6
+00:00:38,600 --> 00:00:47,600
+If the cabinet tests pass, limit approval to that recorded installation. Request separate evidence for the other planned installations and retest the selected one after an enclosure change.

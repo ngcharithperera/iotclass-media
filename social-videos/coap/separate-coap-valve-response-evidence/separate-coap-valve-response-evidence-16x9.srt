@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,700
+The client records what it asked for before sending the Confirmable GET.
+
+2
+00:00:06,700 --> 00:00:14,450
+The ACK confirms that the request arrived. The client is still waiting for the result.
+
+3
+00:00:14,450 --> 00:00:22,900
+The peer and Token match the pending GET, even though the response uses a new Message ID.
+
+4
+00:00:22,900 --> 00:00:29,600
+The client acknowledges receipt of the response. Application validation is still pending.
+
+5
+00:00:29,600 --> 00:00:37,700
+Check the response code before decoding the payload. Readable error text belongs on the error path.
+
+6
+00:00:37,700 --> 00:00:46,700
+The measurement is 50 ms old at display, within the valve application's limit. The read reports a measured position.
+
+7
+00:00:46,700 --> 00:00:55,700
+The piggybacked result uses the request’s Message ID and Token. The separate response uses a new Message ID and retains the request’s Token.

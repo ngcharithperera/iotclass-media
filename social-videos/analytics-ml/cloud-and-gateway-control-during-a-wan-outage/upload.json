@@ -1,0 +1,56 @@
+{
+ "id": "cloud-and-gateway-control-during-a-wan-outage",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Cloud and Gateway Control During a WAN Outage",
+ "description": "The cold-store sensor reports 7.8 °C. Both designs must decide what to do about the same 5 °C limit. With the WAN up, the cloud rule can compare the reading with the limit and return a compressor command. The gateway can make the same threshold decision locally and send evidence separately for cloud analytics. During the outage, the next reading is still 7.8 °C, above the 5 °C limit. Which lane can deliver a compressor decision for this reading? The WAN outage blocks the cloud path. That design needs a safe fallback for this reading. The gateway issues a local decision and can buffer its evidence. When the WAN returns, replay delivers the buffered evidence. The compressor decision already happened locally.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-control-paths.html\nInteractive animation: https://iotclass.org/animations/cloud-and-gateway-control-during-a-wan-outage.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html",
+ "animation_link": "https://iotclass.org/animations/cloud-and-gateway-control-during-a-wan-outage.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "cloud-and-gateway-control-during-a-wan-outage-16x9-thumb.png",
+ "source_ref": "MD-11304",
+ "platforms": {
+  "youtube": {
+   "file": "cloud-and-gateway-control-during-a-wan-outage-16x9.mp4",
+   "captions": "cloud-and-gateway-control-during-a-wan-outage-16x9.srt",
+   "title": "Cloud and Gateway Control During a WAN Outage",
+   "description": "The cold-store sensor reports 7.8 °C. Both designs must decide what to do about the same 5 °C limit. With the WAN up, the cloud rule can compare the reading with the limit and return a compressor command. The gateway can make the same threshold decision locally and send evidence separately for cloud analytics. During the outage, the next reading is still 7.8 °C, above the 5 °C limit. Which lane can deliver a compressor decision for this reading? The WAN outage blocks the cloud path. That design needs a safe fallback for this reading. The gateway issues a local decision and can buffer its evidence. When the WAN returns, replay delivers the buffered evidence. The compressor decision already happened locally.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-control-paths.html\nInteractive animation: https://iotclass.org/animations/cloud-and-gateway-control-during-a-wan-outage.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "cloud-and-gateway-control-during-a-wan-outage-9x16.mp4",
+   "captions": "cloud-and-gateway-control-during-a-wan-outage-9x16.srt",
+   "title": "Cloud and Gateway Control During a WAN Outage #Shorts",
+   "description": "The cold-store sensor reports 7.8 °C. Both designs must decide what to do about the same 5 °C limit. With the WAN up, the cloud rule can compare the reading with the limit and return a compressor command. The gateway can make the same threshold decision locally and send evidence separately for cloud analytics. During the outage, the next reading is still 7.8 °C, above the 5 °C limit. Which lane can deliver a compressor decision for this reading? The WAN outage blocks the cloud path. That design needs a safe fallback for this reading. The gateway issues a local decision and can buffer its evidence. When the WAN returns, replay delivers the buffered evidence. The compressor decision already happened locally.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-control-paths.html\nInteractive animation: https://iotclass.org/animations/cloud-and-gateway-control-during-a-wan-outage.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "cloud-and-gateway-control-during-a-wan-outage-9x16.mp4",
+   "caption": "Cloud and Gateway Control During a WAN Outage #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+  },
+  "instagram_reels": {
+   "file": "cloud-and-gateway-control-during-a-wan-outage-9x16.mp4",
+   "caption": "Cloud and Gateway Control During a WAN Outage\n\nThe cold-store sensor reports 7.8 °C. Both designs must decide what to do about the same 5 °C limit. With the WAN up, the cloud rule can compare the reading with the limit and return a compressor command. The gateway can make the same threshold decision locally and send evidence separately for cloud analytics. During the outage, the next reading is still 7.8 °C, above the 5 °C limit. Which lane can deliver a compressor decision for this reading? The WAN outage blocks the cloud path. That design needs a safe fallback for this reading. The gateway issues a local decision and can buffer its evidence. When the WAN returns, replay delivers the buffered evidence. The compressor decision already happened locally.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

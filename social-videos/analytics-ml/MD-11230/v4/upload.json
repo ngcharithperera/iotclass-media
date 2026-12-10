@@ -1,0 +1,27 @@
+{
+ "id": "MD-11230",
+ "slug": "trace-a-motor-vibration-reading-to-the-radio-payload",
+ "title": "From Motor Vibration Readings to a Small Summary",
+ "description": "Follow a motor's motion readings from collection to a one-second summary. See how sending nine summary numbers replaces sending every individual reading.\n\nFull lesson: https://iotclass.org/analytics-ml/edge-acq-power-pipelines.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "vibration",
+  "motors",
+  "data",
+  "engineering"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-power-pipelines.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "trace-a-motor-vibration-reading-to-the-radio-payload-16x9.mp4",
+  "9x16": "trace-a-motor-vibration-reading-to-the-radio-payload-9x16.mp4",
+  "captions": "trace-a-motor-vibration-reading-to-the-radio-payload.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 3,
+ "batch": 2,
+ "version": "v4"
+}

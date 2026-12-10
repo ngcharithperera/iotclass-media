@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+The gateway regularly receives reports when the node is awake. The node can still be asleep when a configuration command is sent.
+
+2
+00:00:09,000 --> 00:00:16,400
+The sleeping node misses the downlink. The gateway has no acknowledgement for the command.
+
+3
+00:00:16,400 --> 00:00:25,400
+An unchecked command can be applied after the decision window. A node that checks expiry can discard the late command.
+
+4
+00:00:25,400 --> 00:00:34,200
+The node applied the command, but its acknowledgement was lost. The gateway cannot infer the outcome from silence.
+
+5
+00:00:34,200 --> 00:00:43,200
+A retry can repeat application. In the guarded example, the node recognises the command and acknowledges its recorded outcome without applying it again.
+
+6
+00:00:43,200 --> 00:00:52,200
+When the window closes or retries run out, use the configured safe fallback and keep the command outcome marked unconfirmed.

@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:09,000
+The scanner hears the intended AP strongly and the sensor’s publish fails. Before stepping, decide what client evidence you need to locate the first failure.
+
+2
+00:00:09,000 --> 00:00:16,400
+Check the actual sensor’s AP identity, association and authentication before looking at its address.
+
+3
+00:00:16,400 --> 00:00:25,400
+The client did not obtain a DHCP lease. The access point record shows that the client was assigned to the wrong virtual LAN (VLAN).
+
+4
+00:00:25,400 --> 00:00:33,850
+With attachment and local reachability confirmed, a failed upstream test shifts the investigation to the backhaul path.
+
+5
+00:00:33,850 --> 00:00:41,600
+The service is reachable and its log records a rejected publish. Inspect the application evidence.
+
+6
+00:00:41,600 --> 00:00:50,600
+The first recorded fault is a restart during transmit. Its cause is still open. Check installed power behavior and record the antenna and enclosure.
+
+7
+00:00:50,600 --> 00:00:58,700
+Correct the VLAN mapping. Then verify lease acquisition and repeat the original publish before accepting recovery.

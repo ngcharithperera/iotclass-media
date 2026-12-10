@@ -1,0 +1,123 @@
+{
+ "slug": "reviewing-resident-monitoring-changes",
+ "hook": "What makes a change worth checking in on?",
+ "beats": [
+  {
+   "text": "Start with her usual routine, so later observations have a personal reference.",
+   "cites": [
+    1,
+    2
+   ],
+   "key_terms": [
+    "baseline",
+    "daily activity",
+    "sleep"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "her routine"
+     },
+     {
+      "icon": "arrow-right",
+      "label": "personal reference"
+     },
+     {
+      "icon": "dashboard",
+      "label": "compare later"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Review changes together, then ask what the records can actually confirm.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "baseline step count",
+    "risk flags",
+    "check-in"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "dashboard",
+      "label": "changed pattern"
+     },
+     {
+      "icon": "person",
+      "label": "review together"
+     },
+     {
+      "icon": "document",
+      "label": "check records"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Her visit reveals knee pain; similar patterns can have several causes.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "risk flags",
+    "knee pain",
+    "arthritis"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "her visit"
+     },
+     {
+      "icon": "warning",
+      "label": "knee pain"
+     },
+     {
+      "icon": "magnifier",
+      "label": "possible causes"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Treat monitoring changes as reasons to check in, not as proof of a diagnosis or savings.",
+  "cites": [
+   4,
+   6
+  ],
+  "key_terms": [
+   "risk flags",
+   "prevention value"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html"
+ },
+ "meta": {
+  "title": "Reviewing Resident Monitoring Changes",
+  "description": "See how a resident\u2019s usual routine helps a care team review changes, check possible causes, and keep prevention claims grounded.",
+  "tags": [
+   "resident-care",
+   "monitoring",
+   "baseline",
+   "sensors",
+   "health",
+   "privacy"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It raises a clear question, though the general wording is not especially attention-grabbing.",
+ "batch": 2
+}

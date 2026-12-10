@@ -1,0 +1,56 @@
+{
+ "id": "thread-routing-zigbee-gateway-mapping",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Comparing Thread Routing and Zigbee Gateway Mapping",
+ "description": "Both sensors need to deliver an event to an IP service. The boundary devices do different jobs. Both hops use the same radio family. The Thread hop carries IPv6 compressed and adapted for that radio link. The Zigbee interaction uses a non-IP model. The Thread Border Router routes IPv6 onto the outside IP network. The endpoints handle the meaning of the report. A typical Zigbee gateway interprets the Zigbee interaction and maps it into an exchange the IP-side service can use. Trace what crosses each boundary to explain why the shared radio family does not tell you how the report reaches the service.\n\nRead the chapter: https://iotclass.org/zigbee-thread/thread-introduction.html\nInteractive animation: https://iotclass.org/animations/thread-routing-zigbee-gateway-mapping.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/thread-introduction.html",
+ "animation_link": "https://iotclass.org/animations/thread-routing-zigbee-gateway-mapping.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "thread-routing-zigbee-gateway-mapping-16x9-thumb.png",
+ "source_ref": "MD-11157",
+ "platforms": {
+  "youtube": {
+   "file": "thread-routing-zigbee-gateway-mapping-16x9.mp4",
+   "captions": "thread-routing-zigbee-gateway-mapping-16x9.srt",
+   "title": "Comparing Thread Routing and Zigbee Gateway Mapping",
+   "description": "Both sensors need to deliver an event to an IP service. The boundary devices do different jobs. Both hops use the same radio family. The Thread hop carries IPv6 compressed and adapted for that radio link. The Zigbee interaction uses a non-IP model. The Thread Border Router routes IPv6 onto the outside IP network. The endpoints handle the meaning of the report. A typical Zigbee gateway interprets the Zigbee interaction and maps it into an exchange the IP-side service can use. Trace what crosses each boundary to explain why the shared radio family does not tell you how the report reaches the service.\n\nRead the chapter: https://iotclass.org/zigbee-thread/thread-introduction.html\nInteractive animation: https://iotclass.org/animations/thread-routing-zigbee-gateway-mapping.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "thread-routing-zigbee-gateway-mapping-9x16.mp4",
+   "captions": "thread-routing-zigbee-gateway-mapping-9x16.srt",
+   "title": "Comparing Thread Routing and Zigbee Gateway Mapping #Shorts",
+   "description": "Both sensors need to deliver an event to an IP service. The boundary devices do different jobs. Both hops use the same radio family. The Thread hop carries IPv6 compressed and adapted for that radio link. The Zigbee interaction uses a non-IP model. The Thread Border Router routes IPv6 onto the outside IP network. The endpoints handle the meaning of the report. A typical Zigbee gateway interprets the Zigbee interaction and maps it into an exchange the IP-side service can use. Trace what crosses each boundary to explain why the shared radio family does not tell you how the report reaches the service.\n\nRead the chapter: https://iotclass.org/zigbee-thread/thread-introduction.html\nInteractive animation: https://iotclass.org/animations/thread-routing-zigbee-gateway-mapping.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "thread-routing-zigbee-gateway-mapping-9x16.mp4",
+   "caption": "Comparing Thread Routing and Zigbee Gateway Mapping #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/thread-introduction.html"
+  },
+  "instagram_reels": {
+   "file": "thread-routing-zigbee-gateway-mapping-9x16.mp4",
+   "caption": "Comparing Thread Routing and Zigbee Gateway Mapping\n\nBoth sensors need to deliver an event to an IP service. The boundary devices do different jobs. Both hops use the same radio family. The Thread hop carries IPv6 compressed and adapted for that radio link. The Zigbee interaction uses a non-IP model. The Thread Border Router routes IPv6 onto the outside IP network. The endpoints handle the meaning of the report. A typical Zigbee gateway interprets the Zigbee interaction and maps it into an exchange the IP-side service can use. Trace what crosses each boundary to explain why the shared radio family does not tell you how the report reaches the service.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/thread-introduction.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:07,750
+The charger-powered unit passed. Review the sealed device on the supply it will actually use.
+
+2
+00:00:07,750 --> 00:00:16,750
+Low power defers the update. A new field check can clear that reason once the supply can support the whole attempt.
+
+3
+00:00:16,750 --> 00:00:24,500
+Adequate energy cannot clear a critical-operation deferral. Review the device again when critical use ends.
+
+4
+00:00:24,500 --> 00:00:32,600
+With field readiness verified, the update can proceed. Starting the attempt leaves the outcome to verify.
+
+5
+00:00:32,600 --> 00:00:41,600
+Record the outcome on field power. A verified fallback restores the old build after a failed update, and missing recovery evidence leaves the result unresolved.

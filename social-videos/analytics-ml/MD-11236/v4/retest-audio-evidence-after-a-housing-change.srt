@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What should you compare after changing a microphone's case?
+
+2
+00:00:04,500 --> 00:00:10,500
+Start with labelled examples from the existing setup for comparison.
+
+3
+00:00:10,500 --> 00:00:17,700
+A sealed case can make high-pitched sounds quieter before they reach the sound analysis.
+
+4
+00:00:17,700 --> 00:00:24,600
+Test difficult examples against their labels to find mistakes with the changed setup.
+
+5
+00:00:24,600 --> 00:00:30,000
+Retest sound detection when the microphone's case changes.
+
+6
+00:00:30,000 --> 00:00:34,000
+Read the full lesson on iotclass.org

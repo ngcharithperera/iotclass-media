@@ -1,0 +1,56 @@
+{
+ "id": "trace-commissioning-load-on-shared-routers",
+ "module": "design-methodology",
+ "language": "en",
+ "title": "Trace Commissioning Load on Shared Routers",
+ "description": "The normal payload profile is 40 bytes per node every five minutes. The payload describes the reading data. Other network traffic also uses the links. Commissioning brings devices onto the network. When devices commission in the same window, their setup traffic can overlap. In this mesh example, several sources share part of the route. The router before a constrained link can become the place where messages wait. A queue grows while messages arrive faster than the link can forward them and there is room to hold them. Check both airtime and how many messages are waiting. Stagger the starts in the proposed trial and keep the test alarm the same. Compare peak router queue depth and the time from the alarm event to the operator’s result.\n\nRead the chapter: https://iotclass.org/design-methodology/network-prototype-strategy.html\nInteractive animation: https://iotclass.org/animations/trace-commissioning-load-on-shared-routers.html",
+ "chapter_link": "https://iotclass.org/design-methodology/network-prototype-strategy.html",
+ "animation_link": "https://iotclass.org/animations/trace-commissioning-load-on-shared-routers.html",
+ "playlist": "IoT Class: design-methodology",
+ "thumbnail": "trace-commissioning-load-on-shared-routers-16x9-thumb.png",
+ "source_ref": "MD-11313",
+ "platforms": {
+  "youtube": {
+   "file": "trace-commissioning-load-on-shared-routers-16x9.mp4",
+   "captions": "trace-commissioning-load-on-shared-routers-16x9.srt",
+   "title": "Trace Commissioning Load on Shared Routers",
+   "description": "The normal payload profile is 40 bytes per node every five minutes. The payload describes the reading data. Other network traffic also uses the links. Commissioning brings devices onto the network. When devices commission in the same window, their setup traffic can overlap. In this mesh example, several sources share part of the route. The router before a constrained link can become the place where messages wait. A queue grows while messages arrive faster than the link can forward them and there is room to hold them. Check both airtime and how many messages are waiting. Stagger the starts in the proposed trial and keep the test alarm the same. Compare peak router queue depth and the time from the alarm event to the operator’s result.\n\nRead the chapter: https://iotclass.org/design-methodology/network-prototype-strategy.html\nInteractive animation: https://iotclass.org/animations/trace-commissioning-load-on-shared-routers.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology"
+   ],
+   "playlist": "IoT Class: design-methodology",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "trace-commissioning-load-on-shared-routers-9x16.mp4",
+   "captions": "trace-commissioning-load-on-shared-routers-9x16.srt",
+   "title": "Trace Commissioning Load on Shared Routers #Shorts",
+   "description": "The normal payload profile is 40 bytes per node every five minutes. The payload describes the reading data. Other network traffic also uses the links. Commissioning brings devices onto the network. When devices commission in the same window, their setup traffic can overlap. In this mesh example, several sources share part of the route. The router before a constrained link can become the place where messages wait. A queue grows while messages arrive faster than the link can forward them and there is room to hold them. Check both airtime and how many messages are waiting. Stagger the starts in the proposed trial and keep the test alarm the same. Compare peak router queue depth and the time from the alarm event to the operator’s result.\n\nRead the chapter: https://iotclass.org/design-methodology/network-prototype-strategy.html\nInteractive animation: https://iotclass.org/animations/trace-commissioning-load-on-shared-routers.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "trace-commissioning-load-on-shared-routers-9x16.mp4",
+   "caption": "Trace Commissioning Load on Shared Routers #IoT #InternetOfThings #IoTClass #DesignMethodology https://iotclass.org/design-methodology/network-prototype-strategy.html"
+  },
+  "instagram_reels": {
+   "file": "trace-commissioning-load-on-shared-routers-9x16.mp4",
+   "caption": "Trace Commissioning Load on Shared Routers\n\nThe normal payload profile is 40 bytes per node every five minutes. The payload describes the reading data. Other network traffic also uses the links. Commissioning brings devices onto the network. When devices commission in the same window, their setup traffic can overlap. In this mesh example, several sources share part of the route. The router before a constrained link can become the place where messages wait. A queue grows while messages arrive faster than the link can forward them and there is room to hold them. Check both airtime and how many messages are waiting. Stagger the starts in the proposed trial and keep the test alarm the same. Compare peak router queue depth and the time from the alarm event to the operator’s result.\n\n#IoT #InternetOfThings #IoTClass #DesignMethodology\nChapter link: https://iotclass.org/design-methodology/network-prototype-strategy.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

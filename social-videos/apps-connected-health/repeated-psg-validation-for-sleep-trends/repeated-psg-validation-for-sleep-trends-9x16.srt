@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+The laboratory study compares epoch labels against PSG for one night per participant. The match rate answers a nightly classification question.
+
+2
+00:00:09,000 --> 00:00:18,000
+Define the output first. Here it is the change in total sleep time from the preceding week, calculated separately from band and repeated PSG measurements.
+
+3
+00:00:18,000 --> 00:00:27,000
+Compare the paired changes across people and conditions. Report bias, limits of agreement and uncertainty, and look for discrepancies that recur for particular people, stages or conditions.
+
+4
+00:00:27,000 --> 00:00:36,000
+The same estimated change can lead to different decisions. If plausible changes fall on both sides of the threshold, this evidence leaves the intended action unresolved.
+
+5
+00:00:36,000 --> 00:00:45,000
+The single-night evidence supports a bounded report on nightly estimates under the tested conditions. Weekly trends require repeated PSG validation.

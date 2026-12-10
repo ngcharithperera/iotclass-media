@@ -1,0 +1,42 @@
+{
+ "slug": "testing-independence-of-management-controls",
+ "frames": [
+  {
+   "heading": "Start with the same request path",
+   "caption": "Both designs require a role check and approval before a configuration change can proceed. Who controls those decisions?",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "Show who can administer each rule",
+   "caption": "Trace who can change each rule. In the shared design, the same account administers both controls.",
+   "start": 8.8,
+   "end": 16.9
+  },
+  {
+   "heading": "Run the same baseline fixture",
+   "caption": "This test request has a permitted role and lacks approval. Both designs deny the change under their starting policies.",
+   "start": 16.9,
+   "end": 25.9
+  },
+  {
+   "heading": "Trace the loss of trust in the role policy admin",
+   "caption": "Losing trust in the same account puts both shared rules in doubt. In the separate design, the approval rule is outside that account’s authority.",
+   "start": 25.9,
+   "end": 34.9
+  },
+  {
+   "heading": "Retest with mock policy states in isolation",
+   "caption": "Under the tested policy states, the missing approval matters only where the approval requirement is still enforced. The separate gate denies the change.",
+   "start": 34.9,
+   "end": 43.9
+  },
+  {
+   "heading": "Read the test and audit records together",
+   "caption": "Use policy ownership, audit records, and test results to support the claim. Then check whether another dependency could still affect both controls.",
+   "start": 43.9,
+   "end": 52.9
+  }
+ ],
+ "title": "Testing Independence of Management Controls"
+}

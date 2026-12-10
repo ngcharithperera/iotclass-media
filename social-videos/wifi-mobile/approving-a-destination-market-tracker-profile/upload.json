@@ -1,0 +1,56 @@
+{
+ "id": "approving-a-destination-market-tracker-profile",
+ "module": "wifi-mobile",
+ "language": "en",
+ "title": "Approving the Tracker’s Destination-Market Radio Profile",
+ "description": "The tracker starts with an approved profile for its original market. The handover identifies the destination. The tracker blocks the attempted send while the destination profile is missing. Check local rules against the actual hardware and settings, then test the final antenna and enclosure and capture certification evidence. The region lock rejects the demo override. The destination record stays pending until its settings and hardware are verified. A matching profile enables the send attempt. If the hardware is unsupported, keep sub-GHz blocked and review a different SKU or verify cellular band support, coverage, provisioning and roaming.\n\nRead the chapter: https://iotclass.org/wifi-mobile/mobile-fund-frequency-bands.html\nInteractive animation: https://iotclass.org/animations/approving-a-destination-market-tracker-profile.html",
+ "chapter_link": "https://iotclass.org/wifi-mobile/mobile-fund-frequency-bands.html",
+ "animation_link": "https://iotclass.org/animations/approving-a-destination-market-tracker-profile.html",
+ "playlist": "IoT Class: wifi-mobile",
+ "thumbnail": "approving-a-destination-market-tracker-profile-16x9-thumb.png",
+ "source_ref": "MD-11357",
+ "platforms": {
+  "youtube": {
+   "file": "approving-a-destination-market-tracker-profile-16x9.mp4",
+   "captions": "approving-a-destination-market-tracker-profile-16x9.srt",
+   "title": "Approving the Tracker’s Destination-Market Radio Profile",
+   "description": "The tracker starts with an approved profile for its original market. The handover identifies the destination. The tracker blocks the attempted send while the destination profile is missing. Check local rules against the actual hardware and settings, then test the final antenna and enclosure and capture certification evidence. The region lock rejects the demo override. The destination record stays pending until its settings and hardware are verified. A matching profile enables the send attempt. If the hardware is unsupported, keep sub-GHz blocked and review a different SKU or verify cellular band support, coverage, provisioning and roaming.\n\nRead the chapter: https://iotclass.org/wifi-mobile/mobile-fund-frequency-bands.html\nInteractive animation: https://iotclass.org/animations/approving-a-destination-market-tracker-profile.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile"
+   ],
+   "playlist": "IoT Class: wifi-mobile",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "approving-a-destination-market-tracker-profile-9x16.mp4",
+   "captions": "approving-a-destination-market-tracker-profile-9x16.srt",
+   "title": "Approving the Tracker’s Destination-Market Radio Profile #Shorts",
+   "description": "The tracker starts with an approved profile for its original market. The handover identifies the destination. The tracker blocks the attempted send while the destination profile is missing. Check local rules against the actual hardware and settings, then test the final antenna and enclosure and capture certification evidence. The region lock rejects the demo override. The destination record stays pending until its settings and hardware are verified. A matching profile enables the send attempt. If the hardware is unsupported, keep sub-GHz blocked and review a different SKU or verify cellular band support, coverage, provisioning and roaming.\n\nRead the chapter: https://iotclass.org/wifi-mobile/mobile-fund-frequency-bands.html\nInteractive animation: https://iotclass.org/animations/approving-a-destination-market-tracker-profile.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "approving-a-destination-market-tracker-profile-9x16.mp4",
+   "caption": "Approving the Tracker’s Destination-Market Radio Profile #IoT #InternetOfThings #IoTClass #WifiMobile https://iotclass.org/wifi-mobile/mobile-fund-frequency-bands.html"
+  },
+  "instagram_reels": {
+   "file": "approving-a-destination-market-tracker-profile-9x16.mp4",
+   "caption": "Approving the Tracker’s Destination-Market Radio Profile\n\nThe tracker starts with an approved profile for its original market. The handover identifies the destination. The tracker blocks the attempted send while the destination profile is missing. Check local rules against the actual hardware and settings, then test the final antenna and enclosure and capture certification evidence. The region lock rejects the demo override. The destination record stays pending until its settings and hardware are verified. A matching profile enables the send attempt. If the hardware is unsupported, keep sub-GHz blocked and review a different SKU or verify cellular band support, coverage, provisioning and roaming.\n\n#IoT #InternetOfThings #IoTClass #WifiMobile\nChapter link: https://iotclass.org/wifi-mobile/mobile-fund-frequency-bands.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

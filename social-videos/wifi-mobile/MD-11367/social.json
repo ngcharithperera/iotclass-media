@@ -1,0 +1,116 @@
+{
+ "slug": "wi-fi-7-control-frame-duplication-on-a-robot-route",
+ "hook": "Can busy video delay a robot's instruction?",
+ "beats": [
+  {
+   "text": "Busy video can delay a robot's instruction on one wireless path.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "control frame"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Busy video"
+     },
+     {
+      "icon": "clock",
+      "label": "Delay"
+     },
+     {
+      "icon": "packet",
+      "label": "Instruction"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The controller sends a copy of the instruction along each wireless path.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "Multi-Link Operation",
+    "control frame"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Controller"
+     },
+     {
+      "icon": "packet",
+      "label": "Instruction copy"
+     },
+     {
+      "icon": "wifi",
+      "label": "Two paths"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The first copy is delivered; the later copy is discarded.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "duplicate"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "First copy"
+     },
+     {
+      "icon": "check",
+      "label": "Delivered"
+     },
+     {
+      "icon": "cross",
+      "label": "Later discarded"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Test both paths on the real route, including when one stops working.",
+  "cites": [
+   5,
+   6
+  ],
+  "key_terms": [
+   "fallback",
+   "duplication"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wifi-mobile/wifi-6e-7.html"
+ },
+ "meta": {
+  "title": "Wi-Fi 7: Two Paths for a Robot's Instructions",
+  "description": "See how sending copies of a robot's instruction over two wireless paths can mask a delay, and why testing the real route matters.",
+  "tags": [
+   "wi-fi",
+   "wi-fi 7",
+   "robotics",
+   "wireless",
+   "reliability",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "A robot instruction delayed by busy video creates a clear, relatable question that invites a reader to learn the answer.",
+ "batch": 1
+}

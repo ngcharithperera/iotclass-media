@@ -1,0 +1,117 @@
+{
+ "slug": "checking-whether-sensor-data-are-too-old-for-fusion",
+ "hook": "What if the object has moved since your sensors measured it?",
+ "beats": [
+  {
+   "text": "The object keeps moving after its sensor readings are captured.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "sensor readings"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Reading taken"
+     },
+     {
+      "icon": "person",
+      "label": "Still moving"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Use time since capture and speed to find how far the object moved.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "capture time"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Time since reading"
+     },
+     {
+      "icon": "person",
+      "label": "Object speed"
+     },
+     {
+      "icon": "arrow-right",
+      "label": "Distance moved"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The object moved 0.192 metres since the camera reading, exceeding the 0.10-metre limit.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "camera"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Camera reading"
+     },
+     {
+      "icon": "person",
+      "label": "Moved 0.192 metres"
+     },
+     {
+      "icon": "warning",
+      "label": "Limit: 0.10 metres"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check how far an object moved since each reading was taken before combining readings.",
+  "cites": [
+   2,
+   3,
+   4
+  ],
+  "key_terms": [
+   "capture time"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/data-fusion-applications.html"
+ },
+ "meta": {
+  "title": "Are Your Sensor Readings Too Old to Combine?",
+  "description": "An object keeps moving after a sensor takes a reading. Use the time since capture and the object's speed to check how far it moved before combining readings.",
+  "tags": [
+   "sensors",
+   "datafusion",
+   "timing",
+   "motion",
+   "iot",
+   "learning"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 3
+}

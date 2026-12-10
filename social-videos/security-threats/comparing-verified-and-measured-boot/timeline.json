@@ -1,0 +1,30 @@
+{
+ "slug": "comparing-verified-and-measured-boot",
+ "frames": [
+  {
+   "heading": "Comparing Verified and Measured Boot for a Changed Image",
+   "caption": "The same changed candidate reaches devices with different startup policies.",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "heading": "Comparing Verified and Measured Boot for a Changed Image",
+   "caption": "Verification checks the candidate against policy. A PCR extend combines the image digest with the existing register value to produce a cumulative value.",
+   "start": 6,
+   "end": 15
+  },
+  {
+   "heading": "Comparing Verified and Measured Boot for a Changed Image",
+   "caption": "Verification blocks the changed candidate before it runs. A device that relies on measurement alone can let the candidate run.",
+   "start": 15,
+   "end": 24
+  },
+  {
+   "heading": "Comparing Verified and Measured Boot for a Changed Image",
+   "caption": "A verifier can assess the signed quote and any available measurement log after startup policy has determined whether the image can run.",
+   "start": 24,
+   "end": 33
+  }
+ ],
+ "title": "Comparing Verified and Measured Boot for a Changed Image"
+}

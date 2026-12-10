@@ -1,0 +1,42 @@
+{
+ "slug": "clustered-and-staggered-wakeups",
+ "frames": [
+  {
+   "heading": "Clustered Wi-Fi Wakeups and Staggered Service Periods",
+   "caption": "Each sensor has a report to send, and the sensors share the same Wi-Fi channel.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Clustered Wi-Fi Wakeups and Staggered Service Periods",
+   "caption": "If sensors happen to wake together with reports ready, they can all need the channel around the same time.",
+   "start": 7.75,
+   "end": 16.75
+  },
+  {
+   "heading": "Clustered Wi-Fi Wakeups and Staggered Service Periods",
+   "caption": "Competing for the channel can keep a sensor awake while it waits or retries.",
+   "start": 16.75,
+   "end": 24.15
+  },
+  {
+   "heading": "Clustered Wi-Fi Wakeups and Staggered Service Periods",
+   "caption": "With Target Wake Time (TWT), a capable station and access point agree when the station should wake and how long the service period lasts.",
+   "start": 24.15,
+   "end": 33.15
+  },
+  {
+   "heading": "Clustered Wi-Fi Wakeups and Staggered Service Periods",
+   "caption": "Staggering can spread the load, and a sensor may sleep between service periods when its reporting and command requirements allow.",
+   "start": 33.15,
+   "end": 42.15
+  },
+  {
+   "heading": "Clustered Wi-Fi Wakeups and Staggered Service Periods",
+   "caption": "Measure the negotiated and observed behavior in the intended network, including what the client does when the requested schedule is unavailable.",
+   "start": 42.15,
+   "end": 51.15
+  }
+ ],
+ "title": "Clustered Wi-Fi Wakeups and Staggered Service Periods"
+}

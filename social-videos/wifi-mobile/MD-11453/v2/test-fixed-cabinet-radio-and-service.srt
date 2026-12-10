@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Wi-Fi bars can stay while sensor reports stop—where should you check?
+
+2
+00:00:04,500 --> 00:00:12,000
+Measure where the sensor will sit, with its case fitted and doors in normal positions.
+
+3
+00:00:12,000 --> 00:00:19,500
+Wi-Fi can still show while new reports stop; check the reading at the service itself.
+
+4
+00:00:19,500 --> 00:00:26,700
+Restart and rejoin the sensor, then check that fresh reports reach the service again.
+
+5
+00:00:26,700 --> 00:00:33,900
+Keep a record of who monitors the installation and when a retest is needed.
+
+6
+00:00:33,900 --> 00:00:37,900
+Read the full lesson on iotclass.org

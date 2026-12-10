@@ -1,0 +1,111 @@
+{
+ "slug": "tpl5110-verified-commit-and-forced-off",
+ "hook": "What still uses battery power when the device is off?",
+ "beats": [
+  {
+   "text": "Even when the device is disconnected, its timer and switch can still draw power.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "timer",
+    "switch leakage"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Timer"
+     },
+     {
+      "icon": "chip",
+      "label": "Switch leakage"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Before switching off, save needed work so it survives the power cut.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "switched-rail removal"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "database",
+      "label": "Save work"
+     },
+     {
+      "icon": "device"
+     },
+     {
+      "icon": "battery",
+      "label": "Power off"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If the device never signals it is done, the repeating timer forces power off.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "DONE",
+    "forced-off"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "No signal"
+     },
+     {
+      "icon": "clock",
+      "label": "Timer"
+     },
+     {
+      "icon": "battery",
+      "label": "Power off"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Save needed work before power goes off, and plan for a device that gets stuck.",
+  "cites": [
+   3,
+   5
+  ],
+  "key_terms": [
+   "forced-off"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html"
+ },
+ "meta": {
+  "title": "How a timer powers a device off safely",
+  "description": "See why an off device can still use power, why work must survive shutdown, and how a timer handles a missing done signal.",
+  "tags": [
+   "iot",
+   "battery",
+   "timer",
+   "power",
+   "devices",
+   "recovery"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear, relatable question about hidden battery drain, though the answer may feel less surprising.",
+ "batch": 1
+}

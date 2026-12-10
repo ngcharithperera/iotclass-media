@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+These 12 records are being reviewed against the current prompt. Where should a 5 s sample from the older prompt go?
+
+2
+00:00:09,000 --> 00:00:18,000
+Missing placement and the older prompt leave three records suspect or incomplete. Denied microphone access stays in a separate bucket.
+
+3
+00:00:18,000 --> 00:00:26,450
+Only the eight comparable readings enter the summary. Once they’re sorted, which positions will determine the median?
+
+4
+00:00:26,450 --> 00:00:34,900
+Average the middle pair for the median. Read the lowest and highest accepted values for the range.
+
+5
+00:00:34,900 --> 00:00:43,900
+Report what the accepted samples show within the exercise window. Broader claims require calibration, repeated windows, and a reference measurement plan.

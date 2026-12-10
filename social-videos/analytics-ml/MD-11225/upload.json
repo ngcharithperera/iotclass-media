@@ -1,0 +1,26 @@
+{
+ "id": "MD-11225",
+ "slug": "trace-a-scheduled-read-into-a-ring-buffer",
+ "title": "From Scheduled Readings to Rolling Storage",
+ "description": "See how a device takes readings on a schedule and replaces old readings when its storage fills.\n\nFull lesson: https://iotclass.org/analytics-ml/edge-acq-device-architecture.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "sampling",
+  "storage",
+  "timing",
+  "readings"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-device-architecture.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "trace-a-scheduled-read-into-a-ring-buffer-16x9.mp4",
+  "9x16": "trace-a-scheduled-read-into-a-ring-buffer-9x16.mp4",
+  "captions": "trace-a-scheduled-read-into-a-ring-buffer.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 4,
+ "batch": 1
+}

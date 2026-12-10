@@ -1,0 +1,27 @@
+{
+ "id": "MD-11338",
+ "slug": "tracing-a-doorway-reading-through-a-backhaul-outage",
+ "title": "A Door Reading During a Connection Outage",
+ "description": "Follow a door reading when a connection fails, and see why an old reading cannot tell you the door's current state.\n\nFull lesson: https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "door",
+  "connectivity",
+  "data freshness",
+  "outages"
+ ],
+ "chapter_link": "https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html",
+ "playlist": "IoT Class: Ux Connected Products",
+ "language": "en",
+ "files": {
+  "landscape": "tracing-a-doorway-reading-through-a-backhaul-outage-16x9.mp4",
+  "9x16": "tracing-a-doorway-reading-through-a-backhaul-outage-9x16.mp4",
+  "captions": "tracing-a-doorway-reading-through-a-backhaul-outage.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

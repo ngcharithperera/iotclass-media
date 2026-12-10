@@ -1,0 +1,36 @@
+{
+ "slug": "gateway-key-location-and-access-evidence",
+ "frames": [
+  {
+   "heading": "Gateway Key Location and Read Access",
+   "caption": "The reviewer checks where the shipped gateway keeps its key and who can read or export it.",
+   "start": 0,
+   "end": 8.45
+  },
+  {
+   "heading": "Gateway Key Location and Read Access",
+   "caption": "The location is documented. What can you record about the full claim with the access evidence still missing?",
+   "start": 8.45,
+   "end": 17.25
+  },
+  {
+   "heading": "Gateway Key Location and Read Access",
+   "caption": "The added record distinguishes use of a protected operation from raw read or export. Predict the scope of the new decision.",
+   "start": 17.25,
+   "end": 26.25
+  },
+  {
+   "heading": "Gateway Key Location and Read Access",
+   "caption": "Gateway Cedar supports a finding for the tested identities. Gateway Ash documents where an unprotected raw key is stored.",
+   "start": 26.25,
+   "end": 35.25
+  },
+  {
+   "heading": "Gateway Key Location and Read Access",
+   "caption": "Record the documented storage gap separately from remaining physical-access risk and any unevaluated identity permissions.",
+   "start": 35.25,
+   "end": 43
+  }
+ ],
+ "title": "Gateway Key Location and Read Access"
+}

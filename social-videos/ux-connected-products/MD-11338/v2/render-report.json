@@ -1,0 +1,21 @@
+{
+ "slug": "tracing-a-doorway-reading-through-a-backhaul-outage",
+ "errors": [],
+ "clipping": [],
+ "guide": "uma",
+ "poses": {
+  "hook": "check",
+  "beat": "lecture",
+  "take": "lecture"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 38.5,
+  "minOutPx": 41
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 38.5,
+  "minOutPx": 42
+ }
+}

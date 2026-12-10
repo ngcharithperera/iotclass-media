@@ -1,0 +1,123 @@
+{
+ "slug": "review-device-transfer-or-retirement-evidence",
+ "hook": "Can a working device still be linked to its previous user?",
+ "beats": [
+  {
+   "text": "The previous tenant can still access the shared device, even while it shows active.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "authorization",
+    "active status"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Previous tenant"
+     },
+     {
+      "icon": "device",
+      "label": "Shared device"
+     },
+     {
+      "icon": "check",
+      "label": "Active"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The handoff is on hold: removing the old account and resetting are not yet verified.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "Unlinking",
+    "reset"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Device"
+     },
+     {
+      "icon": "warning",
+      "label": "Unlink + reset"
+     },
+     {
+      "icon": "clock",
+      "label": "Unverified hold"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "After removing the old account and changing its access keys, its commands are denied.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "unlink",
+    "credentials"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Device"
+     },
+     {
+      "icon": "key",
+      "label": "Unlink + keys"
+     },
+     {
+      "icon": "cross",
+      "label": "Commands denied"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A working device still needs its old access checked before a handoff.",
+  "cites": [
+   1,
+   2,
+   3
+  ],
+  "key_terms": [
+   "authorization",
+   "handoff"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html"
+ },
+ "meta": {
+  "title": "Check access before handing over a device",
+  "description": "A shared device may still work while the previous tenant has access. See why its handoff stays on hold until old access is checked.",
+  "tags": [
+   "devices",
+   "security",
+   "privacy",
+   "ownership",
+   "handoff",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 2
+}

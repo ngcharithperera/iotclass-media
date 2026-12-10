@@ -1,0 +1,108 @@
+{
+ "slug": "clustered-and-staggered-wakeups",
+ "hook": "What happens when sensors share Wi-Fi?",
+ "beats": [
+  {
+   "text": "Sensors sharing Wi-Fi can wake together, all ready to send reports.",
+   "cites": [
+    1,
+    2
+   ],
+   "key_terms": [
+    "sensor",
+    "Wi-Fi channel"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor"
+     },
+     {
+      "icon": "sensor"
+     },
+     {
+      "icon": "wifi"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "When sensors compete to send, one may stay awake waiting or trying again.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "channel",
+    "retries"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor"
+     },
+     {
+      "icon": "clock",
+      "label": "Wait"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A sensor and Wi-Fi access point can agree on wake times; spreading them can ease the load.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "Target Wake Time (TWT)",
+    "service period"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor"
+     },
+     {
+      "icon": "clock",
+      "label": "Wake times"
+     },
+     {
+      "icon": "wifi"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Spreading wake times can reduce crowding when sensors share Wi-Fi.",
+  "cites": [
+   2,
+   5
+  ],
+  "key_terms": [
+   "Staggering",
+   "channel"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wifi-mobile/wifi-power-consumption.html"
+ },
+ "meta": {
+  "title": "Why spread out Wi-Fi sensor wakeups?",
+  "description": "See how sensors sharing Wi-Fi can compete to send reports, and how spreading their wake times can ease the load.",
+  "tags": [
+   "wifi",
+   "sensors",
+   "wakeups",
+   "power",
+   "scheduling"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It asks a clear question about a familiar connection, though the outcome is not especially surprising.",
+ "batch": 2
+}

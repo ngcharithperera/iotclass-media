@@ -1,0 +1,25 @@
+{
+ "id": "MD-11321",
+ "slug": "estimate-current-from-a-firmware-cycle",
+ "title": "Estimate Current from a Firmware Cycle",
+ "description": "Mark a full firmware cycle, include startup and warm-up, and count current for the whole board, even during sleep.\n\nFull lesson: https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html",
+ "tags": [
+  "firmware",
+  "current",
+  "power",
+  "battery",
+  "sensors"
+ ],
+ "chapter_link": "https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html",
+ "playlist": "IoT Class: Design Methodology",
+ "language": "en",
+ "files": {
+  "landscape": "estimate-current-from-a-firmware-cycle-16x9.mp4",
+  "9x16": "estimate-current-from-a-firmware-cycle-9x16.mp4",
+  "captions": "estimate-current-from-a-firmware-cycle.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 3,
+ "batch": 2
+}

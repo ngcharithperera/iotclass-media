@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Strong Wi-Fi signal, but your device still cannot send data?
+
+2
+00:00:04,500 --> 00:00:11,700
+A scanner sees strong signal, but the device still fails to send its data.
+
+3
+00:00:11,700 --> 00:00:18,900
+Check which Wi-Fi box the device joins and whether it passes the security check.
+
+4
+00:00:18,900 --> 00:00:26,700
+After correcting the network setup, repeat the original data send to check that the device works.
+
+5
+00:00:26,700 --> 00:00:34,500
+When the device resets while sending, check its power and setup before blaming the Wi-Fi signal.
+
+6
+00:00:34,500 --> 00:00:38,500
+Read the full lesson on iotclass.org

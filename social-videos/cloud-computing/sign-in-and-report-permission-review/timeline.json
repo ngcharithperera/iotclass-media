@@ -1,0 +1,36 @@
+{
+ "slug": "sign-in-and-report-permission-review",
+ "frames": [
+  {
+   "heading": "Verify the analyst’s identity",
+   "caption": "Authentication checks the analyst’s identity at sign-in.",
+   "start": 0,
+   "end": 4.949999999999999
+  },
+  {
+   "heading": "Read the assigned report",
+   "caption": "Authorization allows the read because the analyst’s role includes that action on the assigned report.",
+   "start": 4.949999999999999,
+   "end": 12.7
+  },
+  {
+   "heading": "Request a record alteration",
+   "caption": "The signed-in analyst is denied when the request falls outside the role.",
+   "start": 12.7,
+   "end": 19.4
+  },
+  {
+   "heading": "Retest under the updated role policy",
+   "caption": "Review roles when jobs change, and remove access when staff leave. The removed role no longer allows the report read.",
+   "start": 19.4,
+   "end": 28.4
+  },
+  {
+   "heading": "Compare decisions before and after removal",
+   "caption": "Compare the report reads before and after role removal. The final audit row shows the denial from the updated-policy check.",
+   "start": 28.4,
+   "end": 37.4
+  }
+ ],
+ "title": "Sign-In and Report Permission Review"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "spoken-lighting-correction",
+ "module": "ux-interfaces-location-privacy",
+ "language": "en",
+ "title": "Tracing a Spoken Lighting Correction",
+ "description": "Both replays start with the lamp off. The resident will say the same words in each. The assistant has heard a possible light-on request. The resident pauses mid-utterance. The short cutoff sends the command during the pause. The longer wait leaves time for more speech. The correction arrives after the early send, while the other assistant is still listening. The early lamp reports that it turned on. In the other replay, the correction stops the request before it reaches the lamp. The resident can ask to undo the early action. The lamp’s last confirmed state is still on while the assistant requests the reversal. Both lamps end up off. Read the traces to see which lamp turned on first and which request was stopped before sending.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html\nInteractive animation: https://iotclass.org/animations/spoken-lighting-correction.html",
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html",
+ "animation_link": "https://iotclass.org/animations/spoken-lighting-correction.html",
+ "playlist": "IoT Class: ux-interfaces-location-privacy",
+ "thumbnail": "spoken-lighting-correction-16x9-thumb.png",
+ "source_ref": "MD-11138",
+ "platforms": {
+  "youtube": {
+   "file": "spoken-lighting-correction-16x9.mp4",
+   "captions": "spoken-lighting-correction-16x9.srt",
+   "title": "Tracing a Spoken Lighting Correction",
+   "description": "Both replays start with the lamp off. The resident will say the same words in each. The assistant has heard a possible light-on request. The resident pauses mid-utterance. The short cutoff sends the command during the pause. The longer wait leaves time for more speech. The correction arrives after the early send, while the other assistant is still listening. The early lamp reports that it turned on. In the other replay, the correction stops the request before it reaches the lamp. The resident can ask to undo the early action. The lamp’s last confirmed state is still on while the assistant requests the reversal. Both lamps end up off. Read the traces to see which lamp turned on first and which request was stopped before sending.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html\nInteractive animation: https://iotclass.org/animations/spoken-lighting-correction.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy"
+   ],
+   "playlist": "IoT Class: ux-interfaces-location-privacy",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "spoken-lighting-correction-9x16.mp4",
+   "captions": "spoken-lighting-correction-9x16.srt",
+   "title": "Tracing a Spoken Lighting Correction #Shorts",
+   "description": "Both replays start with the lamp off. The resident will say the same words in each. The assistant has heard a possible light-on request. The resident pauses mid-utterance. The short cutoff sends the command during the pause. The longer wait leaves time for more speech. The correction arrives after the early send, while the other assistant is still listening. The early lamp reports that it turned on. In the other replay, the correction stops the request before it reaches the lamp. The resident can ask to undo the early action. The lamp’s last confirmed state is still on while the assistant requests the reversal. Both lamps end up off. Read the traces to see which lamp turned on first and which request was stopped before sending.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html\nInteractive animation: https://iotclass.org/animations/spoken-lighting-correction.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "spoken-lighting-correction-9x16.mp4",
+   "caption": "Tracing a Spoken Lighting Correction #IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html"
+  },
+  "instagram_reels": {
+   "file": "spoken-lighting-correction-9x16.mp4",
+   "caption": "Tracing a Spoken Lighting Correction\n\nBoth replays start with the lamp off. The resident will say the same words in each. The assistant has heard a possible light-on request. The resident pauses mid-utterance. The short cutoff sends the command during the pause. The longer wait leaves time for more speech. The correction arrives after the early send, while the other assistant is still listening. The early lamp reports that it turned on. In the other replay, the correction stops the request before it reaches the lamp. The resident can ask to undo the early action. The lamp’s last confirmed state is still on while the assistant requests the reversal. Both lamps end up off. Read the traces to see which lamp turned on first and which request was stopped before sending.\n\n#IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy\nChapter link: https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

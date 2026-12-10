@@ -1,0 +1,56 @@
+{
+ "id": "reviewing-resident-monitoring-changes",
+ "module": "apps-connected-health",
+ "language": "en",
+ "title": "Reviewing Resident Monitoring Changes",
+ "description": "Start with her usual routine so later observations have a personal reference. The baseline brings daily activity, sleep, and recorded medication adherence into the comparison. Read the changes together. Ask which baseline step count the decline was calculated from and how many doses were scheduled. These risk flags guide a check-in. Several causes can produce similar patterns. The visit reveals knee pain, and the doctor diagnoses arthritis. Comparing the costs illustrates possible prevention value. Estimating return on investment also requires monitoring expense and the probability of preventing a fracture through the service.\n\nRead the chapter: https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html\nInteractive animation: https://iotclass.org/animations/reviewing-resident-monitoring-changes.html",
+ "chapter_link": "https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html",
+ "animation_link": "https://iotclass.org/animations/reviewing-resident-monitoring-changes.html",
+ "playlist": "IoT Class: apps-connected-health",
+ "thumbnail": "reviewing-resident-monitoring-changes-16x9-thumb.png",
+ "source_ref": "MD-11248",
+ "platforms": {
+  "youtube": {
+   "file": "reviewing-resident-monitoring-changes-16x9.mp4",
+   "captions": "reviewing-resident-monitoring-changes-16x9.srt",
+   "title": "Reviewing Resident Monitoring Changes",
+   "description": "Start with her usual routine so later observations have a personal reference. The baseline brings daily activity, sleep, and recorded medication adherence into the comparison. Read the changes together. Ask which baseline step count the decline was calculated from and how many doses were scheduled. These risk flags guide a check-in. Several causes can produce similar patterns. The visit reveals knee pain, and the doctor diagnoses arthritis. Comparing the costs illustrates possible prevention value. Estimating return on investment also requires monitoring expense and the probability of preventing a fracture through the service.\n\nRead the chapter: https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html\nInteractive animation: https://iotclass.org/animations/reviewing-resident-monitoring-changes.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AppsConnectedHealth"
+   ],
+   "playlist": "IoT Class: apps-connected-health",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "reviewing-resident-monitoring-changes-9x16.mp4",
+   "captions": "reviewing-resident-monitoring-changes-9x16.srt",
+   "title": "Reviewing Resident Monitoring Changes #Shorts",
+   "description": "Start with her usual routine so later observations have a personal reference. The baseline brings daily activity, sleep, and recorded medication adherence into the comparison. Read the changes together. Ask which baseline step count the decline was calculated from and how many doses were scheduled. These risk flags guide a check-in. Several causes can produce similar patterns. The visit reveals knee pain, and the doctor diagnoses arthritis. Comparing the costs illustrates possible prevention value. Estimating return on investment also requires monitoring expense and the probability of preventing a fracture through the service.\n\nRead the chapter: https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html\nInteractive animation: https://iotclass.org/animations/reviewing-resident-monitoring-changes.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AppsConnectedHealth",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "reviewing-resident-monitoring-changes-9x16.mp4",
+   "caption": "Reviewing Resident Monitoring Changes #IoT #InternetOfThings #IoTClass #AppsConnectedHealth https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html"
+  },
+  "instagram_reels": {
+   "file": "reviewing-resident-monitoring-changes-9x16.mp4",
+   "caption": "Reviewing Resident Monitoring Changes\n\nStart with her usual routine so later observations have a personal reference. The baseline brings daily activity, sleep, and recorded medication adherence into the comparison. Read the changes together. Ask which baseline step count the decline was calculated from and how many doses were scheduled. These risk flags guide a check-in. Several causes can produce similar patterns. The visit reveals knee pain, and the doctor diagnoses arthritis. Comparing the costs illustrates possible prevention value. Estimating return on investment also requires monitoring expense and the probability of preventing a fracture through the service.\n\n#IoT #InternetOfThings #IoTClass #AppsConnectedHealth\nChapter link: https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

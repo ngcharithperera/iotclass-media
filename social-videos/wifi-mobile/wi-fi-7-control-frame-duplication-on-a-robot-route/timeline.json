@@ -1,0 +1,42 @@
+{
+ "slug": "wi-fi-7-control-frame-duplication-on-a-robot-route",
+ "frames": [
+  {
+   "heading": "Single-link baseline",
+   "caption": "In the baseline, busy video traffic delays a control frame on 5 GHz.",
+   "start": 0,
+   "end": 7.05
+  },
+  {
+   "heading": "Wi-Fi 7 MLO · selected control frame duplication",
+   "caption": "With Multi-Link Operation, the controller in this example sends a copy of the selected control frame on each link.",
+   "start": 7.05,
+   "end": 16.05
+  },
+  {
+   "heading": "The less delayed copy arrives first",
+   "caption": "When 6 GHz delivers first, it can mask the delay on 5 GHz.",
+   "start": 16.05,
+   "end": 23.1
+  },
+  {
+   "heading": "Match the later duplicate",
+   "caption": "In this example, the receiver discards the later duplicate after delivering the first copy.",
+   "start": 23.1,
+   "end": 30.5
+  },
+  {
+   "heading": "Fault replay with the same contention",
+   "caption": "If 6 GHz disappears while 5 GHz is busy, the control frame may still be late and the fallback needs testing.",
+   "start": 30.5,
+   "end": 39.5
+  },
+  {
+   "heading": "Measure the installed route",
+   "caption": "Use the same workload with and without duplication on the real route and under faults to compare long delays, missed deadlines and undelivered control frames.",
+   "start": 39.5,
+   "end": 48.5
+  }
+ ],
+ "title": "Wi-Fi 7 Control Frame Duplication on a Robot Route"
+}

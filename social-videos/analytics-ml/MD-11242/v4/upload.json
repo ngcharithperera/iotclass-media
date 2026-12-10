@@ -1,0 +1,27 @@
+{
+ "id": "MD-11242",
+ "slug": "labelling-windows-across-a-movement-change",
+ "title": "Labelling Windows Across a Movement Change",
+ "description": "See how a phone's motion readings are grouped, and how to handle a chunk that contains both stillness and movement.\n\nFull lesson: https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html",
+ "tags": [
+  "mobile sensing",
+  "motion",
+  "labels",
+  "windows",
+  "data",
+  "learning"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "labelling-windows-across-a-movement-change-16x9.mp4",
+  "9x16": "labelling-windows-across-a-movement-change-9x16.mp4",
+  "captions": "labelling-windows-across-a-movement-change.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v4"
+}

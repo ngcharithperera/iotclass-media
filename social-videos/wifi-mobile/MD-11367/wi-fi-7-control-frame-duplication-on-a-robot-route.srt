@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can busy video delay a robot's instruction?
+
+2
+00:00:04,500 --> 00:00:10,800
+Busy video can delay a robot's instruction on one wireless path.
+
+3
+00:00:10,800 --> 00:00:17,400
+The controller sends a copy of the instruction along each wireless path.
+
+4
+00:00:17,400 --> 00:00:23,400
+The first copy is delivered; the later copy is discarded.
+
+5
+00:00:23,400 --> 00:00:30,000
+Test both paths on the real route, including when one stops working.
+
+6
+00:00:30,000 --> 00:00:34,000
+Read the full lesson on iotclass.org

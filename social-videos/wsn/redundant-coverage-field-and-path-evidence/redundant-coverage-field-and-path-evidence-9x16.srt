@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:07,050
+The claim asks for backup sensing across the monitored room during normal operation.
+
+2
+00:00:07,050 --> 00:00:14,800
+Use the drawing to choose where to check coverage, including weak locations around the room.
+
+3
+00:00:14,800 --> 00:00:21,500
+Check which installed sensors are awake during the schedule the claim covers.
+
+4
+00:00:21,500 --> 00:00:28,900
+Central overlap leaves edge and corner coverage unresolved. Check readings at the weak locations.
+
+5
+00:00:28,900 --> 00:00:36,650
+The example gives no gateway result. Verify whether awake sensors can report through the gateway.
+
+6
+00:00:36,650 --> 00:00:45,650
+Hold broad approval. Narrow only where independent awake sensing and gateway reachability have been verified. Gather repair evidence when no zone passes all checks.
+
+7
+00:00:45,650 --> 00:00:54,650
+Reopen the review after sensor movement, a schedule change, an equipment layout change, a failed reading or gateway relocation.

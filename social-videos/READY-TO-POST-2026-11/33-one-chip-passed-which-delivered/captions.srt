@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+One chip passed a test. What about the other delivered parts?
+
+2
+00:00:04,500 --> 00:00:11,100
+A chip passed a test. Which delivered parts does that result cover?
+
+3
+00:00:11,100 --> 00:00:17,100
+A record links the tested chip to its delivered batch.
+
+4
+00:00:17,100 --> 00:00:23,400
+The pass covers only the chip tested, under the conditions reported.
+
+5
+00:00:23,400 --> 00:00:30,900
+Keep a written link to the delivered batch, but remember only the tested chip passed.
+
+6
+00:00:30,900 --> 00:00:34,900
+Read the full lesson on iotclass.org

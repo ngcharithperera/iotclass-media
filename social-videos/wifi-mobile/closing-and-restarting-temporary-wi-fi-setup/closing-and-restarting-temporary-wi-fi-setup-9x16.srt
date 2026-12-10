@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:05,300
+Installation starts with the temporary setup path closed.
+
+2
+00:00:05,300 --> 00:00:13,050
+The installer opens a bounded setup session after proving possession or completing the pairing step.
+
+3
+00:00:13,050 --> 00:00:21,850
+Protect the credential during setup and keep it out of logs, UI screenshots, source code and support messages.
+
+4
+00:00:21,850 --> 00:00:28,550
+Check access after each exit. Each branch closes the temporary setup path.
+
+5
+00:00:28,550 --> 00:00:34,200
+The unauthorized restart is blocked, and access stays closed.
+
+6
+00:00:34,200 --> 00:00:40,550
+Fresh authorization opens a new session. Check previous credential handling separately.
+
+7
+00:00:40,550 --> 00:00:49,550
+Accept the setup path only when the evidence shows that every exit closes access, restart requires fresh authorization, and no permanent management path stays open.

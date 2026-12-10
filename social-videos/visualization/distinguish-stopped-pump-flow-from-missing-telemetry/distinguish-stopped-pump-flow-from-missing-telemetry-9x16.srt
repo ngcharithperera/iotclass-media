@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,750
+The fresh flow measurement supports Running. The heartbeat separately shows that the source is reporting.
+
+2
+00:00:07,750 --> 00:00:15,850
+The fresh zero reading supports Stopped. The current heartbeat separately confirms that the source is reporting.
+
+3
+00:00:15,850 --> 00:00:22,550
+The last measured flow was zero. Its age leaves current flow unconfirmed.
+
+4
+00:00:22,550 --> 00:00:31,550
+Flow evidence is missing. The heartbeat alert describes the heartbeat stream, and the old zero remains available as history.
+
+5
+00:00:31,550 --> 00:00:39,650
+The heartbeat is back. A fresh usable flow report is still needed to confirm current flow.
+
+6
+00:00:39,650 --> 00:00:47,750
+Fresh zero supports Stopped again. The sequence shows a missed flow report that was never replayed.

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What if the object has moved since your sensors measured it?
+
+2
+00:00:04,500 --> 00:00:10,500
+The object keeps moving after its sensor readings are captured.
+
+3
+00:00:10,500 --> 00:00:17,400
+Use time since capture and speed to find how far the object moved.
+
+4
+00:00:17,400 --> 00:00:24,300
+The object moved 0.192 metres since the camera reading, exceeding the 0.10-metre limit.
+
+5
+00:00:24,300 --> 00:00:31,500
+Check how far an object moved since each reading was taken before combining readings.
+
+6
+00:00:31,500 --> 00:00:35,500
+Read the full lesson on iotclass.org

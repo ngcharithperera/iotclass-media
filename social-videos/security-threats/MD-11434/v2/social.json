@@ -1,0 +1,109 @@
+{
+ "slug": "gateway-key-location-and-access-evidence",
+ "hook": "Who can read your device's secret key?",
+ "beats": [
+  {
+   "text": "Check where the device keeps its secret key and who can read or copy it.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "key"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Device"
+     },
+     {
+      "icon": "key",
+      "label": "Secret key"
+     },
+     {
+      "icon": "person",
+      "label": "Who can read?"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Knowing where the key is stored doesn't show who can read it.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "key location"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "key",
+      "label": "Key location"
+     },
+     {
+      "icon": "document",
+      "label": "Access proof"
+     },
+     {
+      "icon": "warning",
+      "label": "Missing"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Being allowed to use a key isn't the same as being able to read or copy it.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "protected operation",
+    "raw read"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "lock",
+      "label": "Use key"
+     },
+     {
+      "icon": "key",
+      "label": "Read key"
+     }
+    ],
+    "arrows": false
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Write down what you still need to check before deciding the device is safe.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "remaining physical-access risk"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/security-threats/iot-security-hardware-review-side-channels.html"
+ },
+ "meta": {
+  "title": "Where Is Your Device's Secret Key?",
+  "description": "Learn why a device's key location and proof of who can read it are separate security questions.",
+  "tags": [
+   "security",
+   "hardware",
+   "keys",
+   "devices",
+   "access",
+   "evidence"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, personal security question that creates curiosity.",
+ "batch": 1
+}

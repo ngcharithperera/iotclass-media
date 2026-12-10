@@ -1,0 +1,48 @@
+{
+ "slug": "verifying-sensor-rotation-handoffs-and-coverage-gaps",
+ "frames": [
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "Set A is active. Its two independent sensing paths meet the zone’s k = 2 requirement at the marked point.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "Request B’s wake while A continues to cover the zone.",
+   "start": 9,
+   "end": 15
+  },
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "Verify B against the zone’s coverage requirement while A is still live.",
+   "start": 15,
+   "end": 21.7
+  },
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "Confirm B as the live set, then let A sleep. The required coverage holds through the handoff.",
+   "start": 21.7,
+   "end": 30.15
+  },
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "A weak cell prevents B from waking in this replay. Hold A awake and flag B for repair review.",
+   "start": 30.15,
+   "end": 39.15
+  },
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "A sleeps too early. The app still shows its last report until the independent controller detects the gap, raises an alert and requests the reserve wake.",
+   "start": 39.15,
+   "end": 48.15
+  },
+  {
+   "heading": "Verifying Coverage During a Sensor Rotation",
+   "caption": "Log how long the marked point stayed below the required coverage. Record B in the app after whole-zone verification and keep repair and retest open.",
+   "start": 48.15,
+   "end": 57.15
+  }
+ ],
+ "title": "Verifying Coverage During a Sensor Rotation"
+}

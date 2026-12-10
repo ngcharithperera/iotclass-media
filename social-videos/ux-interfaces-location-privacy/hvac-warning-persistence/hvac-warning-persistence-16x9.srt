@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,700
+The measured temperature band, the warning timer and the alert are separate.
+
+2
+00:00:06,700 --> 00:00:15,500
+Both readings enter the warning band at 27 °C. The persistence timer starts and the warning is pending.
+
+3
+00:00:15,500 --> 00:00:23,600
+Recovery before the delay resets the timer. A later warning-band excursion would start a fresh timer.
+
+4
+00:00:23,600 --> 00:00:32,600
+The sustained reading emits a warning as soon as it has stayed in the warning band for 2 minutes.
+
+5
+00:00:32,600 --> 00:00:40,350
+The delay applies to warnings in this example. A critical reading calls for immediate action.
+
+6
+00:00:40,350 --> 00:00:49,350
+Persistence checks time spent in violation. Hysteresis uses separate enter and exit thresholds to reduce repeated toggling near a boundary.
+
+7
+00:00:49,350 --> 00:00:58,350
+A delay cannot fix a misplaced threshold. If the validated comfort study supports operation at this temperature, revise the warning limit within the evidence and retain critical alerts.

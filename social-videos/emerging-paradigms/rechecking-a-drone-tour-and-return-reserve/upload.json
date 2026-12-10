@@ -1,0 +1,56 @@
+{
+ "id": "rechecking-a-drone-tour-and-return-reserve",
+ "module": "emerging-paradigms",
+ "language": "en",
+ "title": "Rechecking a Drone Tour After a Slow Transfer",
+ "description": "The proposed tour passes the launch time check with 20% held back. After each stop, the planner updates the battery state and estimates the return from the aircraft’s current position. A weak link can lengthen the transfer. The timeout ends this attempt, and the retry still counts against the remaining battery. The headwind extends the homeward flight at fixed airspeed. Returning from B still fits, while collecting at C and D before returning from D exceeds the remaining battery. The shorter route through C fits without a retry allowance. Adding that allowance uses more energy than remains, so the drone returns now and defers the missed stops. The aircraft returned safely. Recovery remains incomplete until the missing readings are accounted for.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/corad-drone-flight-planning.html\nInteractive animation: https://iotclass.org/animations/rechecking-a-drone-tour-and-return-reserve.html",
+ "chapter_link": "https://iotclass.org/emerging-paradigms/corad-drone-flight-planning.html",
+ "animation_link": "https://iotclass.org/animations/rechecking-a-drone-tour-and-return-reserve.html",
+ "playlist": "IoT Class: emerging-paradigms",
+ "thumbnail": "rechecking-a-drone-tour-and-return-reserve-16x9-thumb.png",
+ "source_ref": "MD-11412",
+ "platforms": {
+  "youtube": {
+   "file": "rechecking-a-drone-tour-and-return-reserve-16x9.mp4",
+   "captions": "rechecking-a-drone-tour-and-return-reserve-16x9.srt",
+   "title": "Rechecking a Drone Tour After a Slow Transfer",
+   "description": "The proposed tour passes the launch time check with 20% held back. After each stop, the planner updates the battery state and estimates the return from the aircraft’s current position. A weak link can lengthen the transfer. The timeout ends this attempt, and the retry still counts against the remaining battery. The headwind extends the homeward flight at fixed airspeed. Returning from B still fits, while collecting at C and D before returning from D exceeds the remaining battery. The shorter route through C fits without a retry allowance. Adding that allowance uses more energy than remains, so the drone returns now and defers the missed stops. The aircraft returned safely. Recovery remains incomplete until the missing readings are accounted for.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/corad-drone-flight-planning.html\nInteractive animation: https://iotclass.org/animations/rechecking-a-drone-tour-and-return-reserve.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms"
+   ],
+   "playlist": "IoT Class: emerging-paradigms",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "rechecking-a-drone-tour-and-return-reserve-9x16.mp4",
+   "captions": "rechecking-a-drone-tour-and-return-reserve-9x16.srt",
+   "title": "Rechecking a Drone Tour After a Slow Transfer #Shorts",
+   "description": "The proposed tour passes the launch time check with 20% held back. After each stop, the planner updates the battery state and estimates the return from the aircraft’s current position. A weak link can lengthen the transfer. The timeout ends this attempt, and the retry still counts against the remaining battery. The headwind extends the homeward flight at fixed airspeed. Returning from B still fits, while collecting at C and D before returning from D exceeds the remaining battery. The shorter route through C fits without a retry allowance. Adding that allowance uses more energy than remains, so the drone returns now and defers the missed stops. The aircraft returned safely. Recovery remains incomplete until the missing readings are accounted for.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/corad-drone-flight-planning.html\nInteractive animation: https://iotclass.org/animations/rechecking-a-drone-tour-and-return-reserve.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "rechecking-a-drone-tour-and-return-reserve-9x16.mp4",
+   "caption": "Rechecking a Drone Tour After a Slow Transfer #IoT #InternetOfThings #IoTClass #EmergingParadigms https://iotclass.org/emerging-paradigms/corad-drone-flight-planning.html"
+  },
+  "instagram_reels": {
+   "file": "rechecking-a-drone-tour-and-return-reserve-9x16.mp4",
+   "caption": "Rechecking a Drone Tour After a Slow Transfer\n\nThe proposed tour passes the launch time check with 20% held back. After each stop, the planner updates the battery state and estimates the return from the aircraft’s current position. A weak link can lengthen the transfer. The timeout ends this attempt, and the retry still counts against the remaining battery. The headwind extends the homeward flight at fixed airspeed. Returning from B still fits, while collecting at C and D before returning from D exceeds the remaining battery. The shorter route through C fits without a retry allowance. Adding that allowance uses more energy than remains, so the drone returns now and defers the missed stops. The aircraft returned safely. Recovery remains incomplete until the missing readings are accounted for.\n\n#IoT #InternetOfThings #IoTClass #EmergingParadigms\nChapter link: https://iotclass.org/emerging-paradigms/corad-drone-flight-planning.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

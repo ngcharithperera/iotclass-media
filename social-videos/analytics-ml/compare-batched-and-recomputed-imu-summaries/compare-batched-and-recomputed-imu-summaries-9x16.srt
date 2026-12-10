@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+Each one-second summary holds nine values in 18 bytes. Watch what happens to those values when we send less often.
+
+2
+00:00:09,000 --> 00:00:17,450
+Ten seconds of summaries make a 180-byte bundle. The example’s airtime assumption gives a 6% duty cycle.
+
+3
+00:00:17,450 --> 00:00:26,450
+A minute’s bundle is too large for the example’s single frame. It still contains the same stream of summary values.
+
+4
+00:00:26,450 --> 00:00:35,450
+Recomputing across the full minute produces one 18-byte summary from the raw samples. Fewer values now leave the device.
+
+5
+00:00:35,450 --> 00:00:44,450
+A longer window saves airtime in this estimate. Check that the summary still preserves the motion evidence and verify the deployed radio budget.

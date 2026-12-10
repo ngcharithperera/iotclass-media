@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What happens after a message is sent?
+
+2
+00:00:04,500 --> 00:00:10,800
+Sending a message that asks for a receipt starts the wait.
+
+3
+00:00:10,800 --> 00:00:17,700
+If no receipt arrives, the sender sends again and doubles the next wait.
+
+4
+00:00:17,700 --> 00:00:24,900
+Even after the last resend, a matching receipt can still show the message arrived.
+
+5
+00:00:24,900 --> 00:00:30,900
+Plan what the sender should do if delivery remains unconfirmed.
+
+6
+00:00:30,900 --> 00:00:34,900
+Read the full lesson on iotclass.org

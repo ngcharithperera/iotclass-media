@@ -1,0 +1,114 @@
+{
+ "slug": "trace-sleeping-node-command-outcomes",
+ "hook": "Can a sleeping device miss an instruction?",
+ "beats": [
+  {
+   "text": "A sleeping device can miss an instruction, even if it regularly sends reports when awake.",
+   "cites": [
+    1,
+    2
+   ],
+   "key_terms": [
+    "node",
+    "downlink"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Asleep"
+     },
+     {
+      "icon": "document",
+      "label": "Instruction"
+     },
+     {
+      "icon": "cross",
+      "label": "Missed"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A device can discard an instruction that arrives too late.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "expiry"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Instruction"
+     },
+     {
+      "icon": "clock",
+      "label": "Too late"
+     },
+     {
+      "icon": "cross",
+      "label": "Discarded"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "No reply doesn't prove failure: the device may have followed the instruction, but its reply got lost.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "acknowledgement"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Done"
+     },
+     {
+      "icon": "packet",
+      "label": "Reply"
+     },
+     {
+      "icon": "cross",
+      "label": "Lost"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Silence alone cannot tell you whether a device followed an instruction.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "acknowledgement"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wsn/wsn-fund-architecture.html"
+ },
+ "meta": {
+  "title": "Did the sleeping device follow the instruction?",
+  "description": "See how a sleeping device can miss an instruction, discard it if it arrives too late, or follow it even when its reply is lost.",
+  "tags": [
+   "iot",
+   "sensors",
+   "wireless",
+   "sleep",
+   "commands",
+   "communication"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question is clear and relatable, and the possibility of a sleeping device missing an instruction invites curiosity.",
+ "batch": 1
+}

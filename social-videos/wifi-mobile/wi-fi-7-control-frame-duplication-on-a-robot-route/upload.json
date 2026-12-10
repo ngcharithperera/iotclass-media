@@ -1,0 +1,56 @@
+{
+ "id": "wi-fi-7-control-frame-duplication-on-a-robot-route",
+ "module": "wifi-mobile",
+ "language": "en",
+ "title": "Wi-Fi 7 Control Frame Duplication on a Robot Route",
+ "description": "In the baseline, busy video traffic delays a control frame on 5 GHz. With Multi-Link Operation, the controller in this example sends a copy of the selected control frame on each link. When 6 GHz delivers first, it can mask the delay on 5 GHz. In this example, the receiver discards the later duplicate after delivering the first copy. If 6 GHz disappears while 5 GHz is busy, the control frame may still be late and the fallback needs testing. Use the same workload with and without duplication on the real route and under faults to compare long delays, missed deadlines and undelivered control frames.\n\nRead the chapter: https://iotclass.org/wifi-mobile/wifi-6e-7.html\nInteractive animation: https://iotclass.org/animations/wi-fi-7-control-frame-duplication-on-a-robot-route.html",
+ "chapter_link": "https://iotclass.org/wifi-mobile/wifi-6e-7.html",
+ "animation_link": "https://iotclass.org/animations/wi-fi-7-control-frame-duplication-on-a-robot-route.html",
+ "playlist": "IoT Class: wifi-mobile",
+ "thumbnail": "wi-fi-7-control-frame-duplication-on-a-robot-route-16x9-thumb.png",
+ "source_ref": "MD-11367",
+ "platforms": {
+  "youtube": {
+   "file": "wi-fi-7-control-frame-duplication-on-a-robot-route-16x9.mp4",
+   "captions": "wi-fi-7-control-frame-duplication-on-a-robot-route-16x9.srt",
+   "title": "Wi-Fi 7 Control Frame Duplication on a Robot Route",
+   "description": "In the baseline, busy video traffic delays a control frame on 5 GHz. With Multi-Link Operation, the controller in this example sends a copy of the selected control frame on each link. When 6 GHz delivers first, it can mask the delay on 5 GHz. In this example, the receiver discards the later duplicate after delivering the first copy. If 6 GHz disappears while 5 GHz is busy, the control frame may still be late and the fallback needs testing. Use the same workload with and without duplication on the real route and under faults to compare long delays, missed deadlines and undelivered control frames.\n\nRead the chapter: https://iotclass.org/wifi-mobile/wifi-6e-7.html\nInteractive animation: https://iotclass.org/animations/wi-fi-7-control-frame-duplication-on-a-robot-route.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile"
+   ],
+   "playlist": "IoT Class: wifi-mobile",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "wi-fi-7-control-frame-duplication-on-a-robot-route-9x16.mp4",
+   "captions": "wi-fi-7-control-frame-duplication-on-a-robot-route-9x16.srt",
+   "title": "Wi-Fi 7 Control Frame Duplication on a Robot Route #Shorts",
+   "description": "In the baseline, busy video traffic delays a control frame on 5 GHz. With Multi-Link Operation, the controller in this example sends a copy of the selected control frame on each link. When 6 GHz delivers first, it can mask the delay on 5 GHz. In this example, the receiver discards the later duplicate after delivering the first copy. If 6 GHz disappears while 5 GHz is busy, the control frame may still be late and the fallback needs testing. Use the same workload with and without duplication on the real route and under faults to compare long delays, missed deadlines and undelivered control frames.\n\nRead the chapter: https://iotclass.org/wifi-mobile/wifi-6e-7.html\nInteractive animation: https://iotclass.org/animations/wi-fi-7-control-frame-duplication-on-a-robot-route.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "wi-fi-7-control-frame-duplication-on-a-robot-route-9x16.mp4",
+   "caption": "Wi-Fi 7 Control Frame Duplication on a Robot Route #IoT #InternetOfThings #IoTClass #WifiMobile https://iotclass.org/wifi-mobile/wifi-6e-7.html"
+  },
+  "instagram_reels": {
+   "file": "wi-fi-7-control-frame-duplication-on-a-robot-route-9x16.mp4",
+   "caption": "Wi-Fi 7 Control Frame Duplication on a Robot Route\n\nIn the baseline, busy video traffic delays a control frame on 5 GHz. With Multi-Link Operation, the controller in this example sends a copy of the selected control frame on each link. When 6 GHz delivers first, it can mask the delay on 5 GHz. In this example, the receiver discards the later duplicate after delivering the first copy. If 6 GHz disappears while 5 GHz is busy, the control frame may still be late and the fallback needs testing. Use the same workload with and without duplication on the real route and under faults to compare long delays, missed deadlines and undelivered control frames.\n\n#IoT #InternetOfThings #IoTClass #WifiMobile\nChapter link: https://iotclass.org/wifi-mobile/wifi-6e-7.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

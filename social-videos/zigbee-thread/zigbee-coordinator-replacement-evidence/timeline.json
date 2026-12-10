@@ -1,0 +1,36 @@
+{
+ "slug": "zigbee-coordinator-replacement-evidence",
+ "frames": [
+  {
+   "heading": "Zigbee Coordinator Replacement Evidence",
+   "caption": "Before replacement, the router relays traffic, while the coordinator’s Trust Center handles joining and key management.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Zigbee Coordinator Replacement Evidence",
+   "caption": "Existing routers can keep forwarding when the coordinator is lost. Trust Center service can still be disrupted.",
+   "start": 8.1,
+   "end": 16.549999999999997
+  },
+  {
+   "heading": "Zigbee Coordinator Replacement Evidence",
+   "caption": "The receiving router still remembers a higher counter for the same sender and key context. Replay check rejects this frame.",
+   "start": 16.549999999999997,
+   "end": 25.549999999999997
+  },
+  {
+   "heading": "Zigbee Coordinator Replacement Evidence",
+   "caption": "In the chapter’s recovery check, resumed secured traffic without rejoining supports recovered identity for the tested devices.",
+   "start": 25.549999999999997,
+   "end": 34
+  },
+  {
+   "heading": "Zigbee Coordinator Replacement Evidence",
+   "caption": "Record the tested devices and open checks before renewing the deployment claim. Keep untested site segments outside that claim.",
+   "start": 34,
+   "end": 43
+  }
+ ],
+ "title": "Zigbee Coordinator Replacement Evidence"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "MD-11325",
+ "slug": "locate-failures-in-platform-planes",
+ "title": "Locate Failures in Platform Planes",
+ "description": "See how permissions, outdated device status, and disabled accounts affect different parts of a connected system.\n\nFull lesson: https://iotclass.org/emerging-paradigms/m2m-comm-platforms.html",
+ "tags": [
+  "iot",
+  "devices",
+  "permissions",
+  "platforms",
+  "troubleshooting"
+ ],
+ "chapter_link": "https://iotclass.org/emerging-paradigms/m2m-comm-platforms.html",
+ "playlist": "IoT Class: Emerging Paradigms",
+ "language": "en",
+ "files": {
+  "landscape": "locate-failures-in-platform-planes-16x9.mp4",
+  "9x16": "locate-failures-in-platform-planes-9x16.mp4",
+  "captions": "locate-failures-in-platform-planes.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 4,
+ "batch": 1
+}

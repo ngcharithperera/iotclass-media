@@ -1,0 +1,56 @@
+{
+ "id": "trace-a-scheduled-read-into-a-ring-buffer",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Trace a Scheduled Read Into a Ring Buffer",
+ "description": "Separate sampling and forwarding schedules The sample schedule determines when the device takes a reading. The forwarding schedule determines when it sends data. Read on the timer interrupt A hardware timer interrupt triggers the read while the upload is still pending. Complete a configured DMA transfer When the peripheral supports DMA and it is configured, the reading can move directly to memory while the processor does other work. Predict the full-buffer overwrite The buffer is full and the write marker has wrapped around. Which reading will the next sample overwrite? Commit the next reading The new reading overwrites the oldest. Local sampling continues, and the buffer now holds a newer window. Read the retained window When forwarding is due, the rolling buffer can supply only readings it still holds. Preserve any trace needed for review before it is overwritten.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-device-architecture.html\nInteractive animation: https://iotclass.org/animations/trace-a-scheduled-read-into-a-ring-buffer.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-device-architecture.html",
+ "animation_link": "https://iotclass.org/animations/trace-a-scheduled-read-into-a-ring-buffer.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "trace-a-scheduled-read-into-a-ring-buffer-16x9-thumb.png",
+ "source_ref": "MD-11225",
+ "platforms": {
+  "youtube": {
+   "file": "trace-a-scheduled-read-into-a-ring-buffer-16x9.mp4",
+   "captions": "trace-a-scheduled-read-into-a-ring-buffer-16x9.srt",
+   "title": "Trace a Scheduled Read Into a Ring Buffer",
+   "description": "Separate sampling and forwarding schedules The sample schedule determines when the device takes a reading. The forwarding schedule determines when it sends data. Read on the timer interrupt A hardware timer interrupt triggers the read while the upload is still pending. Complete a configured DMA transfer When the peripheral supports DMA and it is configured, the reading can move directly to memory while the processor does other work. Predict the full-buffer overwrite The buffer is full and the write marker has wrapped around. Which reading will the next sample overwrite? Commit the next reading The new reading overwrites the oldest. Local sampling continues, and the buffer now holds a newer window. Read the retained window When forwarding is due, the rolling buffer can supply only readings it still holds. Preserve any trace needed for review before it is overwritten.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-device-architecture.html\nInteractive animation: https://iotclass.org/animations/trace-a-scheduled-read-into-a-ring-buffer.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "trace-a-scheduled-read-into-a-ring-buffer-9x16.mp4",
+   "captions": "trace-a-scheduled-read-into-a-ring-buffer-9x16.srt",
+   "title": "Trace a Scheduled Read Into a Ring Buffer #Shorts",
+   "description": "Separate sampling and forwarding schedules The sample schedule determines when the device takes a reading. The forwarding schedule determines when it sends data. Read on the timer interrupt A hardware timer interrupt triggers the read while the upload is still pending. Complete a configured DMA transfer When the peripheral supports DMA and it is configured, the reading can move directly to memory while the processor does other work. Predict the full-buffer overwrite The buffer is full and the write marker has wrapped around. Which reading will the next sample overwrite? Commit the next reading The new reading overwrites the oldest. Local sampling continues, and the buffer now holds a newer window. Read the retained window When forwarding is due, the rolling buffer can supply only readings it still holds. Preserve any trace needed for review before it is overwritten.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-device-architecture.html\nInteractive animation: https://iotclass.org/animations/trace-a-scheduled-read-into-a-ring-buffer.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "trace-a-scheduled-read-into-a-ring-buffer-9x16.mp4",
+   "caption": "Trace a Scheduled Read Into a Ring Buffer #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/edge-acq-device-architecture.html"
+  },
+  "instagram_reels": {
+   "file": "trace-a-scheduled-read-into-a-ring-buffer-9x16.mp4",
+   "caption": "Trace a Scheduled Read Into a Ring Buffer\n\nSeparate sampling and forwarding schedules The sample schedule determines when the device takes a reading. The forwarding schedule determines when it sends data. Read on the timer interrupt A hardware timer interrupt triggers the read while the upload is still pending. Complete a configured DMA transfer When the peripheral supports DMA and it is configured, the reading can move directly to memory while the processor does other work. Predict the full-buffer overwrite The buffer is full and the write marker has wrapped around. Which reading will the next sample overwrite? Commit the next reading The new reading overwrites the oldest. Local sampling continues, and the buffer now holds a newer window. Read the retained window When forwarding is due, the rolling buffer can supply only readings it still holds. Preserve any trace needed for review before it is overwritten.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/edge-acq-device-architecture.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

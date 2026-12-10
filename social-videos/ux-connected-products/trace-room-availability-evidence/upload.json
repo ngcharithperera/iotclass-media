@@ -1,0 +1,56 @@
+{
+ "id": "trace-room-availability-evidence",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Trace Room Availability Evidence",
+ "description": "The sensor measures motion. The review starts with that observation and its capture time. The gateway infers availability from motion and passes along the observation that supports its inference. The broker is holding an inferred availability update. The dashboard still shows an earlier result with its own evidence. The rule requests a change to the room indicator. A report from the indicator would show whether the command was applied. During the outage, the display depends on the evidence it still has. Which actions can the device or gateway still perform locally? An update delivered after reconnect can carry expired evidence. Without any usable evidence, the display reports Unknown.\n\nRead the chapter: https://iotclass.org/ux-connected-products/iot-design-models-evidence.html\nInteractive animation: https://iotclass.org/animations/trace-room-availability-evidence.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/iot-design-models-evidence.html",
+ "animation_link": "https://iotclass.org/animations/trace-room-availability-evidence.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "trace-room-availability-evidence-16x9-thumb.png",
+ "source_ref": "MD-11289",
+ "platforms": {
+  "youtube": {
+   "file": "trace-room-availability-evidence-16x9.mp4",
+   "captions": "trace-room-availability-evidence-16x9.srt",
+   "title": "Trace Room Availability Evidence",
+   "description": "The sensor measures motion. The review starts with that observation and its capture time. The gateway infers availability from motion and passes along the observation that supports its inference. The broker is holding an inferred availability update. The dashboard still shows an earlier result with its own evidence. The rule requests a change to the room indicator. A report from the indicator would show whether the command was applied. During the outage, the display depends on the evidence it still has. Which actions can the device or gateway still perform locally? An update delivered after reconnect can carry expired evidence. Without any usable evidence, the display reports Unknown.\n\nRead the chapter: https://iotclass.org/ux-connected-products/iot-design-models-evidence.html\nInteractive animation: https://iotclass.org/animations/trace-room-availability-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "trace-room-availability-evidence-9x16.mp4",
+   "captions": "trace-room-availability-evidence-9x16.srt",
+   "title": "Trace Room Availability Evidence #Shorts",
+   "description": "The sensor measures motion. The review starts with that observation and its capture time. The gateway infers availability from motion and passes along the observation that supports its inference. The broker is holding an inferred availability update. The dashboard still shows an earlier result with its own evidence. The rule requests a change to the room indicator. A report from the indicator would show whether the command was applied. During the outage, the display depends on the evidence it still has. Which actions can the device or gateway still perform locally? An update delivered after reconnect can carry expired evidence. Without any usable evidence, the display reports Unknown.\n\nRead the chapter: https://iotclass.org/ux-connected-products/iot-design-models-evidence.html\nInteractive animation: https://iotclass.org/animations/trace-room-availability-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "trace-room-availability-evidence-9x16.mp4",
+   "caption": "Trace Room Availability Evidence #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/iot-design-models-evidence.html"
+  },
+  "instagram_reels": {
+   "file": "trace-room-availability-evidence-9x16.mp4",
+   "caption": "Trace Room Availability Evidence\n\nThe sensor measures motion. The review starts with that observation and its capture time. The gateway infers availability from motion and passes along the observation that supports its inference. The broker is holding an inferred availability update. The dashboard still shows an earlier result with its own evidence. The rule requests a change to the room indicator. A report from the indicator would show whether the command was applied. During the outage, the display depends on the evidence it still has. Which actions can the device or gateway still perform locally? An update delivered after reconnect can carry expired evidence. Without any usable evidence, the display reports Unknown.\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/iot-design-models-evidence.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

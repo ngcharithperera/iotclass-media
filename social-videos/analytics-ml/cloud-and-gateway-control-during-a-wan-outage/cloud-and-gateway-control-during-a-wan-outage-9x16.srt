@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+The cold-store sensor reports 7.8 °C. Both designs must decide what to do about the same 5 °C limit.
+
+2
+00:00:09,000 --> 00:00:18,000
+With the WAN up, the cloud rule can compare the reading with the limit and return a compressor command.
+
+3
+00:00:18,000 --> 00:00:26,100
+The gateway can make the same threshold decision locally and send evidence separately for cloud analytics.
+
+4
+00:00:26,100 --> 00:00:35,100
+During the outage, the next reading is still 7.8 °C, above the 5 °C limit. Which lane can deliver a compressor decision for this reading?
+
+5
+00:00:35,100 --> 00:00:44,100
+The WAN outage blocks the cloud path. That design needs a safe fallback for this reading. The gateway issues a local decision and can buffer its evidence.
+
+6
+00:00:44,100 --> 00:00:51,850
+When the WAN returns, replay delivers the buffered evidence. The compressor decision already happened locally.

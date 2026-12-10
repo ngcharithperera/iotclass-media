@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+The normal payload profile is 40 bytes per node every five minutes. The payload describes the reading data. Other network traffic also uses the links.
+
+2
+00:00:09,000 --> 00:00:17,800
+Commissioning brings devices onto the network. When devices commission in the same window, their setup traffic can overlap.
+
+3
+00:00:17,800 --> 00:00:26,800
+In this mesh example, several sources share part of the route. The router before a constrained link can become the place where messages wait.
+
+4
+00:00:26,800 --> 00:00:35,800
+A queue grows while messages arrive faster than the link can forward them and there is room to hold them. Check both airtime and how many messages are waiting.
+
+5
+00:00:35,800 --> 00:00:44,800
+Stagger the starts in the proposed trial and keep the test alarm the same. Compare peak router queue depth and the time from the alarm event to the operator’s result.

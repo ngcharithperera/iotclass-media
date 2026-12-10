@@ -1,0 +1,56 @@
+{
+ "id": "gateway-outage-alarm-and-room-report-evidence",
+ "module": "design-methodology",
+ "language": "en",
+ "title": "Gateway-Outage Alarm and Room Report Evidence",
+ "description": "Start at the trigger. The alarm test requires confirmed receipt on the staff side by two seconds. Check how the gateway gets power, connects onward, reports failure and can be serviced. Keep the fire door closed for both runs. Send routine traffic and an urgent alarm together. Check each staff receipt against its own deadline. Repeat the same traffic with the gateway off. Check staff evidence for each message. The staff receipt view confirms the room report by its deadline. The alarm lacks confirmed staff-side receipt by its deadline, and a separate status panel shows uncertainty.\n\nRead the chapter: https://iotclass.org/design-methodology/network-prototype-strategy.html\nInteractive animation: https://iotclass.org/animations/gateway-outage-alarm-and-room-report-evidence.html",
+ "chapter_link": "https://iotclass.org/design-methodology/network-prototype-strategy.html",
+ "animation_link": "https://iotclass.org/animations/gateway-outage-alarm-and-room-report-evidence.html",
+ "playlist": "IoT Class: design-methodology",
+ "thumbnail": "gateway-outage-alarm-and-room-report-evidence-16x9-thumb.png",
+ "source_ref": "MD-11312",
+ "platforms": {
+  "youtube": {
+   "file": "gateway-outage-alarm-and-room-report-evidence-16x9.mp4",
+   "captions": "gateway-outage-alarm-and-room-report-evidence-16x9.srt",
+   "title": "Gateway-Outage Alarm and Room Report Evidence",
+   "description": "Start at the trigger. The alarm test requires confirmed receipt on the staff side by two seconds. Check how the gateway gets power, connects onward, reports failure and can be serviced. Keep the fire door closed for both runs. Send routine traffic and an urgent alarm together. Check each staff receipt against its own deadline. Repeat the same traffic with the gateway off. Check staff evidence for each message. The staff receipt view confirms the room report by its deadline. The alarm lacks confirmed staff-side receipt by its deadline, and a separate status panel shows uncertainty.\n\nRead the chapter: https://iotclass.org/design-methodology/network-prototype-strategy.html\nInteractive animation: https://iotclass.org/animations/gateway-outage-alarm-and-room-report-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology"
+   ],
+   "playlist": "IoT Class: design-methodology",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "gateway-outage-alarm-and-room-report-evidence-9x16.mp4",
+   "captions": "gateway-outage-alarm-and-room-report-evidence-9x16.srt",
+   "title": "Gateway-Outage Alarm and Room Report Evidence #Shorts",
+   "description": "Start at the trigger. The alarm test requires confirmed receipt on the staff side by two seconds. Check how the gateway gets power, connects onward, reports failure and can be serviced. Keep the fire door closed for both runs. Send routine traffic and an urgent alarm together. Check each staff receipt against its own deadline. Repeat the same traffic with the gateway off. Check staff evidence for each message. The staff receipt view confirms the room report by its deadline. The alarm lacks confirmed staff-side receipt by its deadline, and a separate status panel shows uncertainty.\n\nRead the chapter: https://iotclass.org/design-methodology/network-prototype-strategy.html\nInteractive animation: https://iotclass.org/animations/gateway-outage-alarm-and-room-report-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "gateway-outage-alarm-and-room-report-evidence-9x16.mp4",
+   "caption": "Gateway-Outage Alarm and Room Report Evidence #IoT #InternetOfThings #IoTClass #DesignMethodology https://iotclass.org/design-methodology/network-prototype-strategy.html"
+  },
+  "instagram_reels": {
+   "file": "gateway-outage-alarm-and-room-report-evidence-9x16.mp4",
+   "caption": "Gateway-Outage Alarm and Room Report Evidence\n\nStart at the trigger. The alarm test requires confirmed receipt on the staff side by two seconds. Check how the gateway gets power, connects onward, reports failure and can be serviced. Keep the fire door closed for both runs. Send routine traffic and an urgent alarm together. Check each staff receipt against its own deadline. Repeat the same traffic with the gateway off. Check staff evidence for each message. The staff receipt view confirms the room report by its deadline. The alarm lacks confirmed staff-side receipt by its deadline, and a separate status panel shows uncertainty.\n\n#IoT #InternetOfThings #IoTClass #DesignMethodology\nChapter link: https://iotclass.org/design-methodology/network-prototype-strategy.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "MD-11453",
+ "slug": "test-fixed-cabinet-radio-and-service",
+ "title": "Test a Cabinet Sensor at Its Installed Site",
+ "description": "Measure at the sensor's final position, check the service when reports stop, and test that reports return after a restart.\n\nFull lesson: https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html",
+ "tags": [
+  "wifi",
+  "sensor",
+  "iot",
+  "site-test",
+  "connectivity",
+  "service"
+ ],
+ "chapter_link": "https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html",
+ "playlist": "IoT Class: Wifi Mobile",
+ "language": "en",
+ "files": {
+  "landscape": "test-fixed-cabinet-radio-and-service-16x9.mp4",
+  "9x16": "test-fixed-cabinet-radio-and-service-9x16.mp4",
+  "captions": "test-fixed-cabinet-radio-and-service.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

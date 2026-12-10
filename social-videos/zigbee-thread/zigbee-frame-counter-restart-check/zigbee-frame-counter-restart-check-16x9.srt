@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,100
+The receiver remembers the last counter it accepted from this sender. We’ll call that value L.
+
+2
+00:00:08,100 --> 00:00:17,100
+H is greater than L, so it passes the counter check. Once the frame is accepted, the receiver remembers H.
+
+3
+00:00:17,100 --> 00:00:23,800
+An equal or lower counter is rejected. The receiver still remembers H.
+
+4
+00:00:23,800 --> 00:00:32,800
+In this reset case the sender goes back to zero, but the receiver still remembers H. The counter check can reject legitimate traffic.
+
+5
+00:00:32,800 --> 00:00:41,800
+After a rejoin, replacement, or restore, verify which sender identity and counter state apply. Retest the behavior you intend to approve.
+
+6
+00:00:41,800 --> 00:00:50,800
+Plan key action before the counter wraps. Record which lifecycle behavior was tested and who owns the next retest.

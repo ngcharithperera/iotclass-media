@@ -1,0 +1,105 @@
+{
+ "slug": "zigbee-analyzer-and-gateway-review",
+ "hook": "Why does the room sensor report only sometimes?",
+ "beats": [
+  {
+   "text": "Mark the time period when the room sensor reports only sometimes.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "sensor"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Room sensor"
+     },
+     {
+      "icon": "clock",
+      "label": "Time to review"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The message-checking tool (analyzer) shows repeated attempts to send.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "analyzer"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "magnifier",
+      "label": "Check messages"
+     },
+     {
+      "icon": "packet",
+      "label": "Repeated attempts"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Compare those attempts with missing reports in the same time period.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "gateway log"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Repeated attempts"
+     },
+     {
+      "icon": "document",
+      "label": "Missing reports"
+     },
+     {
+      "icon": "clock",
+      "label": "Same time period"
+     }
+    ],
+    "arrows": false
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Choose who will test again and check room conditions before updating the written account.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "retest"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html"
+ },
+ "meta": {
+  "title": "Room Sensor Missing Reports? Compare the Same Time Period",
+  "description": "Review a room sensor that reports only sometimes. Compare repeated attempts to send with missing reports during the same time period, then choose who will test again and check conditions in the room.",
+  "tags": [
+   "zigbee",
+   "sensors",
+   "diagnostics",
+   "messages",
+   "evidence",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "A sensor that reports only sometimes raises a clear, relatable troubleshooting question.",
+ "batch": 1
+}

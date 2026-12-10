@@ -1,0 +1,21 @@
+{
+ "slug": "reviewing-resident-monitoring-changes",
+ "errors": [],
+ "clipping": [],
+ "guide": "ada",
+ "poses": {
+  "hook": "work",
+  "beat": "work",
+  "take": "work"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 35.5,
+  "minOutPx": 42
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 35.5,
+  "minOutPx": 42
+ }
+}

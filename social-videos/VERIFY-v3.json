@@ -1,0 +1,1335 @@
+{
+ "slugs": {
+  "checking-an-lldp-switch-port-mismatch": {
+   "ref": "MD-11123",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "distinguishing-mqtt-packet-receipt-from-screen-state": {
+   "ref": "MD-11149",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "repeated-psg-validation-for-sleep-trends": {
+   "ref": "MD-11244",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "sign-in-and-report-permission-review": {
+   "ref": "MD-11257",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "federated-update-visibility-and-privacy-checks": {
+   "ref": "MD-11274",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "goodnight-scene-confirmation-evidence": {
+   "ref": "MD-11294",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "cloud-and-gateway-control-during-a-wan-outage": {
+   "ref": "MD-11304",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "missed-reporting-and-stale-status": {
+   "ref": "MD-11308",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "wi-fi-7-control-frame-duplication-on-a-robot-route": {
+   "ref": "MD-11367",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "asset-lookup-with-partial-node-replies": {
+   "ref": "MD-11386",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "testing-independence-of-management-controls": {
+   "ref": "MD-11443",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "distinguish-stopped-pump-flow-from-missing-telemetry": {
+   "ref": "MD-11150",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-a-scheduled-read-into-a-ring-buffer": {
+   "ref": "MD-11225",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-a-motor-vibration-reading-to-the-radio-payload": {
+   "ref": "MD-11230",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "retest-audio-evidence-after-a-housing-change": {
+   "ref": "MD-11236",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-room-readings-to-a-count-only-message": {
+   "ref": "MD-11279",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "locate-a-radio-burst-brownout": {
+   "ref": "MD-11287",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "compare-bench-and-field-update-readiness": {
+   "ref": "MD-11291",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "compare-batched-and-recomputed-imu-summaries": {
+   "ref": "MD-11305",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-commissioning-load-on-shared-routers": {
+   "ref": "MD-11313",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "capture-the-rail-at-the-sensor": {
+   "ref": "MD-11319",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "predict-forwarding-after-dsdv-link-break": {
+   "ref": "MD-11407",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "distinguish-link-relay-site-independence": {
+   "ref": "MD-11411",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-tested-sample-to-supplied-lot": {
+   "ref": "MD-11436",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "test-fixed-cabinet-radio-and-service": {
+   "ref": "MD-11453",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-sleeping-node-command-outcomes": {
+   "ref": "MD-11464",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "packet-serialization-and-delay-budget": {
+   "ref": "MD-11114",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "thread-off-mesh-service-evidence": {
+   "ref": "MD-11158",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "zigbee-coordinator-replacement-evidence": {
+   "ref": "MD-11163",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "zigbee-analyzer-and-gateway-review": {
+   "ref": "MD-11167",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "tpl5110-verified-commit-and-forced-off": {
+   "ref": "MD-11227",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "firmware-change-and-model-release-evidence": {
+   "ref": "MD-11239",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "nursery-alert-persistence-and-delivery": {
+   "ref": "MD-11249",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "coap-confirmable-final-ack-wait": {
+   "ref": "MD-11264",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "oscore-visibility-at-the-gateway": {
+   "ref": "MD-11269",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "trace-room-availability-evidence": {
+   "ref": "MD-11289",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "resolve-a-delayed-room-assignment": {
+   "ref": "MD-11293",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "estimate-current-from-a-firmware-cycle": {
+   "ref": "MD-11321",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "locate-failures-in-platform-planes": {
+   "ref": "MD-11325",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "review-device-transfer-or-retirement-evidence": {
+   "ref": "MD-11339",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "clustered-and-staggered-wakeups": {
+   "ref": "MD-11376",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "gateway-key-location-and-access-evidence": {
+   "ref": "MD-11434",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "reused-address-reading-attribution": {
+   "ref": "MD-11117",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "hvac-warning-persistence": {
+   "ref": "MD-11132",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "spoken-lighting-correction": {
+   "ref": "MD-11138",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "multicast-fragment-coverage": {
+   "ref": "MD-11153",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "zigbee-frame-counter-restart-check": {
+   "ref": "MD-11166",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "track-fusion-source-dependence": {
+   "ref": "MD-11217",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "reviewing-resident-monitoring-changes": {
+   "ref": "MD-11248",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "tracing-wearable-update-readiness-and-rollback": {
+   "ref": "MD-11288",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "testing-cold-room-design-assumptions": {
+   "ref": "MD-11310",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "tracing-a-doorway-reading-through-a-backhaul-outage": {
+   "ref": "MD-11338",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "reviewing-battery-report-and-power-mode-mismatches": {
+   "ref": "MD-11445",
+   "hook_score": 3,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "finding-the-first-failed-wifi-publish-stage": {
+   "ref": "MD-11450",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  },
+  "verifying-sensor-rotation-handoffs-and-coverage-gaps": {
+   "ref": "MD-11460",
+   "hook_score": 4,
+   "checks": {
+    "render_errors": true,
+    "16x9.plays": true,
+    "16x9.freeze_in_schedule": true,
+    "16x9.no_blank_frame": true,
+    "16x9.captions_match_timeline": true,
+    "16x9.safe_zone": true,
+    "16x9.min_text_40px": true,
+    "9x16.plays": true,
+    "9x16.freeze_in_schedule": true,
+    "9x16.no_blank_frame": true,
+    "9x16.captions_match_timeline": true,
+    "9x16.safe_zone": true,
+    "9x16.min_text_40px": true
+   },
+   "min_text_px": {
+    "16x9.min_text_40px": "page-text min 42.0px, overlay min 44px",
+    "9x16.min_text_40px": "page-text min 42.0px, overlay min 44px"
+   }
+  }
+ },
+ "method": "social-card v2",
+ "shipped": 55,
+ "fails": 25,
+ "held_low_hook_score": 0,
+ "rule_change": {
+  "rule": "freeze check",
+  "old": "no frozen stretch longer than 3 s",
+  "new": "a still frame is legal only inside a scheduled step hold in timeline.json and at most hold+1 s; any unscheduled freeze, freeze beyond hold+1 s, or blank frame fails",
+  "reason": "card videos hold a still by design; a moving progress bar only defeated the old check (rejected by master 2026-11-25)"
+ },
+ "gates": [
+  "ffprobe plays (resolution, duration, frame count)",
+  "timeline-aware freeze",
+  "no blank frame",
+  "srt == timeline captions",
+  "safe zone (40 px margins, 9:16 bottom 20% clear)",
+  "all on-screen text >= 40 px",
+  "grounding.py (key terms, numbers, cites, word limits)",
+  "schema2.py (icons, visual limits)",
+  "luna novice judge (every card understood)",
+  "luna diagram-order gate (left-to-right order matches the sentence)",
+  "hook_score >= 4 = batch 1, 3 = batch 2, <3 held"
+ ],
+ "screen_recording_route": "dropped: auto-zoom/focus-zoom reached 5-19 px at output scale, far below the 40 px gate; no exception granted",
+ "sol_drift_judge": {
+  "sample": [
+   "tpl5110-verified-commit-and-forced-off",
+   "zigbee-coordinator-replacement-evidence",
+   "repeated-psg-validation-for-sleep-trends",
+   "review-device-transfer-or-retirement-evidence",
+   "reused-address-reading-attribution",
+   "goodnight-scene-confirmation-evidence"
+  ],
+  "seed": 20261126,
+  "result": "0 of 6 drifted (DRIFT.tsv)"
+ },
+ "spot_check_random": {
+  "seed": 20261126,
+  "slugs": [
+   "verifying-sensor-rotation-handoffs-and-coverage-gaps",
+   "compare-batched-and-recomputed-imu-summaries",
+   "capture-the-rail-at-the-sensor"
+  ]
+ },
+ "v2": {
+  "new_gates": [
+   "label bbox inside its tile with >=8 px padding (shrink to 40 px, then tile padding, then luna label re-spec)",
+   "takeaway/beat word overlap <50% (luna takeaway-only rewrite, schema+grounding+novice re-gated)"
+  ],
+  "changed_bundles": 25,
+  "withdrawn": [
+   "testing-independence-of-management-controls",
+   "trace-commissioning-load-on-shared-routers"
+  ],
+  "all_gates_rerun_on": 55,
+  "novice_note": "where a rerun flagged only a beat (judge nondeterminism) the slug passed if >=1 of 2 further judge runs was clean"
+ },
+ "v3": {
+  "rule": "uniform novice-judge rule for ALL 55: the luna novice judge was run 3 fresh times per slug; pass requires >=2 of 3 runs with every card understood. Replaces the v2 note (\"pass if >=1 of 2 further runs clean\"), which was a best-of-N loosening.",
+  "judge_runs": 165,
+  "withdrawn_total": 18,
+  "withdrawn_new_in_v3": 17,
+  "still_shippable": 37,
+  "no_new_videos": true,
+  "per_slug_runs": "cards2/judge3 (3 json each); summary judge3-summary.json"
+ }
+}

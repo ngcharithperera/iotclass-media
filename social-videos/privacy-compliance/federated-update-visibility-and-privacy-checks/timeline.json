@@ -1,0 +1,42 @@
+{
+ "slug": "federated-update-visibility-and-privacy-checks",
+ "frames": [
+  {
+   "heading": "Distribute the current model",
+   "caption": "The server sends the current shared model to participating devices.",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "heading": "Compute model updates on devices",
+   "caption": "Each device learns from its own records and produces a model update that may reveal information about them.",
+   "start": 6,
+   "end": 14.8
+  },
+  {
+   "heading": "Apply clipping before collection",
+   "caption": "Clipping limits how large an update can be. The clipped update can still reveal information.",
+   "start": 14.8,
+   "end": 22.55
+  },
+  {
+   "heading": "Collect individual updates directly",
+   "caption": "With direct collection, the server can inspect each device’s update.",
+   "start": 22.55,
+   "end": 28.55
+  },
+  {
+   "heading": "Compare secure aggregation",
+   "caption": "With a suitable secure aggregation protocol, the server can receive the sum without seeing individual updates.",
+   "start": 28.55,
+   "end": 36.65
+  },
+  {
+   "heading": "Review the candidate model before rollout",
+   "caption": "Test what can leak, watch for malicious updates and changing data patterns, and keep the previous model available for rollback.",
+   "start": 36.65,
+   "end": 45.65
+  }
+ ],
+ "title": "Federated Update Visibility and Privacy Checks"
+}

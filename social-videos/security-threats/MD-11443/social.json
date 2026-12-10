@@ -1,0 +1,118 @@
+{
+ "slug": "testing-independence-of-management-controls",
+ "hook": "Who can change the rules for a change?",
+ "beats": [
+  {
+   "text": "Before a setting changes, one rule checks the person's job and another checks for approval.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "role check",
+    "approval"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "person"
+     },
+     {
+      "icon": "check",
+      "label": "job rule"
+     },
+     {
+      "icon": "lock",
+      "label": "approval"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If one account can change both rules, losing trust in it makes both rules uncertain.",
+   "cites": [
+    2,
+    4
+   ],
+   "key_terms": [
+    "same account",
+    "approval rule"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "one account"
+     },
+     {
+      "icon": "arrow-right",
+      "label": "changes"
+     },
+     {
+      "icon": "warning",
+      "label": "both rules"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Test each rule on its own: the separate approval rule still blocks a change without approval.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "approval requirement",
+    "separate gate"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "no approval"
+     },
+     {
+      "icon": "lock",
+      "label": "approval rule"
+     },
+     {
+      "icon": "cross",
+      "label": "change stopped"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Rules are safer when one account cannot change them all.",
+  "cites": [
+   2,
+   4
+  ],
+  "key_terms": [
+   "same account",
+   "separate design"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/security-threats/security-overview-architecture.html"
+ },
+ "meta": {
+  "title": "Testing Independence of Management Controls",
+  "description": "See why it matters who can change approval and role rules, and how separate administration can limit shared risk.",
+  "tags": [
+   "security",
+   "controls",
+   "management",
+   "approval",
+   "testing",
+   "iot"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "The question is clear and relevant, but it feels more informative than surprising.",
+ "batch": 2
+}

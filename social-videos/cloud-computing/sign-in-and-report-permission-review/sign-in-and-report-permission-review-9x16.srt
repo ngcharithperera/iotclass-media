@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:04,950
+Authentication checks the analyst’s identity at sign-in.
+
+2
+00:00:04,950 --> 00:00:12,700
+Authorization allows the read because the analyst’s role includes that action on the assigned report.
+
+3
+00:00:12,700 --> 00:00:19,400
+The signed-in analyst is denied when the request falls outside the role.
+
+4
+00:00:19,400 --> 00:00:28,400
+Review roles when jobs change, and remove access when staff leave. The removed role no longer allows the report read.
+
+5
+00:00:28,400 --> 00:00:37,400
+Compare the report reads before and after role removal. The final audit row shows the denial from the updated-policy check.

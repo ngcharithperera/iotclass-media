@@ -1,0 +1,42 @@
+{
+ "slug": "distinguish-stopped-pump-flow-from-missing-telemetry",
+ "frames": [
+  {
+   "heading": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "caption": "The fresh flow measurement supports Running. The heartbeat separately shows that the source is reporting.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "caption": "The fresh zero reading supports Stopped. The current heartbeat separately confirms that the source is reporting.",
+   "start": 7.75,
+   "end": 15.85
+  },
+  {
+   "heading": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "caption": "The last measured flow was zero. Its age leaves current flow unconfirmed.",
+   "start": 15.85,
+   "end": 22.549999999999997
+  },
+  {
+   "heading": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "caption": "Flow evidence is missing. The heartbeat alert describes the heartbeat stream, and the old zero remains available as history.",
+   "start": 22.549999999999997,
+   "end": 31.549999999999997
+  },
+  {
+   "heading": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "caption": "The heartbeat is back. A fresh usable flow report is still needed to confirm current flow.",
+   "start": 31.549999999999997,
+   "end": 39.65
+  },
+  {
+   "heading": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "caption": "Fresh zero supports Stopped again. The sequence shows a missed flow report that was never replayed.",
+   "start": 39.65,
+   "end": 47.75
+  }
+ ],
+ "title": "Distinguish Stopped Pump Flow from Missing Telemetry"
+}

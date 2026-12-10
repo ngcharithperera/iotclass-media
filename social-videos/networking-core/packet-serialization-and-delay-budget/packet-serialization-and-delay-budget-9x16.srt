@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:06,700
+Count all the bits placed on the link, including any header bits.
+
+2
+00:00:06,700 --> 00:00:13,750
+At 100 Mbps, putting the complete packet onto the link takes 8 µs.
+
+3
+00:00:13,750 --> 00:00:20,450
+The faster link saves 7.2 µs of serialization for the same packet.
+
+4
+00:00:20,450 --> 00:00:29,450
+The 100 m cable keeps the same propagation time when the link rate changes. Queueing is the largest component in this loaded-path example.
+
+5
+00:00:29,450 --> 00:00:37,550
+A faster link may relieve queues. Measure the dominant delay and test the remedy under load.

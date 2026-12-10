@@ -1,0 +1,56 @@
+{
+ "id": "locating-missing-zigbee-monitoring-reports",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Locating Missing Zigbee Monitoring Reports",
+ "description": "Compare the same required monitoring report in the same zone during quiet operation and during the noisy process. The depicted quiet run gives a comparison. Trace the busy-shift symptom through the delivery and service checkpoints to locate it. Investigate radio-hop loss Match the same report across the gateway and controller. Compare its arrival with the monitoring requirement and check whether the gateway interpreted it as intended. Verify that a service outage affected the monitored path before assigning it as the cause. Record the evidence-backed decision for the tested zone and process.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html\nInteractive animation: https://iotclass.org/animations/locating-missing-zigbee-monitoring-reports.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html",
+ "animation_link": "https://iotclass.org/animations/locating-missing-zigbee-monitoring-reports.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "locating-missing-zigbee-monitoring-reports-16x9-thumb.png",
+ "source_ref": "MD-11164",
+ "platforms": {
+  "youtube": {
+   "file": "locating-missing-zigbee-monitoring-reports-16x9.mp4",
+   "captions": "locating-missing-zigbee-monitoring-reports-16x9.srt",
+   "title": "Locating Missing Zigbee Monitoring Reports",
+   "description": "Compare the same required monitoring report in the same zone during quiet operation and during the noisy process. The depicted quiet run gives a comparison. Trace the busy-shift symptom through the delivery and service checkpoints to locate it. Investigate radio-hop loss Match the same report across the gateway and controller. Compare its arrival with the monitoring requirement and check whether the gateway interpreted it as intended. Verify that a service outage affected the monitored path before assigning it as the cause. Record the evidence-backed decision for the tested zone and process.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html\nInteractive animation: https://iotclass.org/animations/locating-missing-zigbee-monitoring-reports.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "locating-missing-zigbee-monitoring-reports-9x16.mp4",
+   "captions": "locating-missing-zigbee-monitoring-reports-9x16.srt",
+   "title": "Locating Missing Zigbee Monitoring Reports #Shorts",
+   "description": "Compare the same required monitoring report in the same zone during quiet operation and during the noisy process. The depicted quiet run gives a comparison. Trace the busy-shift symptom through the delivery and service checkpoints to locate it. Investigate radio-hop loss Match the same report across the gateway and controller. Compare its arrival with the monitoring requirement and check whether the gateway interpreted it as intended. Verify that a service outage affected the monitored path before assigning it as the cause. Record the evidence-backed decision for the tested zone and process.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html\nInteractive animation: https://iotclass.org/animations/locating-missing-zigbee-monitoring-reports.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "locating-missing-zigbee-monitoring-reports-9x16.mp4",
+   "caption": "Locating Missing Zigbee Monitoring Reports #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html"
+  },
+  "instagram_reels": {
+   "file": "locating-missing-zigbee-monitoring-reports-9x16.mp4",
+   "caption": "Locating Missing Zigbee Monitoring Reports\n\nCompare the same required monitoring report in the same zone during quiet operation and during the noisy process. The depicted quiet run gives a comparison. Trace the busy-shift symptom through the delivery and service checkpoints to locate it. Investigate radio-hop loss Match the same report across the gateway and controller. Compare its arrival with the monitoring requirement and check whether the gateway interpreted it as intended. Verify that a service outage affected the monitored path before assigning it as the cause. Record the evidence-backed decision for the tested zone and process.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

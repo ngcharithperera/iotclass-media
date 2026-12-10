@@ -1,0 +1,56 @@
+{
+ "id": "choose-greedy-aerial-next-hop-and-find-void",
+ "module": "emerging-paradigms",
+ "language": "en",
+ "title": "Greedy forwarding and the aerial routing void",
+ "description": "A knows the destination’s position and has fresh positions for B and C, the neighbors it can currently use. C looks closer in the plan view. With altitude included, B is closest to the destination. Both neighbors would make progress from A. Greedy forwarding sends the packet to B, the closer of the two to the destination. From B, both usable neighbors are farther from the destination than B is. Greedy forwarding has reached a local void. In the planar example, follow the face boundary until reaching a node closer to the goal than the void entry, then resume greedy forwarding. Log greedy progress and any recovery invocation. A persistent void calls for a validated alternative path or relay repositioning, while the destination’s reachability remains unresolved.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/uav-fanet-fundamentals.html\nInteractive animation: https://iotclass.org/animations/choose-greedy-aerial-next-hop-and-find-void.html",
+ "chapter_link": "https://iotclass.org/emerging-paradigms/uav-fanet-fundamentals.html",
+ "animation_link": "https://iotclass.org/animations/choose-greedy-aerial-next-hop-and-find-void.html",
+ "playlist": "IoT Class: emerging-paradigms",
+ "thumbnail": "choose-greedy-aerial-next-hop-and-find-void-16x9-thumb.png",
+ "source_ref": "MD-11426",
+ "platforms": {
+  "youtube": {
+   "file": "choose-greedy-aerial-next-hop-and-find-void-16x9.mp4",
+   "captions": "choose-greedy-aerial-next-hop-and-find-void-16x9.srt",
+   "title": "Greedy forwarding and the aerial routing void",
+   "description": "A knows the destination’s position and has fresh positions for B and C, the neighbors it can currently use. C looks closer in the plan view. With altitude included, B is closest to the destination. Both neighbors would make progress from A. Greedy forwarding sends the packet to B, the closer of the two to the destination. From B, both usable neighbors are farther from the destination than B is. Greedy forwarding has reached a local void. In the planar example, follow the face boundary until reaching a node closer to the goal than the void entry, then resume greedy forwarding. Log greedy progress and any recovery invocation. A persistent void calls for a validated alternative path or relay repositioning, while the destination’s reachability remains unresolved.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/uav-fanet-fundamentals.html\nInteractive animation: https://iotclass.org/animations/choose-greedy-aerial-next-hop-and-find-void.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms"
+   ],
+   "playlist": "IoT Class: emerging-paradigms",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "choose-greedy-aerial-next-hop-and-find-void-9x16.mp4",
+   "captions": "choose-greedy-aerial-next-hop-and-find-void-9x16.srt",
+   "title": "Greedy forwarding and the aerial routing void #Shorts",
+   "description": "A knows the destination’s position and has fresh positions for B and C, the neighbors it can currently use. C looks closer in the plan view. With altitude included, B is closest to the destination. Both neighbors would make progress from A. Greedy forwarding sends the packet to B, the closer of the two to the destination. From B, both usable neighbors are farther from the destination than B is. Greedy forwarding has reached a local void. In the planar example, follow the face boundary until reaching a node closer to the goal than the void entry, then resume greedy forwarding. Log greedy progress and any recovery invocation. A persistent void calls for a validated alternative path or relay repositioning, while the destination’s reachability remains unresolved.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/uav-fanet-fundamentals.html\nInteractive animation: https://iotclass.org/animations/choose-greedy-aerial-next-hop-and-find-void.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "choose-greedy-aerial-next-hop-and-find-void-9x16.mp4",
+   "caption": "Greedy forwarding and the aerial routing void #IoT #InternetOfThings #IoTClass #EmergingParadigms https://iotclass.org/emerging-paradigms/uav-fanet-fundamentals.html"
+  },
+  "instagram_reels": {
+   "file": "choose-greedy-aerial-next-hop-and-find-void-9x16.mp4",
+   "caption": "Greedy forwarding and the aerial routing void\n\nA knows the destination’s position and has fresh positions for B and C, the neighbors it can currently use. C looks closer in the plan view. With altitude included, B is closest to the destination. Both neighbors would make progress from A. Greedy forwarding sends the packet to B, the closer of the two to the destination. From B, both usable neighbors are farther from the destination than B is. Greedy forwarding has reached a local void. In the planar example, follow the face boundary until reaching a node closer to the goal than the void entry, then resume greedy forwarding. Log greedy progress and any recovery invocation. A persistent void calls for a validated alternative path or relay repositioning, while the destination’s reachability remains unresolved.\n\n#IoT #InternetOfThings #IoTClass #EmergingParadigms\nChapter link: https://iotclass.org/emerging-paradigms/uav-fanet-fundamentals.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

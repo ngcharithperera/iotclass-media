@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What makes a change worth checking in on?
+
+2
+00:00:04,500 --> 00:00:11,100
+Start with her usual routine, so later observations have a personal reference.
+
+3
+00:00:11,100 --> 00:00:17,400
+Review changes together, then ask what the records can actually confirm.
+
+4
+00:00:17,400 --> 00:00:23,700
+Her visit reveals knee pain; similar patterns can have several causes.
+
+5
+00:00:23,700 --> 00:00:31,500
+Treat monitoring changes as reasons to check in, not as proof of a diagnosis or savings.
+
+6
+00:00:31,500 --> 00:00:35,500
+Read the full lesson on iotclass.org

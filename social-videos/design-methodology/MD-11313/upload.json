@@ -1,0 +1,26 @@
+{
+ "id": "MD-11313",
+ "slug": "trace-commissioning-load-on-shared-routers",
+ "title": "Why Device Setup Can Make Network Messages Wait",
+ "description": "Small readings are only part of network traffic. See how device setup messages can overlap, why messages wait, and how to compare different device start times using the same test alarm.\n\nFull lesson: https://iotclass.org/design-methodology/network-prototype-strategy.html",
+ "tags": [
+  "iot",
+  "networks",
+  "commissioning",
+  "routers",
+  "alarms",
+  "networktesting"
+ ],
+ "chapter_link": "https://iotclass.org/design-methodology/network-prototype-strategy.html",
+ "playlist": "IoT Class: Design Methodology",
+ "language": "en",
+ "files": {
+  "landscape": "trace-commissioning-load-on-shared-routers-16x9.mp4",
+  "9x16": "trace-commissioning-load-on-shared-routers-9x16.mp4",
+  "captions": "trace-commissioning-load-on-shared-routers.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 4,
+ "batch": 1
+}

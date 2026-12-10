@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Do reports go missing when the machines get noisy?
+
+2
+00:00:04,500 --> 00:00:12,600
+Compare the same report in the same area when machines are quiet and when they are noisy.
+
+3
+00:00:12,600 --> 00:00:19,500
+Check whether the report disappeared while travelling from one device to the next.
+
+4
+00:00:19,500 --> 00:00:26,100
+Check whether the report reached the machine that needs it in time.
+
+5
+00:00:26,100 --> 00:00:33,000
+Follow the same report to find where it goes missing or arrives late.
+
+6
+00:00:33,000 --> 00:00:37,000
+Read the full lesson on iotclass.org

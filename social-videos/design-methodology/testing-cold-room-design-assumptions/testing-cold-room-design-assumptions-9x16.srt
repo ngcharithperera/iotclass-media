@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:08,100
+Each assumption needs its own test. Use the board to see what a result would justify.
+
+2
+00:00:08,100 --> 00:00:17,100
+Compare who learns about the possible fault, who can act and who owns the response under each alert path.
+
+3
+00:00:17,100 --> 00:00:23,450
+Predict the sensing-prototype decision and the release decision, then select Step.
+
+4
+00:00:23,450 --> 00:00:32,450
+Credible placement guidance supports a sensing prototype. Release stays on hold until the team has a named support path.

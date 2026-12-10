@@ -1,0 +1,24 @@
+{
+ "slug": "missed-reporting-and-stale-status",
+ "frames": [
+  {
+   "heading": "Missed Reporting and Stale Status",
+   "caption": "For this trace, a report and heartbeat arrive together at the start, and the interface begins in the Current state.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Missed Reporting and Stale Status",
+   "caption": "The first expected report is missing. This gap is evidence of a missed report, and the example’s stale-status threshold has yet to be reached.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Missed Reporting and Stale Status",
+   "caption": "The second expected report is missing. Choose what should happen to status and heartbeat if the next report is missing too.",
+   "start": 18,
+   "end": 27
+  }
+ ],
+ "title": "Missed Reporting and Stale Status"
+}

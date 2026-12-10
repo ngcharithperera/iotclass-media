@@ -1,0 +1,115 @@
+{
+ "slug": "trace-commissioning-load-on-shared-routers",
+ "hook": "Small readings, but what else is using the network?",
+ "beats": [
+  {
+   "text": "Adding devices to the network (commissioning) can make their setup messages overlap.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "commissioning",
+    "setup traffic"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Starting now"
+     },
+     {
+      "icon": "device",
+      "label": "Starting now"
+     },
+     {
+      "icon": "packet",
+      "label": "Overlapping messages"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Messages wait in a line (queue) when a shared connection cannot send them fast enough.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "queue"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Messages arriving"
+     },
+     {
+      "icon": "wifi",
+      "label": "Slow connection"
+     },
+     {
+      "icon": "clock",
+      "label": "Waiting in line"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Start devices at different times; compare waiting messages and how long the same test alarm takes.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "queue depth",
+    "test alarm"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Start different times"
+     },
+     {
+      "icon": "packet",
+      "label": "Count waiting messages"
+     },
+     {
+      "icon": "alarm",
+      "label": "Time same alarm"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Test different device start times to see how message waiting and alarm delays compare.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "test alarm"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/design-methodology/network-prototype-strategy.html"
+ },
+ "meta": {
+  "title": "Why Device Setup Can Make Network Messages Wait",
+  "description": "Small readings are only part of network traffic. See how device setup messages can overlap, why messages wait, and how to compare different device start times using the same test alarm.",
+  "tags": [
+   "iot",
+   "networks",
+   "commissioning",
+   "routers",
+   "alarms",
+   "networktesting"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear question about hidden network activity that could affect the readings.",
+ "batch": 1
+}

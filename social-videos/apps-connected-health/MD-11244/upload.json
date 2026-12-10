@@ -1,0 +1,26 @@
+{
+ "id": "MD-11244",
+ "slug": "repeated-psg-validation-for-sleep-trends",
+ "title": "Why Sleep Trends Need Repeated Lab Tests",
+ "description": "One night's sleep labels cannot establish a weekly trend. Learn how repeated lab tests help check changes in sleep time.\n\nFull lesson: https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html",
+ "tags": [
+  "sleep",
+  "wearables",
+  "validation",
+  "health",
+  "trends",
+  "evidence"
+ ],
+ "chapter_link": "https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html",
+ "playlist": "IoT Class: Apps Connected Health",
+ "language": "en",
+ "files": {
+  "landscape": "repeated-psg-validation-for-sleep-trends-16x9.mp4",
+  "9x16": "repeated-psg-validation-for-sleep-trends-9x16.mp4",
+  "captions": "repeated-psg-validation-for-sleep-trends.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "ada",
+ "hook_score": 4,
+ "batch": 1
+}

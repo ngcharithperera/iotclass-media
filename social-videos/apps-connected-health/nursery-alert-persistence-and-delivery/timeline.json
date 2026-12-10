@@ -1,0 +1,36 @@
+{
+ "slug": "nursery-alert-persistence-and-delivery",
+ "frames": [
+  {
+   "heading": "Fictional Nursery Alert Timing",
+   "caption": "At baseline, the rule evaluates the processed reading. Averaging describes how the readings are processed. Persistence and delivery each have their own clock.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Fictional Nursery Alert Timing",
+   "caption": "The reading has fallen, but remains above the illustrated urgent threshold. Show the warning trend and continue monitoring.",
+   "start": 9,
+   "end": 17.8
+  },
+  {
+   "heading": "Fictional Nursery Alert Timing",
+   "caption": "At exactly ten seconds below the threshold, the strict rule is still unmet. The table marks the boundary and the design takeaway specifies how to test it.",
+   "start": 17.8,
+   "end": 26.8
+  },
+  {
+   "heading": "Fictional Nursery Alert Timing",
+   "caption": "Continued low readings can satisfy the rule at an eligible evaluation after the boundary. In this walkthrough, the urgent decision starts the phone-delivery clock.",
+   "start": 26.8,
+   "end": 35.8
+  },
+  {
+   "heading": "Fictional Nursery Alert Timing",
+   "caption": "The example reading rises into the 82–95% band. Resolution still requires the configured recovery window and a recorded caregiver response.",
+   "start": 35.8,
+   "end": 44.8
+  }
+ ],
+ "title": "Fictional Nursery Alert Timing"
+}

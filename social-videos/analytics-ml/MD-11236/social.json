@@ -1,0 +1,116 @@
+{
+ "slug": "retest-audio-evidence-after-a-housing-change",
+ "hook": "What changes when a microphone gets a new housing?",
+ "beats": [
+  {
+   "text": "Keep labelled examples from the old setup as a reference for the retest.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "labelled cases"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Old examples"
+     },
+     {
+      "icon": "check",
+      "label": "Reference"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A sealed housing can weaken high sounds before the sound features are made.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "sealed housing",
+    "high frequencies",
+    "feature extractor"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "New housing"
+     },
+     {
+      "icon": "arrow-right"
+     },
+     {
+      "icon": "chip",
+      "label": "Sound features"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Check device capture and confidence first, then compare hard examples with their labels.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "capture problems",
+    "confidence",
+    "hard cases"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Capture and confidence"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Hard examples"
+     },
+     {
+      "icon": "check",
+      "label": "Compare with labels"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A changed housing needs a fresh check using examples with known labels.",
+  "cites": [
+   1,
+   2,
+   4
+  ],
+  "key_terms": [
+   "labelled cases",
+   "sealed housing",
+   "hard cases"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/modeling-audio-features.html"
+ },
+ "meta": {
+  "title": "Retest audio after a housing change",
+  "description": "A new microphone housing can change the sound reaching an audio model. Keep old labelled examples, check device capture, and review hard cases after the change.",
+  "tags": [
+   "audio",
+   "iot",
+   "microphone",
+   "testing",
+   "labels",
+   "devices"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It raises a clear, relevant question, though it does not yet hint at the surprising effect of the new housing.",
+ "batch": 2
+}

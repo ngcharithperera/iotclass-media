@@ -1,0 +1,18 @@
+slug	id	module	change	reason	blocking_words_seen
+checking-an-lldp-switch-port-mismatch	MD-11123	networking-core	WITHDRAW	novice judge clean on 0 of 3 runs (needs >=2)	beat1:cable map; beat2:LLDP; beat3:LLDP; takeaway:advertised port
+sign-in-and-report-permission-review	MD-11257	cloud-computing	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat2:role; takeaway:roles
+federated-update-visibility-and-privacy-checks	MD-11274	privacy-compliance	WITHDRAW	novice judge clean on 0 of 3 runs (needs >=2)	beat1:shared learning system; beat2:changes; beat3:Combining changes securely; beat3:securely; takeaway:leak
+testing-independence-of-management-controls	MD-11443	security-threats	WITHDRAW	novice judge clean on 0 of 3 runs (needs >=2)	beat2:losing trust; beat3:isolated tests; takeaway:policy ownership
+trace-a-motor-vibration-reading-to-the-radio-payload	MD-11230	analytics-ml	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat1:IMU; beat2:vibration summaries
+retest-audio-evidence-after-a-housing-change	MD-11236	analytics-ml	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat2:sealed housing; beat2:sound features; beat3:confidence; beat3:device capture
+locate-a-radio-burst-brownout	MD-11287	ux-connected-products	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat1:voltage trace; beat3:resets
+compare-batched-and-recomputed-imu-summaries	MD-11305	analytics-ml	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat1:nine numbers; beat3:calculating nine numbers to describe the whole minute; beat3:recognise the movements you need to detect; takeaway:recognise the movements you need to detect
+distinguish-link-relay-site-independence	MD-11411	emerging-paradigms	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat3:shared dependency
+tpl5110-verified-commit-and-forced-off	MD-11227	analytics-ml	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat1:switch leakage; beat3:DONE; beat3:repeating timer
+firmware-change-and-model-release-evidence	MD-11239	analytics-ml	WITHDRAW	novice judge clean on 0 of 3 runs (needs >=2)	beat1:release record; beat2:firmware; beat3:retest evidence
+review-device-transfer-or-retirement-evidence	MD-11339	ux-connected-products	WITHDRAW	novice judge clean on 0 of 3 runs (needs >=2)	takeaway:data rules
+clustered-and-staggered-wakeups	MD-11376	wifi-mobile	WITHDRAW	novice judge clean on 0 of 3 runs (needs >=2)	beat3:access point
+reused-address-reading-attribution	MD-11117	networking-core	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat1:registered for use; beat3:device’s registration
+track-fusion-source-dependence	MD-11217	analytics-ml	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	takeaway:estimate; takeaway:source history
+testing-cold-room-design-assumptions	MD-11310	design-methodology	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	takeaway:assumption
+finding-the-first-failed-wifi-publish-stage	MD-11450	wifi-mobile	WITHDRAW	novice judge clean on 1 of 3 runs (needs >=2)	beat1:scanner; takeaway:resets

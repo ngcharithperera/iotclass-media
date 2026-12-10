@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,100
+The review asks whether the controller outside the mesh can reach a named service inside it.
+
+2
+00:00:08,100 --> 00:00:15,500
+The mesh-local probe reaches the service. Its result supports reachability from inside the mesh.
+
+3
+00:00:15,500 --> 00:00:23,600
+The Border Router status says it is up. The controller still needs its own service evidence.
+
+4
+00:00:23,600 --> 00:00:32,400
+The controller resolves the intended service to Endpoint S. Its service response and forwarding evidence are still pending.
+
+5
+00:00:32,400 --> 00:00:41,400
+The controller gets the expected response from Endpoint S. The controller capture does not identify the forwarding router on its own.
+
+6
+00:00:41,400 --> 00:00:50,200
+The named Border Router’s forwarding record matches the controller exchange. Record off-mesh reachability for this service and path.

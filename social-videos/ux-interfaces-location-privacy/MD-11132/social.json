@@ -1,0 +1,122 @@
+{
+ "slug": "hvac-warning-persistence",
+ "hook": "When should a brief temperature rise trigger a warning?",
+ "beats": [
+  {
+   "text": "Temperature, timer, and alert are separate, so a rising reading does not always mean a warning has appeared.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "measured temperature band",
+    "warning timer",
+    "alert"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Temperature"
+     },
+     {
+      "icon": "clock",
+      "label": "Timer"
+     },
+     {
+      "icon": "warning",
+      "label": "Alert"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "At 27 \u00b0C, both readings enter the warning range; the timer starts, but no warning appears yet.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "warning band",
+    "persistence timer",
+    "warning is pending"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "27 \u00b0C"
+     },
+     {
+      "icon": "clock",
+      "label": "Timer starts"
+     },
+     {
+      "icon": "warning",
+      "label": "Pending"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If the room cools before the delay ends, the timer resets; it must stay high again to warn.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "Recovery before the delay",
+    "resets the timer",
+    "fresh timer"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Cools down"
+     },
+     {
+      "icon": "clock",
+      "label": "Timer resets"
+     },
+     {
+      "icon": "sensor",
+      "label": "Rises again"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A warning waits until a high temperature lasts long enough; a brief rise resets the wait.",
+  "cites": [
+   2,
+   3,
+   4
+  ],
+  "key_terms": [
+   "warning is pending",
+   "resets the timer",
+   "emits a warning"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-interfaces-location-privacy/interface-design-dashboards.html"
+ },
+ "meta": {
+  "title": "When an HVAC Temperature Warning Appears",
+  "description": "See how a temperature warning timer starts, resets when the room cools, and warns only after the high reading lasts long enough.",
+  "tags": [
+   "hvac",
+   "temperature",
+   "warning",
+   "timers",
+   "sensors",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, practical question about when a warning appears, which creates curiosity.",
+ "batch": 1
+}

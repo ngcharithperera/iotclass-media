@@ -1,0 +1,56 @@
+{
+ "id": "redundant-coverage-field-and-path-evidence",
+ "module": "wsn",
+ "language": "en",
+ "title": "Field Evidence for Redundant Coverage",
+ "description": "The claim asks for backup sensing across the monitored room during normal operation. Use the drawing to choose where to check coverage, including weak locations around the room. Check which installed sensors are awake during the schedule the claim covers. Central overlap leaves edge and corner coverage unresolved. Check readings at the weak locations. The example gives no gateway result. Verify whether awake sensors can report through the gateway. Hold broad approval. Narrow only where independent awake sensing and gateway reachability have been verified. Gather repair evidence when no zone passes all checks. Reopen the review after sensor movement, a schedule change, an equipment layout change, a failed reading or gateway relocation.\n\nRead the chapter: https://iotclass.org/wsn/wsn-coverage-worked-examples.html\nInteractive animation: https://iotclass.org/animations/redundant-coverage-field-and-path-evidence.html",
+ "chapter_link": "https://iotclass.org/wsn/wsn-coverage-worked-examples.html",
+ "animation_link": "https://iotclass.org/animations/redundant-coverage-field-and-path-evidence.html",
+ "playlist": "IoT Class: wsn",
+ "thumbnail": "redundant-coverage-field-and-path-evidence-16x9-thumb.png",
+ "source_ref": "MD-11462",
+ "platforms": {
+  "youtube": {
+   "file": "redundant-coverage-field-and-path-evidence-16x9.mp4",
+   "captions": "redundant-coverage-field-and-path-evidence-16x9.srt",
+   "title": "Field Evidence for Redundant Coverage",
+   "description": "The claim asks for backup sensing across the monitored room during normal operation. Use the drawing to choose where to check coverage, including weak locations around the room. Check which installed sensors are awake during the schedule the claim covers. Central overlap leaves edge and corner coverage unresolved. Check readings at the weak locations. The example gives no gateway result. Verify whether awake sensors can report through the gateway. Hold broad approval. Narrow only where independent awake sensing and gateway reachability have been verified. Gather repair evidence when no zone passes all checks. Reopen the review after sensor movement, a schedule change, an equipment layout change, a failed reading or gateway relocation.\n\nRead the chapter: https://iotclass.org/wsn/wsn-coverage-worked-examples.html\nInteractive animation: https://iotclass.org/animations/redundant-coverage-field-and-path-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn"
+   ],
+   "playlist": "IoT Class: wsn",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "redundant-coverage-field-and-path-evidence-9x16.mp4",
+   "captions": "redundant-coverage-field-and-path-evidence-9x16.srt",
+   "title": "Field Evidence for Redundant Coverage #Shorts",
+   "description": "The claim asks for backup sensing across the monitored room during normal operation. Use the drawing to choose where to check coverage, including weak locations around the room. Check which installed sensors are awake during the schedule the claim covers. Central overlap leaves edge and corner coverage unresolved. Check readings at the weak locations. The example gives no gateway result. Verify whether awake sensors can report through the gateway. Hold broad approval. Narrow only where independent awake sensing and gateway reachability have been verified. Gather repair evidence when no zone passes all checks. Reopen the review after sensor movement, a schedule change, an equipment layout change, a failed reading or gateway relocation.\n\nRead the chapter: https://iotclass.org/wsn/wsn-coverage-worked-examples.html\nInteractive animation: https://iotclass.org/animations/redundant-coverage-field-and-path-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "redundant-coverage-field-and-path-evidence-9x16.mp4",
+   "caption": "Field Evidence for Redundant Coverage #IoT #InternetOfThings #IoTClass #Wsn https://iotclass.org/wsn/wsn-coverage-worked-examples.html"
+  },
+  "instagram_reels": {
+   "file": "redundant-coverage-field-and-path-evidence-9x16.mp4",
+   "caption": "Field Evidence for Redundant Coverage\n\nThe claim asks for backup sensing across the monitored room during normal operation. Use the drawing to choose where to check coverage, including weak locations around the room. Check which installed sensors are awake during the schedule the claim covers. Central overlap leaves edge and corner coverage unresolved. Check readings at the weak locations. The example gives no gateway result. Verify whether awake sensors can report through the gateway. Hold broad approval. Narrow only where independent awake sensing and gateway reachability have been verified. Gather repair evidence when no zone passes all checks. Reopen the review after sensor movement, a schedule change, an equipment layout change, a failed reading or gateway relocation.\n\n#IoT #InternetOfThings #IoTClass #Wsn\nChapter link: https://iotclass.org/wsn/wsn-coverage-worked-examples.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "firmware-change-and-model-release-evidence",
+ "frames": [
+  {
+   "heading": "Release Evidence After a Firmware Change",
+   "caption": "The release record ties this motor decision to the evaluated input path and target-board measurements.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Release Evidence After a Firmware Change",
+   "caption": "Firmware can change sampling order or radio duty cycle while the model checksum stays the same.",
+   "start": 7.75,
+   "end": 15.85
+  },
+  {
+   "heading": "Release Evidence After a Firmware Change",
+   "caption": "A change in sampling order can alter the feature window. Compare the candidate input path with the evaluated recipe.",
+   "start": 15.85,
+   "end": 24.85
+  },
+  {
+   "heading": "Release Evidence After a Firmware Change",
+   "caption": "A different radio schedule can change contention. Measure the whole decision path with the changed workload on the target board.",
+   "start": 24.85,
+   "end": 33.85
+  },
+  {
+   "heading": "Release Evidence After a Firmware Change",
+   "caption": "If input quality is too poor for the model decision, use the documented fallback and log what triggered it.",
+   "start": 33.85,
+   "end": 42.85
+  },
+  {
+   "heading": "Release Evidence After a Firmware Change",
+   "caption": "The candidate needs review until its retest evidence is collected and evaluated. The release owner uses the record to see what the earlier approval covered.",
+   "start": 42.85,
+   "end": 51.85
+  }
+ ],
+ "title": "Release Evidence After a Firmware Change"
+}

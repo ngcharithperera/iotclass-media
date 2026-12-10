@@ -1,0 +1,36 @@
+{
+ "slug": "asset-lookup-with-partial-node-replies",
+ "frames": [
+  {
+   "heading": "Asset Lookup with Partial Node Replies",
+   "caption": "At an earlier time, the North node saw the tool in this zone and saved the observation.",
+   "start": 0,
+   "end": 8.45
+  },
+  {
+   "heading": "Asset Lookup with Partial Node Replies",
+   "caption": "The gateway asks the fixed nodes in the selected zone for stored evidence about the tag.",
+   "start": 8.45,
+   "end": 16.549999999999997
+  },
+  {
+   "heading": "Asset Lookup with Partial Node Replies",
+   "caption": "The North node replies now with an earlier sighting. The reply time tells us when the gateway received the message.",
+   "start": 16.549999999999997,
+   "end": 25.549999999999997
+  },
+  {
+   "heading": "Asset Lookup with Partial Node Replies",
+   "caption": "The sighting tells us where the tool was seen earlier. The missing reply leaves part of the zone unchecked, so its present position is unknown.",
+   "start": 25.549999999999997,
+   "end": 34.55
+  },
+  {
+   "heading": "Asset Lookup with Partial Node Replies",
+   "caption": "The North node replied without a stored match. The South node did not reply, so we still cannot say whether the tool is in the zone.",
+   "start": 34.55,
+   "end": 43.55
+  }
+ ],
+ "title": "Asset Lookup with Partial Node Replies"
+}

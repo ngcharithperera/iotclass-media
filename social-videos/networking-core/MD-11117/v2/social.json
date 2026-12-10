@@ -1,0 +1,109 @@
+{
+ "slug": "reused-address-reading-attribution",
+ "hook": "New sensor? Its readings need their own identity.",
+ "beats": [
+  {
+   "text": "A replacement sensor gets its own identity when it is registered for use.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "identity"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "New sensor"
+     },
+     {
+      "icon": "document",
+      "label": "Own identity"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "An old rule can put the new sensor\u2019s reading on the wrong chart.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "reading"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Old rule"
+     },
+     {
+      "icon": "sensor",
+      "label": "New reading"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Wrong chart"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Check who sent the reading against the device\u2019s registration before deciding where it belongs.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "reading"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Who sent it?"
+     },
+     {
+      "icon": "document",
+      "label": "Device registration"
+     },
+     {
+      "icon": "check",
+      "label": "Details match"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "After restarting, check that readings arrive and appear on the right chart.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "dashboard"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html"
+ },
+ "meta": {
+  "title": "New Sensor, Wrong Chart: Check Who Sent the Reading",
+  "description": "A replacement sensor can send readings successfully while an old rule puts them on the wrong chart. Check who sent each reading and whether it belongs there.",
+  "tags": [
+   "iot",
+   "sensors",
+   "networking",
+   "identity",
+   "readings",
+   "beginners"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "A new sensor sending readings to the wrong chart is a relatable mystery that makes me want to know why.",
+ "batch": 1
+}

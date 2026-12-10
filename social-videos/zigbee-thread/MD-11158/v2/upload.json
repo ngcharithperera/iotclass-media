@@ -1,0 +1,27 @@
+{
+ "id": "MD-11158",
+ "slug": "thread-off-mesh-service-evidence",
+ "title": "Can an outside device reach a Thread service?",
+ "description": "See why an inside test and a router's status are not enough to show that an outside device can reach a service.\n\nFull lesson: https://iotclass.org/zigbee-thread/thread-introduction.html",
+ "tags": [
+  "thread",
+  "network",
+  "mesh",
+  "router",
+  "connectivity",
+  "evidence"
+ ],
+ "chapter_link": "https://iotclass.org/zigbee-thread/thread-introduction.html",
+ "playlist": "IoT Class: Zigbee Thread",
+ "language": "en",
+ "files": {
+  "landscape": "thread-off-mesh-service-evidence-16x9.mp4",
+  "9x16": "thread-off-mesh-service-evidence-9x16.mp4",
+  "captions": "thread-off-mesh-service-evidence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

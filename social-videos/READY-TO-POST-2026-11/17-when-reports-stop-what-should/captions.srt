@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+The screen says “Current.” What happens when reports stop?
+
+2
+00:00:04,500 --> 00:00:11,700
+A report arrives, and the screen shows “Current”: its information is up to date.
+
+3
+00:00:11,700 --> 00:00:19,200
+One expected report is missing, but it is too soon to label the information old.
+
+4
+00:00:19,200 --> 00:00:27,000
+Two reports are missing. What should the screen show if the next one is missing too?
+
+5
+00:00:27,000 --> 00:00:33,900
+Decide when missing reports should make the screen warn that information is old.
+
+6
+00:00:33,900 --> 00:00:37,900
+Read the full lesson on iotclass.org

@@ -1,0 +1,105 @@
+{
+ "slug": "compare-batched-and-recomputed-imu-summaries",
+ "hook": "Does sending less often mean sending fewer numbers?",
+ "beats": [
+  {
+   "text": "The device describes each second of movement with nine numbers.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "values"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Each second"
+     },
+     {
+      "icon": "document",
+      "label": "Nine numbers"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Grouping a minute's numbers together still leaves the same numbers to send.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "bundle"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Separate groups"
+     },
+     {
+      "icon": "packet",
+      "label": "One big group"
+     },
+     {
+      "icon": "document",
+      "label": "Same numbers"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Calculating nine numbers to describe the whole minute instead means fewer numbers leave the device.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "summary"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Whole minute"
+     },
+     {
+      "icon": "document",
+      "label": "Nine numbers"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Send fewer numbers, but keep enough to recognise the movements you need to detect.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "motion"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+ },
+ "meta": {
+  "title": "Does Sending Less Often Mean Sending Less Data?",
+  "description": "Grouping numbers together does not reduce how many you send. Compare that with calculating nine numbers for a whole minute of movement, while checking that useful movements remain recognisable.",
+  "tags": [
+   "iot",
+   "sensors",
+   "movement",
+   "data",
+   "learning",
+   "engineering"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, relatable question about whether sending less often actually reduces the data.",
+ "batch": 1
+}

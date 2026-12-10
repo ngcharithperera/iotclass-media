@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:09,000
+The fixed sensor records the aisle and measurement time, then holds the reading for the cart’s planned morning visit.
+
+2
+00:00:09,000 --> 00:00:18,000
+The missed visit leaves the reading at the sensor. Check the oldest undelivered reading and remaining buffer space, and flag the missing aisle before staff use the review.
+
+3
+00:00:18,000 --> 00:00:27,000
+This branch uses a fixed gateway if available when mobile collection cannot meet the decision’s freshness requirement. Keep the aisle uncertain while usable evidence is pending.
+
+4
+00:00:27,000 --> 00:00:36,000
+The next visit is a recovery opportunity if the sensor still holds the reading. If the visit is missed again, keep the aisle flagged and check the buffer.
+
+5
+00:00:36,000 --> 00:00:43,400
+Confirm custody when the cart receives the reading. Gateway ingestion evidence is still pending.
+
+6
+00:00:43,400 --> 00:00:52,400
+Confirm custody when the cart receives the reading, then record gateway upload separately. Keep the original measurement time visible.
+
+7
+00:00:52,400 --> 00:01:01,400
+Recovery makes the reading available for history. It came too late for this review, and even an on-time upload needs a separate check of the measurement’s age.

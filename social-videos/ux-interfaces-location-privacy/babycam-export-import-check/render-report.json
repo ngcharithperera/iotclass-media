@@ -1,0 +1,13 @@
+{
+ "slug": "babycam-export-import-check",
+ "errors": [],
+ "clipping": [],
+ "16x9": {
+  "frames": 6,
+  "seconds": 48.99999999999999
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 48.99999999999999
+ }
+}

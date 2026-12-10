@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What can a phone learn from two seconds of movement?
+
+2
+00:00:04,500 --> 00:00:10,800
+A phone groups motion readings into five two-second chunks, called windows.
+
+3
+00:00:10,800 --> 00:00:18,300
+When the bus starts moving halfway through the third chunk, it contains stillness and movement.
+
+4
+00:00:18,300 --> 00:00:25,800
+Mark the mixed chunk as a change, or leave it out using a written rule.
+
+5
+00:00:25,800 --> 00:00:31,500
+A chunk that spans a change needs special handling.
+
+6
+00:00:31,500 --> 00:00:35,500
+Read the full lesson on iotclass.org

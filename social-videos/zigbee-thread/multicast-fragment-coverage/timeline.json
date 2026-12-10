@@ -1,0 +1,42 @@
+{
+ "slug": "multicast-fragment-coverage",
+ "frames": [
+  {
+   "heading": "Tracking Multicast Fragment Coverage by Receiver",
+   "caption": "Multicast sends the same datagram toward multiple receivers. Each receiver has to rebuild its own copy.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Tracking Multicast Fragment Coverage by Receiver",
+   "caption": "Receiver A accepts the start. In this fixture the start is lost on Receiver B’s path.",
+   "start": 8.1,
+   "end": 16.2
+  },
+  {
+   "heading": "Tracking Multicast Fragment Coverage by Receiver",
+   "caption": "The later fragment reaches Receiver B, which can start a bounded reassembly context even though the start is missing. Each receiver now lacks a different range.",
+   "start": 16.2,
+   "end": 25.2
+  },
+  {
+   "heading": "Tracking Multicast Fragment Coverage by Receiver",
+   "caption": "Each receiver is missing a required range. Neither passes a datagram to IPv6.",
+   "start": 25.2,
+   "end": 32.25
+  },
+  {
+   "heading": "Tracking Multicast Fragment Coverage by Receiver",
+   "caption": "Receiver A’s wait started earlier, so its partial state expires first. Receiver B is still waiting for the start.",
+   "start": 32.25,
+   "end": 41.25
+  },
+  {
+   "heading": "Tracking Multicast Fragment Coverage by Receiver",
+   "caption": "Receiver B’s partial state also expires. Approve multicast only within the tested payload and recovery boundary.",
+   "start": 41.25,
+   "end": 49.35
+  }
+ ],
+ "title": "Tracking Multicast Fragment Coverage by Receiver"
+}

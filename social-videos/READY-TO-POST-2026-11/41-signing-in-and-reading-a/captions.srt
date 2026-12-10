@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What does signing in actually prove?
+
+2
+00:00:04,500 --> 00:00:09,600
+Signing in checks who you are (Authentication).
+
+3
+00:00:09,600 --> 00:00:16,800
+Being allowed to read a report (Authorization) does not mean you can edit it.
+
+4
+00:00:16,800 --> 00:00:23,400
+After removing someone's right to read, check that another attempt is blocked.
+
+5
+00:00:23,400 --> 00:00:30,300
+Signing in proves who you are; it does not let you do everything.
+
+6
+00:00:30,300 --> 00:00:34,300
+Read the full lesson on iotclass.org

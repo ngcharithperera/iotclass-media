@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+At baseline, the rule evaluates the processed reading. Averaging describes how the readings are processed. Persistence and delivery each have their own clock.
+
+2
+00:00:09,000 --> 00:00:17,800
+The reading has fallen, but remains above the illustrated urgent threshold. Show the warning trend and continue monitoring.
+
+3
+00:00:17,800 --> 00:00:26,800
+At exactly ten seconds below the threshold, the strict rule is still unmet. The table marks the boundary and the design takeaway specifies how to test it.
+
+4
+00:00:26,800 --> 00:00:35,800
+Continued low readings can satisfy the rule at an eligible evaluation after the boundary. In this walkthrough, the urgent decision starts the phone-delivery clock.
+
+5
+00:00:35,800 --> 00:00:44,800
+The example reading rises into the 82–95% band. Resolution still requires the configured recovery window and a recorded caregiver response.

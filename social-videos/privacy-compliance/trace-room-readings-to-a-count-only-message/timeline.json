@@ -1,0 +1,30 @@
+{
+ "slug": "trace-room-readings-to-a-count-only-message",
+ "frames": [
+  {
+   "heading": "Trace Room Readings to a Count-Only Message",
+   "caption": "Start with local readings The shared-office feature needs a room count. The raw readings start inside the room sensor. A raw-readings card sits inside the room sensor above the empty outgoing lane. All readings are still local.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Trace Room Readings to a Count-Only Message",
+   "caption": "Derive the room count The sensor derives a room count locally. At this step, both the readings and the count are still on the device. An internal arrow joins separate raw-readings and room-count cards. The outgoing lane stays empty, so derivation has not sent either card.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Trace Room Readings to a Count-Only Message",
+   "caption": "Check the derived count Check the derived count before discarding the readings used to make it. The count now carries a Checked badge. The raw card remains inside the sensor and the outgoing lane is still empty, showing that checking precedes discard and sending.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Trace Room Readings to a Count-Only Message",
+   "caption": "Discard before sending Once the count is checked, discard the raw readings and send only the count. The raw card has disappeared and the sensor shows Raw readings discarded. The checked count is still on the device and the outgoing lane is empty, showing discard before sending.",
+   "start": 27,
+   "end": 36
+  }
+ ],
+ "title": "Trace Room Readings to a Count-Only Message"
+}

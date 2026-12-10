@@ -1,0 +1,36 @@
+{
+ "slug": "classify-and-summarize-classroom-sound",
+ "frames": [
+  {
+   "heading": "Classify and Summarize Classroom Sound",
+   "caption": "These 12 records are being reviewed against the current prompt. Where should a 5 s sample from the older prompt go?",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Classify and Summarize Classroom Sound",
+   "caption": "Missing placement and the older prompt leave three records suspect or incomplete. Denied microphone access stays in a separate bucket.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Classify and Summarize Classroom Sound",
+   "caption": "Only the eight comparable readings enter the summary. Once they’re sorted, which positions will determine the median?",
+   "start": 18,
+   "end": 26.45
+  },
+  {
+   "heading": "Classify and Summarize Classroom Sound",
+   "caption": "Average the middle pair for the median. Read the lowest and highest accepted values for the range.",
+   "start": 26.45,
+   "end": 34.9
+  },
+  {
+   "heading": "Classify and Summarize Classroom Sound",
+   "caption": "Report what the accepted samples show within the exercise window. Broader claims require calibration, repeated windows, and a reference measurement plan.",
+   "start": 34.9,
+   "end": 43.9
+  }
+ ],
+ "title": "Classify and Summarize Classroom Sound"
+}

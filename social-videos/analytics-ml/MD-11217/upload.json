@@ -1,0 +1,25 @@
+{
+ "id": "MD-11217",
+ "slug": "track-fusion-source-dependence",
+ "title": "When Position Estimates Share Evidence",
+ "description": "Learn why two nearby positions can share evidence and make a combined result seem too certain.\n\nFull lesson: https://iotclass.org/analytics-ml/data-fusion-architectures.html",
+ "tags": [
+  "sensors",
+  "tracking",
+  "data fusion",
+  "shared evidence",
+  "uncertainty"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/data-fusion-architectures.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "track-fusion-source-dependence-16x9.mp4",
+  "9x16": "track-fusion-source-dependence-9x16.mp4",
+  "captions": "track-fusion-source-dependence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 3,
+ "batch": 2
+}

@@ -1,0 +1,110 @@
+{
+ "slug": "trace-room-readings-to-a-count-only-message",
+ "hook": "What leaves a room sensor when only a room count is needed?",
+ "beats": [
+  {
+   "text": "Raw readings start inside the room sensor; they are still local.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "raw readings",
+    "room sensor"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "room sensor"
+     },
+     {
+      "icon": "packet",
+      "label": "readings"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "The sensor derives a room count on the device; both count and readings stay there.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "room count",
+    "device"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "readings"
+     },
+     {
+      "icon": "chip",
+      "label": "room count"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "After checking the count, discard raw readings and send only the count.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "checked",
+    "raw readings",
+    "count"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "check",
+      "label": "checked count"
+     },
+     {
+      "icon": "cross",
+      "label": "raw readings"
+     },
+     {
+      "icon": "packet",
+      "label": "count sent"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Design each feature around the smallest useful result, and discard inputs once checked.",
+  "cites": [
+   3,
+   4
+  ],
+  "key_terms": [
+   "discard the raw readings"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/privacy-compliance/privacy-by-design-implementation.html"
+ },
+ "meta": {
+  "title": "From Room Readings to a Count-Only Message",
+  "description": "See how a room sensor keeps readings local, derives and checks a room count, then discards the raw readings before sending only the count.",
+  "tags": [
+   "privacy",
+   "sensors",
+   "data-minimization",
+   "room-count",
+   "local-processing",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question creates curiosity about what data leaves the sensor, though the phrasing is a little technical.",
+ "batch": 1
+}

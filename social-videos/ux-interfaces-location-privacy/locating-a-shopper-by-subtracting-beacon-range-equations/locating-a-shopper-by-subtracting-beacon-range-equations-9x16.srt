@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,350
+The beacon coordinates are known. The shopper’s coordinates are the unknowns.
+
+2
+00:00:06,350 --> 00:00:14,100
+Every point on A’s circle is 5 m from A and fits its ideal range.
+
+3
+00:00:14,100 --> 00:00:22,200
+B narrows the possibilities to the crossings. Subtracting A’s equation from B’s gives their shared x-coordinate.
+
+4
+00:00:22,200 --> 00:00:30,300
+Subtracting A’s equation from C’s gives the y-coordinate. The resulting point lies on all three circles.
+
+5
+00:00:30,300 --> 00:00:37,350
+Check the answer independently. Each beacon is 5 m from the marked point.
+
+6
+00:00:37,350 --> 00:00:46,350
+Use one consistent set of ranges for the plot and equations. Here every radius is recomputed from the displayed approximate RSSI.
+
+7
+00:00:46,350 --> 00:00:55,350
+Equation subtraction gives an estimate inside all three circles. The equal squared residuals and the differing radial gaps describe different mismatches. Validate at known site points before reporting a room or confidence bound.

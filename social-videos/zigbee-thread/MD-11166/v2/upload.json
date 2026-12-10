@@ -1,0 +1,27 @@
+{
+ "id": "MD-11166",
+ "slug": "zigbee-frame-counter-restart-check",
+ "title": "Why Zigbee Messages Can Fail After a Reset",
+ "description": "See how remembered message numbers can cause a receiver to reject valid messages after a sender resets.\n\nFull lesson: https://iotclass.org/zigbee-thread/zigbee-security.html",
+ "tags": [
+  "zigbee",
+  "security",
+  "counter",
+  "reset",
+  "devices",
+  "replay"
+ ],
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-security.html",
+ "playlist": "IoT Class: Zigbee Thread",
+ "language": "en",
+ "files": {
+  "landscape": "zigbee-frame-counter-restart-check-16x9.mp4",
+  "9x16": "zigbee-frame-counter-restart-check-9x16.mp4",
+  "captions": "zigbee-frame-counter-restart-check.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

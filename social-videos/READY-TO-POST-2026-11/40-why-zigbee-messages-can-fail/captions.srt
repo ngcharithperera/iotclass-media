@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Why would a receiver remember a sender's last number?
+
+2
+00:00:04,500 --> 00:00:11,100
+The receiver remembers the last message number it accepted from the sender.
+
+3
+00:00:11,100 --> 00:00:18,300
+A higher number is accepted and remembered; an equal or lower number is rejected.
+
+4
+00:00:18,300 --> 00:00:26,100
+After a reset, the sender's number can return to zero, so valid messages may be rejected.
+
+5
+00:00:26,100 --> 00:00:32,700
+After a reset, check the remembered numbers and test the behavior again.
+
+6
+00:00:32,700 --> 00:00:36,700
+Read the full lesson on iotclass.org

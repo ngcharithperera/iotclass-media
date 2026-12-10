@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a device take readings before it sends them?
+
+2
+00:00:04,500 --> 00:00:10,800
+A device can take readings and send them on separate schedules.
+
+3
+00:00:10,800 --> 00:00:17,100
+A timer triggers a reading even while an upload is waiting.
+
+4
+00:00:17,100 --> 00:00:23,400
+When storage is full, each new reading replaces the oldest one.
+
+5
+00:00:23,400 --> 00:00:29,100
+Save readings needed later before newer ones replace them.
+
+6
+00:00:29,100 --> 00:00:33,100
+Read the full lesson on iotclass.org

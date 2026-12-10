@@ -1,0 +1,117 @@
+{
+ "slug": "trace-a-motor-vibration-reading-to-the-radio-payload",
+ "hook": "What does a motor\u2019s vibration look like to a sensor?",
+ "beats": [
+  {
+   "text": "The motion sensor (IMU) reads six directions together, adding one value per direction at 100 readings each second.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "IMU",
+    "100 Hz"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Motor motion"
+     },
+     {
+      "icon": "document",
+      "label": "Six values"
+     },
+     {
+      "icon": "clock",
+      "label": "Each second"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "It waits for a full one-second window, then calculates simple vibration summaries instead of keeping every reading.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "one-second window",
+    "Root mean square (RMS)"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "One second"
+     },
+     {
+      "icon": "arrow-right"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Small summary"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Sending summaries uses fewer bytes for the numbers; the sent record also includes a time and sample count.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "timestamp",
+    "sample count"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "dashboard",
+      "label": "Summary"
+     },
+     {
+      "icon": "arrow-right"
+     },
+     {
+      "icon": "packet",
+      "label": "Time + count"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Group a second of motion readings into a small summary before sending it.",
+  "cites": [
+   2,
+   4
+  ],
+  "key_terms": [
+   "window"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-power-pipelines.html"
+ },
+ "meta": {
+  "title": "From Motor Vibration to a Radio Summary",
+  "description": "See how a motion sensor collects readings, groups them into a one-second window, and sends a compact vibration summary.",
+  "tags": [
+   "iot",
+   "sensors",
+   "vibration",
+   "motors",
+   "radio",
+   "data",
+   "students"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "The question is clear and relevant, though it does not hint at a surprising answer.",
+ "batch": 2
+}

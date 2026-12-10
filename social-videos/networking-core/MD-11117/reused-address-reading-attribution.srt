@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+New sensor? Its readings need their own identity.
+
+2
+00:00:04,500 --> 00:00:11,400
+A replacement sensor gets its own identity when it is registered for use.
+
+3
+00:00:11,400 --> 00:00:18,300
+An old rule can put the new sensor’s reading on the wrong chart.
+
+4
+00:00:18,300 --> 00:00:25,500
+Check who sent the reading against the device’s registration before deciding where it belongs.
+
+5
+00:00:25,500 --> 00:00:32,100
+After restarting, check that readings arrive and appear on the right chart.
+
+6
+00:00:32,100 --> 00:00:36,100
+Read the full lesson on iotclass.org

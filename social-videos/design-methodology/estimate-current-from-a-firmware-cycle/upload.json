@@ -1,0 +1,56 @@
+{
+ "id": "estimate-current-from-a-firmware-cycle",
+ "module": "design-methodology",
+ "language": "en",
+ "title": "Estimate Current from a Firmware Cycle",
+ "description": "Start a firmware log at the update and use the next update as the cycle boundary. Log startup and warm-up when they recur, and mark when firmware can first use the reading. Use current for the whole board in each interval, including loads that remain powered during sleep. Multiply each mean current by its duration, add the contributions, then divide by the whole cycle time. Check peak current separately on the board. A short burst can brown out the rail even when average current is low. Use the estimate to plan measurements. Check the board and battery assumptions before making a battery-life claim.\n\nRead the chapter: https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html\nInteractive animation: https://iotclass.org/animations/estimate-current-from-a-firmware-cycle.html",
+ "chapter_link": "https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html",
+ "animation_link": "https://iotclass.org/animations/estimate-current-from-a-firmware-cycle.html",
+ "playlist": "IoT Class: design-methodology",
+ "thumbnail": "estimate-current-from-a-firmware-cycle-16x9-thumb.png",
+ "source_ref": "MD-11321",
+ "platforms": {
+  "youtube": {
+   "file": "estimate-current-from-a-firmware-cycle-16x9.mp4",
+   "captions": "estimate-current-from-a-firmware-cycle-16x9.srt",
+   "title": "Estimate Current from a Firmware Cycle",
+   "description": "Start a firmware log at the update and use the next update as the cycle boundary. Log startup and warm-up when they recur, and mark when firmware can first use the reading. Use current for the whole board in each interval, including loads that remain powered during sleep. Multiply each mean current by its duration, add the contributions, then divide by the whole cycle time. Check peak current separately on the board. A short burst can brown out the rail even when average current is low. Use the estimate to plan measurements. Check the board and battery assumptions before making a battery-life claim.\n\nRead the chapter: https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html\nInteractive animation: https://iotclass.org/animations/estimate-current-from-a-firmware-cycle.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology"
+   ],
+   "playlist": "IoT Class: design-methodology",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "estimate-current-from-a-firmware-cycle-9x16.mp4",
+   "captions": "estimate-current-from-a-firmware-cycle-9x16.srt",
+   "title": "Estimate Current from a Firmware Cycle #Shorts",
+   "description": "Start a firmware log at the update and use the next update as the cycle boundary. Log startup and warm-up when they recur, and mark when firmware can first use the reading. Use current for the whole board in each interval, including loads that remain powered during sleep. Multiply each mean current by its duration, add the contributions, then divide by the whole cycle time. Check peak current separately on the board. A short burst can brown out the rail even when average current is low. Use the estimate to plan measurements. Check the board and battery assumptions before making a battery-life claim.\n\nRead the chapter: https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html\nInteractive animation: https://iotclass.org/animations/estimate-current-from-a-firmware-cycle.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "estimate-current-from-a-firmware-cycle-9x16.mp4",
+   "caption": "Estimate Current from a Firmware Cycle #IoT #InternetOfThings #IoTClass #DesignMethodology https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html"
+  },
+  "instagram_reels": {
+   "file": "estimate-current-from-a-firmware-cycle-9x16.mp4",
+   "caption": "Estimate Current from a Firmware Cycle\n\nStart a firmware log at the update and use the next update as the cycle boundary. Log startup and warm-up when they recur, and mark when firmware can first use the reading. Use current for the whole board in each interval, including loads that remain powered during sleep. Multiply each mean current by its duration, add the contributions, then divide by the whole cycle time. Check peak current separately on the board. A short burst can brown out the rail even when average current is low. Use the estimate to plan measurements. Check the board and battery assumptions before making a battery-life claim.\n\n#IoT #InternetOfThings #IoTClass #DesignMethodology\nChapter link: https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

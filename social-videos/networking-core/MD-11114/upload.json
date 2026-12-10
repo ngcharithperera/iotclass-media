@@ -1,0 +1,26 @@
+{
+ "id": "MD-11114",
+ "slug": "packet-serialization-and-delay-budget",
+ "title": "Why a Faster Connection May Still Leave You Waiting",
+ "description": "Count the whole message, see what a faster connection changes, and learn why waiting can dominate delivery time. Measure the biggest delay before choosing a fix.\n\nFull lesson: https://iotclass.org/networking-core/network-lab-calculations-experiments.html",
+ "tags": [
+  "networking",
+  "iot",
+  "latency",
+  "packets",
+  "bandwidth",
+  "learning"
+ ],
+ "chapter_link": "https://iotclass.org/networking-core/network-lab-calculations-experiments.html",
+ "playlist": "IoT Class: Networking Core",
+ "language": "en",
+ "files": {
+  "landscape": "packet-serialization-and-delay-budget-16x9.mp4",
+  "9x16": "packet-serialization-and-delay-budget-9x16.mp4",
+  "captions": "packet-serialization-and-delay-budget.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "pete",
+ "hook_score": 4,
+ "batch": 1
+}

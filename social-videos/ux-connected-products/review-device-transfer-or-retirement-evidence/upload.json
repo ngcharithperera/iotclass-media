@@ -1,0 +1,56 @@
+{
+ "id": "review-device-transfer-or-retirement-evidence",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Review Device Transfer or Retirement Evidence",
+ "description": "This shared device shows local status and accepts commands from authorized users. Its telemetry and command authority are separate. The incoming account can connect while checks on prior access and data remain open. Hold the transfer until those checks have evidence. Check that the previous tenant is unlinked, credentials have been rotated, and a command from the previous tenant is denied. Verify what reset exposes and review the findings across the device, gateway, app and cloud. Only authorized asset administrators can access the retained audit record. Verify the new tenant and site, command authority and the restricted transfer history. Check the local and remote authority decisions separately while the unit can still attempt to reconnect. Verify the wipe before recycling. Close the asset record for retirement. Reopen the review whenever a recorded change condition is met.\n\nRead the chapter: https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html\nInteractive animation: https://iotclass.org/animations/review-device-transfer-or-retirement-evidence.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html",
+ "animation_link": "https://iotclass.org/animations/review-device-transfer-or-retirement-evidence.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "review-device-transfer-or-retirement-evidence-16x9-thumb.png",
+ "source_ref": "MD-11339",
+ "platforms": {
+  "youtube": {
+   "file": "review-device-transfer-or-retirement-evidence-16x9.mp4",
+   "captions": "review-device-transfer-or-retirement-evidence-16x9.srt",
+   "title": "Review Device Transfer or Retirement Evidence",
+   "description": "This shared device shows local status and accepts commands from authorized users. Its telemetry and command authority are separate. The incoming account can connect while checks on prior access and data remain open. Hold the transfer until those checks have evidence. Check that the previous tenant is unlinked, credentials have been rotated, and a command from the previous tenant is denied. Verify what reset exposes and review the findings across the device, gateway, app and cloud. Only authorized asset administrators can access the retained audit record. Verify the new tenant and site, command authority and the restricted transfer history. Check the local and remote authority decisions separately while the unit can still attempt to reconnect. Verify the wipe before recycling. Close the asset record for retirement. Reopen the review whenever a recorded change condition is met.\n\nRead the chapter: https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html\nInteractive animation: https://iotclass.org/animations/review-device-transfer-or-retirement-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "review-device-transfer-or-retirement-evidence-9x16.mp4",
+   "captions": "review-device-transfer-or-retirement-evidence-9x16.srt",
+   "title": "Review Device Transfer or Retirement Evidence #Shorts",
+   "description": "This shared device shows local status and accepts commands from authorized users. Its telemetry and command authority are separate. The incoming account can connect while checks on prior access and data remain open. Hold the transfer until those checks have evidence. Check that the previous tenant is unlinked, credentials have been rotated, and a command from the previous tenant is denied. Verify what reset exposes and review the findings across the device, gateway, app and cloud. Only authorized asset administrators can access the retained audit record. Verify the new tenant and site, command authority and the restricted transfer history. Check the local and remote authority decisions separately while the unit can still attempt to reconnect. Verify the wipe before recycling. Close the asset record for retirement. Reopen the review whenever a recorded change condition is met.\n\nRead the chapter: https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html\nInteractive animation: https://iotclass.org/animations/review-device-transfer-or-retirement-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "review-device-transfer-or-retirement-evidence-9x16.mp4",
+   "caption": "Review Device Transfer or Retirement Evidence #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html"
+  },
+  "instagram_reels": {
+   "file": "review-device-transfer-or-retirement-evidence-9x16.mp4",
+   "caption": "Review Device Transfer or Retirement Evidence\n\nThis shared device shows local status and accepts commands from authorized users. Its telemetry and command authority are separate. The incoming account can connect while checks on prior access and data remain open. Hold the transfer until those checks have evidence. Check that the previous tenant is unlinked, credentials have been rotated, and a command from the previous tenant is denied. Verify what reset exposes and review the findings across the device, gateway, app and cloud. Only authorized asset administrators can access the retained audit record. Verify the new tenant and site, command authority and the restricted transfer history. Check the local and remote authority decisions separately while the unit can still attempt to reconnect. Verify the wipe before recycling. Close the asset record for retirement. Reopen the review whenever a recorded change condition is met.\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

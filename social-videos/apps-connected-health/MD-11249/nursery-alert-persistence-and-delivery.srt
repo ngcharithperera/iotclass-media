@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Why does an alert need two clocks?
+
+2
+00:00:04,500 --> 00:00:12,600
+One clock tracks how long readings stay low; another tracks how long the alert takes to arrive.
+
+3
+00:00:12,600 --> 00:00:20,700
+In this fictional example, exactly ten seconds below the set limit is still too soon to trigger.
+
+4
+00:00:20,700 --> 00:00:28,500
+Once a later check triggers the alert, measure how long it takes to reach the phone.
+
+5
+00:00:28,500 --> 00:00:35,400
+Measure waiting for low readings separately from the alert's journey to the phone.
+
+6
+00:00:35,400 --> 00:00:39,400
+Read the full lesson on iotclass.org

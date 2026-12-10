@@ -1,0 +1,21 @@
+{
+ "slug": "trace-room-availability-evidence",
+ "errors": [],
+ "clipping": [],
+ "guide": "uma",
+ "poses": {
+  "hook": "check",
+  "beat": "lecture",
+  "take": "lecture"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 39.1,
+  "minOutPx": 41
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 39.1,
+  "minOutPx": 42
+ }
+}

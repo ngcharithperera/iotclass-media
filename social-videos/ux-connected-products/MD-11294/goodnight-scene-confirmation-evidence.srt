@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Goodnight started—but did everything happen?
+
+2
+00:00:04,500 --> 00:00:11,400
+Goodnight has started. The screen shows planned actions, while results are still unknown.
+
+3
+00:00:11,400 --> 00:00:19,500
+The instruction to lock the door was sent. We still need to know whether the door locked.
+
+4
+00:00:19,500 --> 00:00:27,000
+Time ran out without news about the lock. Check the door before relying on Goodnight.
+
+5
+00:00:27,000 --> 00:00:34,200
+Sending an instruction to lock the door does not tell you whether it locked.
+
+6
+00:00:34,200 --> 00:00:38,200
+Read the full lesson on iotclass.org

@@ -1,0 +1,32 @@
+slug	id	module	status_before_retry	v4_failure
+apply-the-kalman-innovation-gate	MD-11303	analytics-ml	not shipped	writer/novice/grounding gate (all tiers)
+approving-a-destination-market-tracker-profile	MD-11357	wifi-mobile	not shipped	writer/novice/grounding gate (all tiers)
+audio-score-debounce-cooldown	MD-11237	analytics-ml	not shipped	writer/novice/grounding gate (all tiers)
+babycam-export-import-check	MD-11147	ux-interfaces-location-privacy	not shipped	writer/novice/grounding gate (all tiers)
+campus-robot-positioning-sensor-roles	MD-11139	ux-interfaces-location-privacy	not shipped	writer/novice/grounding gate (all tiers)
+checking-an-lldp-switch-port-mismatch	MD-11123	networking-core	withdrawn	novice judge: fewer than 2 of 3 clean runs
+choose-greedy-aerial-next-hop-and-find-void	MD-11426	emerging-paradigms	not shipped	writer/novice/grounding gate (all tiers)
+classify-and-summarize-classroom-sound	MD-11336	sensor-applications	not shipped	novice judge: fewer than 2 of 3 clean runs
+closing-and-restarting-temporary-wi-fi-setup	MD-11377	wifi-mobile	not shipped	novice judge: fewer than 2 of 3 clean runs
+clustered-and-staggered-wakeups	MD-11376	wifi-mobile	withdrawn	writer/novice/grounding gate (all tiers)
+comparing-verified-and-measured-boot	MD-11439	security-threats	not shipped	novice judge: fewer than 2 of 3 clean runs
+diagnose-and-repair-a-duplicate-address	MD-11116	networking-core	not shipped	writer/novice/grounding gate (all tiers)
+federated-update-visibility-and-privacy-checks	MD-11274	privacy-compliance	withdrawn	writer/novice/grounding gate (all tiers)
+finding-the-first-failed-wifi-publish-stage	MD-11450	wifi-mobile	withdrawn	writer/novice/grounding gate (all tiers)
+firmware-change-and-model-release-evidence	MD-11239	analytics-ml	withdrawn	novice judge: fewer than 2 of 3 clean runs
+flood-gauge-cycle-energy	MD-11101	cellular-iot	not shipped	diagram-order gate
+locating-a-shopper-by-subtracting-beacon-range-equations	MD-11141	ux-interfaces-location-privacy	not shipped	writer/novice/grounding gate (all tiers)
+missing-vendor-interface-contract-retest	MD-11125	testing-validation	not shipped	novice judge: fewer than 2 of 3 clean runs
+mobile-sensing-fusion-inputs	MD-11218	analytics-ml	not shipped	novice judge: fewer than 2 of 3 clean runs
+permission-change-radio-observations-and-stored-history	MD-11278	privacy-compliance	not shipped	diagram-order gate
+raw-feature-stream-rates	MD-11204	analytics-ml	not shipped	novice judge: fewer than 2 of 3 clean runs
+rechecking-a-drone-tour-and-return-reserve	MD-11412	emerging-paradigms	not shipped	diagram-order gate
+redundant-coverage-field-and-path-evidence	MD-11462	wsn	not shipped	writer/novice/grounding gate (all tiers)
+reused-address-reading-attribution	MD-11117	networking-core	withdrawn	writer/novice/grounding gate (all tiers)
+separate-coap-valve-response-evidence	MD-11261	coap	not shipped	writer/novice/grounding gate (all tiers)
+testing-cold-room-design-assumptions	MD-11310	design-methodology	withdrawn	writer/novice/grounding gate (all tiers)
+testing-independence-of-management-controls	MD-11443	security-threats	withdrawn	novice judge: fewer than 2 of 3 clean runs
+thread-routing-zigbee-gateway-mapping	MD-11157	zigbee-thread	not shipped	writer/novice/grounding gate (all tiers)
+tpl5110-verified-commit-and-forced-off	MD-11227	analytics-ml	withdrawn	novice judge: fewer than 2 of 3 clean runs
+track-fusion-source-dependence	MD-11217	analytics-ml	withdrawn	novice judge: fewer than 2 of 3 clean runs
+verifying-actuator-state-after-command-retry	MD-11455	wifi-mobile	not shipped	novice judge: fewer than 2 of 3 clean runs

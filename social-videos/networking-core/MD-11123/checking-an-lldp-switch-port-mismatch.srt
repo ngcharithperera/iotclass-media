@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+The switch matches. Is the gateway plugged into the planned port?
+
+2
+00:00:04,500 --> 00:00:12,300
+Start with the cable map: it names the switch and port where the gateway should connect.
+
+3
+00:00:12,300 --> 00:00:19,500
+The gateway reads the switch and sending port from its LLDP (neighbor details) advertisement.
+
+4
+00:00:19,500 --> 00:00:27,300
+After a cable move, read fresh LLDP (neighbor details) and compare its port with the plan.
+
+5
+00:00:27,300 --> 00:00:35,100
+A matching switch does not prove the gateway uses the planned port; check the advertised port.
+
+6
+00:00:35,100 --> 00:00:39,100
+Read the full lesson on iotclass.org

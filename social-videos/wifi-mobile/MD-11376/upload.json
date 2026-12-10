@@ -1,0 +1,25 @@
+{
+ "id": "MD-11376",
+ "slug": "clustered-and-staggered-wakeups",
+ "title": "Why spread out Wi-Fi sensor wakeups?",
+ "description": "See how sensors sharing Wi-Fi can compete to send reports, and how spreading their wake times can ease the load.\n\nFull lesson: https://iotclass.org/wifi-mobile/wifi-power-consumption.html",
+ "tags": [
+  "wifi",
+  "sensors",
+  "wakeups",
+  "power",
+  "scheduling"
+ ],
+ "chapter_link": "https://iotclass.org/wifi-mobile/wifi-power-consumption.html",
+ "playlist": "IoT Class: Wifi Mobile",
+ "language": "en",
+ "files": {
+  "landscape": "clustered-and-staggered-wakeups-16x9.mp4",
+  "9x16": "clustered-and-staggered-wakeups-9x16.mp4",
+  "captions": "clustered-and-staggered-wakeups.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 3,
+ "batch": 2
+}

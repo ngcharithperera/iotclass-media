@@ -1,0 +1,27 @@
+{
+ "id": "MD-11117",
+ "slug": "reused-address-reading-attribution",
+ "title": "New Sensor, Wrong Chart: Check Who Sent the Reading",
+ "description": "A replacement sensor can send readings successfully while an old rule puts them on the wrong chart. Check who sent each reading and whether it belongs there.\n\nFull lesson: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "networking",
+  "identity",
+  "readings",
+  "beginners"
+ ],
+ "chapter_link": "https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html",
+ "playlist": "IoT Class: Networking Core",
+ "language": "en",
+ "files": {
+  "landscape": "reused-address-reading-attribution-16x9.mp4",
+  "9x16": "reused-address-reading-attribution-9x16.mp4",
+  "captions": "reused-address-reading-attribution.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "pete",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

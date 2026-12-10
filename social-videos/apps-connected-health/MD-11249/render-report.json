@@ -1,0 +1,21 @@
+{
+ "slug": "nursery-alert-persistence-and-delivery",
+ "errors": [],
+ "clipping": [],
+ "guide": "ada",
+ "poses": {
+  "hook": "work",
+  "beat": "work",
+  "take": "work"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 39.4,
+  "minOutPx": 42
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 39.4,
+  "minOutPx": 42
+ }
+}

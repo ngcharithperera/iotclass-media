@@ -1,0 +1,117 @@
+{
+ "slug": "repeated-psg-validation-for-sleep-trends",
+ "hook": "Can one night prove a sleep trend?",
+ "beats": [
+  {
+   "text": "One night shows how often sleep labels match a laboratory sleep test.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "epoch labels",
+    "PSG"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Sleep labels"
+     },
+     {
+      "icon": "document",
+      "label": "Lab test"
+     },
+     {
+      "icon": "check",
+      "label": "Matches"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Compare each week's average hours asleep using the band and repeated laboratory sleep tests.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "total sleep time",
+    "repeated PSG"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Band"
+     },
+     {
+      "icon": "document",
+      "label": "Lab tests"
+     },
+     {
+      "icon": "clock",
+      "label": "Weekly change"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Check whether the two methods show similar weekly changes across people and conditions.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "bias",
+    "limits of agreement",
+    "uncertainty"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "People"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Compare changes"
+     },
+     {
+      "icon": "warning",
+      "label": "Differences"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Choose a sleep claim only when the study matches the decision you want to make.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "intended action"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html"
+ },
+ "meta": {
+  "title": "Why Sleep Trends Need Repeated Lab Tests",
+  "description": "One night's sleep labels cannot establish a weekly trend. Learn how repeated lab tests help check changes in sleep time.",
+  "tags": [
+   "sleep",
+   "wearables",
+   "validation",
+   "health",
+   "trends",
+   "evidence"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question is clear and invites curiosity about whether one night can support a broader claim.",
+ "batch": 1
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "goodnight-scene-confirmation-evidence",
+ "frames": [
+  {
+   "heading": "Goodnight Scene Confirmation Evidence",
+   "caption": "Goodnight has been accepted. The preview shows the intended actions, and the outcome column is waiting for evidence.",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "Goodnight Scene Confirmation Evidence",
+   "caption": "The hub has sent the lock command. It still needs evidence of the resulting lock state.",
+   "start": 8.8,
+   "end": 16.9
+  },
+  {
+   "heading": "Goodnight Scene Confirmation Evidence",
+   "caption": "The other actions have their own outcome evidence. What can the hub report while lock confirmation is pending?",
+   "start": 16.9,
+   "end": 25.7
+  },
+  {
+   "heading": "Goodnight Scene Confirmation Evidence",
+   "caption": "The reporting deadline has passed without lock confirmation. Check the door before relying on the scene.",
+   "start": 25.7,
+   "end": 33.8
+  },
+  {
+   "heading": "Goodnight Scene Confirmation Evidence",
+   "caption": "Support can trace the lock command and see that this run has no report confirming the door’s physical state.",
+   "start": 33.8,
+   "end": 42.8
+  }
+ ],
+ "title": "Goodnight Scene Confirmation Evidence"
+}

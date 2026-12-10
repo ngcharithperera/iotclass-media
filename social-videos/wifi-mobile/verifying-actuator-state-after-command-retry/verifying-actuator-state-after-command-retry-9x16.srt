@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,100
+Both runs start with the same device position and will send the same authorized actuator command.
+
+2
+00:00:08,100 --> 00:00:13,750
+The actuator moves before the reply reaches the screen.
+
+3
+00:00:13,750 --> 00:00:22,750
+The client received no reply by its deadline and still cannot tell whether the command was applied. Predict what the retry will do.
+
+4
+00:00:22,750 --> 00:00:30,500
+Only the device with a duplicate rule recognizes the retry and skips the repeated action.
+
+5
+00:00:30,500 --> 00:00:38,600
+Use the final position and the correlated log to check whether the retry repeated the action.

@@ -1,0 +1,27 @@
+{
+ "id": "MD-11319",
+ "slug": "capture-the-rail-at-the-sensor",
+ "title": "Check Power Where It Reaches Your Sensor",
+ "description": "Measure power at the sensor, watch for brief dips while sending data, and check that valid readings return afterward.\n\nFull lesson: https://iotclass.org/design-methodology/spec-sheet-fundamentals.html",
+ "tags": [
+  "sensors",
+  "electronics",
+  "power",
+  "voltage",
+  "testing",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/design-methodology/spec-sheet-fundamentals.html",
+ "playlist": "IoT Class: Design Methodology",
+ "language": "en",
+ "files": {
+  "landscape": "capture-the-rail-at-the-sensor-16x9.mp4",
+  "9x16": "capture-the-rail-at-the-sensor-9x16.mp4",
+  "captions": "capture-the-rail-at-the-sensor.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

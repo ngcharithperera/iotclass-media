@@ -1,0 +1,105 @@
+{
+ "slug": "multicast-fragment-coverage",
+ "hook": "Can every receiver rebuild the same multicast message?",
+ "beats": [
+  {
+   "text": "Multicast sends one message to many receivers; each must rebuild its own copy.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "Multicast",
+    "datagram"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "one message"
+     },
+     {
+      "icon": "device",
+      "label": "receivers"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A gets the start; B misses it, then gets a later piece. Both lack different ranges.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "reassembly context"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "A: start received"
+     },
+     {
+      "icon": "device",
+      "label": "B: start missing"
+     },
+     {
+      "icon": "packet",
+      "label": "B: later piece"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Neither receiver has every piece, so neither sends a complete message onward.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "IPv6"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "incomplete"
+     },
+     {
+      "icon": "cross",
+      "label": "not passed"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check every receiver: missing pieces mean no complete message is delivered.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "datagram"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html"
+ },
+ "meta": {
+  "title": "When Multicast Receivers Miss Fragments",
+  "description": "See how different receivers can miss different pieces of one multicast message, and why each needs a complete copy before delivery.",
+  "tags": [
+   "multicast",
+   "fragments",
+   "receivers",
+   "ipv6",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question is clear and raises a practical problem, though it is not especially surprising.",
+ "batch": 1
+}

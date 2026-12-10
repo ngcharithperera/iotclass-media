@@ -1,0 +1,26 @@
+{
+ "id": "MD-11305",
+ "slug": "compare-batched-and-recomputed-imu-summaries",
+ "title": "Does Sending Less Often Mean Sending Less Data?",
+ "description": "Grouping numbers together does not reduce how many you send. Compare that with calculating nine numbers for a whole minute of movement, while checking that useful movements remain recognisable.\n\nFull lesson: https://iotclass.org/analytics-ml/edge-acq-control-paths.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "movement",
+  "data",
+  "learning",
+  "engineering"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "compare-batched-and-recomputed-imu-summaries-16x9.mp4",
+  "9x16": "compare-batched-and-recomputed-imu-summaries-9x16.mp4",
+  "captions": "compare-batched-and-recomputed-imu-summaries.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 4,
+ "batch": 1
+}

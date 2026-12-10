@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What does a motor’s vibration look like to a sensor?
+
+2
+00:00:04,500 --> 00:00:12,900
+The motion sensor (IMU) reads six directions together, adding one value per direction at 100 readings each second.
+
+3
+00:00:12,900 --> 00:00:21,000
+It waits for a full one-second window, then calculates simple vibration summaries instead of keeping every reading.
+
+4
+00:00:21,000 --> 00:00:29,400
+Sending summaries uses fewer bytes for the numbers; the sent record also includes a time and sample count.
+
+5
+00:00:29,400 --> 00:00:36,300
+Group a second of motion readings into a small summary before sending it.
+
+6
+00:00:36,300 --> 00:00:40,300
+Read the full lesson on iotclass.org

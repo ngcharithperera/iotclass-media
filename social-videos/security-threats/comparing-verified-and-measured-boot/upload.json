@@ -1,0 +1,56 @@
+{
+ "id": "comparing-verified-and-measured-boot",
+ "module": "security-threats",
+ "language": "en",
+ "title": "Comparing Verified and Measured Boot for a Changed Image",
+ "description": "The same changed candidate reaches devices with different startup policies. Verification checks the candidate against policy. A PCR extend combines the image digest with the existing register value to produce a cumulative value. Verification blocks the changed candidate before it runs. A device that relies on measurement alone can let the candidate run. A verifier can assess the signed quote and any available measurement log after startup policy has determined whether the image can run.\n\nRead the chapter: https://iotclass.org/security-threats/iot-security-secure-boot.html\nInteractive animation: https://iotclass.org/animations/comparing-verified-and-measured-boot.html",
+ "chapter_link": "https://iotclass.org/security-threats/iot-security-secure-boot.html",
+ "animation_link": "https://iotclass.org/animations/comparing-verified-and-measured-boot.html",
+ "playlist": "IoT Class: security-threats",
+ "thumbnail": "comparing-verified-and-measured-boot-16x9-thumb.png",
+ "source_ref": "MD-11439",
+ "platforms": {
+  "youtube": {
+   "file": "comparing-verified-and-measured-boot-16x9.mp4",
+   "captions": "comparing-verified-and-measured-boot-16x9.srt",
+   "title": "Comparing Verified and Measured Boot for a Changed Image",
+   "description": "The same changed candidate reaches devices with different startup policies. Verification checks the candidate against policy. A PCR extend combines the image digest with the existing register value to produce a cumulative value. Verification blocks the changed candidate before it runs. A device that relies on measurement alone can let the candidate run. A verifier can assess the signed quote and any available measurement log after startup policy has determined whether the image can run.\n\nRead the chapter: https://iotclass.org/security-threats/iot-security-secure-boot.html\nInteractive animation: https://iotclass.org/animations/comparing-verified-and-measured-boot.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats"
+   ],
+   "playlist": "IoT Class: security-threats",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "comparing-verified-and-measured-boot-9x16.mp4",
+   "captions": "comparing-verified-and-measured-boot-9x16.srt",
+   "title": "Comparing Verified and Measured Boot for a Changed Image #Shorts",
+   "description": "The same changed candidate reaches devices with different startup policies. Verification checks the candidate against policy. A PCR extend combines the image digest with the existing register value to produce a cumulative value. Verification blocks the changed candidate before it runs. A device that relies on measurement alone can let the candidate run. A verifier can assess the signed quote and any available measurement log after startup policy has determined whether the image can run.\n\nRead the chapter: https://iotclass.org/security-threats/iot-security-secure-boot.html\nInteractive animation: https://iotclass.org/animations/comparing-verified-and-measured-boot.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "comparing-verified-and-measured-boot-9x16.mp4",
+   "caption": "Comparing Verified and Measured Boot for a Changed Image #IoT #InternetOfThings #IoTClass #SecurityThreats https://iotclass.org/security-threats/iot-security-secure-boot.html"
+  },
+  "instagram_reels": {
+   "file": "comparing-verified-and-measured-boot-9x16.mp4",
+   "caption": "Comparing Verified and Measured Boot for a Changed Image\n\nThe same changed candidate reaches devices with different startup policies. Verification checks the candidate against policy. A PCR extend combines the image digest with the existing register value to produce a cumulative value. Verification blocks the changed candidate before it runs. A device that relies on measurement alone can let the candidate run. A verifier can assess the signed quote and any available measurement log after startup policy has determined whether the image can run.\n\n#IoT #InternetOfThings #IoTClass #SecurityThreats\nChapter link: https://iotclass.org/security-threats/iot-security-secure-boot.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}
