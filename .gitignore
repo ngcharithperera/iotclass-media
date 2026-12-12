@@ -1,0 +1,7 @@
+# Standard ignores (IoT Class repo standard)
+node_modules/
+dist/
+.cache/
+__pycache__/
+.venv/
+*.log
