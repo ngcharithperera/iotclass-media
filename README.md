@@ -4,7 +4,7 @@ Generated media for [IoTClass.org](https://iotclass.org): narration audio, chara
 
 **This repository holds binaries only as GitHub Release assets.** No audio, video or 3D files are committed to git history, and Git LFS is not used. The git tree also holds editable social video timelines, captions, upload copy, review results and manifests under `social-videos/`.
 
-The social video metadata was recovered from the Box intake on 2026-12-10. `social-videos/READY-TO-POST-2026-11/ASSET-SHA256SUMS` indexes the 48 selected videos and thumbnails, which still need a GitHub Release or another durable media home before the Box copies can be removed. Earlier per-module versions remain as source and review history; use `MANIFEST-v4.1.tsv` for the final selection.
+The social video metadata was recovered from the Box intake on 2026-12-10. `social-videos/READY-TO-POST-2026-11/ASSET-SHA256SUMS` indexes the 48 selected videos and thumbnails. They are published as the release [`social-ready-2026-11`](https://github.com/ngcharithperera/iotclass-media/releases/tag/social-ready-2026-11) (index `releases/social-ready-2026-11.json`, checksums verified after upload). Earlier per-module versions remain as source and review history; use `MANIFEST-v4.1.tsv` for the final selection.
 
 ## How it links to the site
 
