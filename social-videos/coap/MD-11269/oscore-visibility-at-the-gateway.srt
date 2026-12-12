@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Who gets the keys to your temperature reading?
+
+2
+00:00:04,500 --> 00:00:11,100
+The thermostat and service share keys to protect and check the reading.
+
+3
+00:00:11,100 --> 00:00:16,500
+The thermostat seals the reading inside a message.
+
+4
+00:00:16,500 --> 00:00:24,000
+The forwarding device can pass the message on, but lacks the keys to open it.
+
+5
+00:00:24,000 --> 00:00:30,600
+A device can forward your reading without being able to read it.
+
+6
+00:00:30,600 --> 00:00:34,600
+Read the full lesson on iotclass.org

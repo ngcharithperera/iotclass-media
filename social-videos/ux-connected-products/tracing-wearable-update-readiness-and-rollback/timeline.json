@@ -1,0 +1,48 @@
+{
+ "slug": "tracing-wearable-update-readiness-and-rollback",
+ "frames": [
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "An over-the-air update sends firmware wirelessly. Energy is low and storage is ready. Decide whether the wearable should start before you step forward.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "Low energy blocks the update before download. Deferring leaves power for essential local work and gives the user a way to continue.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "In this run the storage check blocks the update. The app gives the user a storage action and support records the reason.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "Both checks pass. The wearable has energy for confirmation, health and recovery, and the slot design keeps room for the package, candidate and fallback.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "The candidate has started. Boot confirmation and the health check are pending.",
+   "start": 36,
+   "end": 42.7
+  },
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "Once the device confirms boot and health and reports the result, the app can show that the update is complete.",
+   "start": 42.7,
+   "end": 51.7
+  },
+  {
+   "heading": "Tracing Wearable Update Readiness and Rollback",
+   "caption": "The device rolls back when confirmation expires. The app can confirm recovery only after a fresh report verifies the restored build.",
+   "start": 51.7,
+   "end": 60.7
+  }
+ ],
+ "title": "Tracing Wearable Update Readiness and Rollback"
+}

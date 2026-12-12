@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:09,000
+An over-the-air update sends firmware wirelessly. Energy is low and storage is ready. Decide whether the wearable should start before you step forward.
+
+2
+00:00:09,000 --> 00:00:18,000
+Low energy blocks the update before download. Deferring leaves power for essential local work and gives the user a way to continue.
+
+3
+00:00:18,000 --> 00:00:27,000
+In this run the storage check blocks the update. The app gives the user a storage action and support records the reason.
+
+4
+00:00:27,000 --> 00:00:36,000
+Both checks pass. The wearable has energy for confirmation, health and recovery, and the slot design keeps room for the package, candidate and fallback.
+
+5
+00:00:36,000 --> 00:00:42,700
+The candidate has started. Boot confirmation and the health check are pending.
+
+6
+00:00:42,700 --> 00:00:51,700
+Once the device confirms boot and health and reports the result, the app can show that the update is complete.
+
+7
+00:00:51,700 --> 00:01:00,700
+The device rolls back when confirmation expires. The app can confirm recovery only after a fresh report verifies the restored build.

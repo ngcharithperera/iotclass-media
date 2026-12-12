@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:05,300
+The robot’s intended sidewalk is 1.5 m wide.
+
+2
+00:00:05,300 --> 00:00:14,300
+A modeled 3 m starting error puts the GPS estimate on the wrong sidewalk while the actual robot holds its original position.
+
+3
+00:00:14,300 --> 00:00:23,300
+A modeled 3 m starting error produces the wrong sidewalk match. Following the resulting route takes the robot into the traffic lane.
+
+4
+00:00:23,300 --> 00:00:31,050
+The robot returns to its original position on the intended sidewalk for the sensor-fusion replay.
+
+5
+00:00:31,050 --> 00:00:39,850
+Standard GPS locates the robot in the campus area. Its 5–10 m accuracy cannot reliably identify the sidewalk.
+
+6
+00:00:39,850 --> 00:00:46,900
+Computer vision detects sidewalk edges so the robot can track its intended path.
+
+7
+00:00:46,900 --> 00:00:55,900
+GPS supplies campus context, vision tracks the sidewalk edges and lidar detects the person ahead. The display ends at detection.

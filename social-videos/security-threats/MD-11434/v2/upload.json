@@ -1,0 +1,27 @@
+{
+ "id": "MD-11434",
+ "slug": "gateway-key-location-and-access-evidence",
+ "title": "Where Is Your Device's Secret Key?",
+ "description": "Learn why a device's key location and proof of who can read it are separate security questions.\n\nFull lesson: https://iotclass.org/security-threats/iot-security-hardware-review-side-channels.html",
+ "tags": [
+  "security",
+  "hardware",
+  "keys",
+  "devices",
+  "access",
+  "evidence"
+ ],
+ "chapter_link": "https://iotclass.org/security-threats/iot-security-hardware-review-side-channels.html",
+ "playlist": "IoT Class: Security Threats",
+ "language": "en",
+ "files": {
+  "landscape": "gateway-key-location-and-access-evidence-16x9.mp4",
+  "9x16": "gateway-key-location-and-access-evidence-9x16.mp4",
+  "captions": "gateway-key-location-and-access-evidence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "shelly",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Who can change the rules for a change?
+
+2
+00:00:04,500 --> 00:00:12,000
+Before a setting changes, one rule checks the person's job and another checks for approval.
+
+3
+00:00:12,000 --> 00:00:19,500
+If one account can change both rules, losing trust in it makes both rules uncertain.
+
+4
+00:00:19,500 --> 00:00:27,300
+Test each rule on its own: the separate approval rule still blocks a change without approval.
+
+5
+00:00:27,300 --> 00:00:33,300
+Rules are safer when one account cannot change them all.
+
+6
+00:00:33,300 --> 00:00:37,300
+Read the full lesson on iotclass.org

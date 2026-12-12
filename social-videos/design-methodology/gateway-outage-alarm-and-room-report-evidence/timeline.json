@@ -1,0 +1,36 @@
+{
+ "slug": "gateway-outage-alarm-and-room-report-evidence",
+ "frames": [
+  {
+   "heading": "Door alarm and room sensor",
+   "caption": "Start at the trigger. The alarm test requires confirmed receipt on the staff side by two seconds.",
+   "start": 0,
+   "end": 8.45
+  },
+  {
+   "heading": "Set the site condition",
+   "caption": "Check how the gateway gets power, connects onward, reports failure and can be serviced. Keep the fire door closed for both runs.",
+   "start": 8.45,
+   "end": 17.45
+  },
+  {
+   "heading": "Trigger both messages with the gateway on",
+   "caption": "Send routine traffic and an urgent alarm together. Check each staff receipt against its own deadline.",
+   "start": 17.45,
+   "end": 25.549999999999997
+  },
+  {
+   "heading": "Repeat the trigger with the gateway off",
+   "caption": "Repeat the same traffic with the gateway off. Check staff evidence for each message.",
+   "start": 25.549999999999997,
+   "end": 32.949999999999996
+  },
+  {
+   "heading": "Compare receipts and status after the outage",
+   "caption": "The staff receipt view confirms the room report by its deadline. The alarm lacks confirmed staff-side receipt by its deadline, and a separate status panel shows uncertainty.",
+   "start": 32.949999999999996,
+   "end": 41.949999999999996
+  }
+ ],
+ "title": "Gateway-Outage Alarm and Room Report Evidence"
+}

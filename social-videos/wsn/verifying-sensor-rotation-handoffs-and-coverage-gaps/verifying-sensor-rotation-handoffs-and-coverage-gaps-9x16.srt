@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:09,000
+Set A is active. Its two independent sensing paths meet the zone’s k = 2 requirement at the marked point.
+
+2
+00:00:09,000 --> 00:00:15,000
+Request B’s wake while A continues to cover the zone.
+
+3
+00:00:15,000 --> 00:00:21,700
+Verify B against the zone’s coverage requirement while A is still live.
+
+4
+00:00:21,700 --> 00:00:30,150
+Confirm B as the live set, then let A sleep. The required coverage holds through the handoff.
+
+5
+00:00:30,150 --> 00:00:39,150
+A weak cell prevents B from waking in this replay. Hold A awake and flag B for repair review.
+
+6
+00:00:39,150 --> 00:00:48,150
+A sleeps too early. The app still shows its last report until the independent controller detects the gap, raises an alert and requests the reserve wake.
+
+7
+00:00:48,150 --> 00:00:57,150
+Log how long the marked point stayed below the required coverage. Record B in the app after whole-zone verification and keep repair and retest open.

@@ -1,0 +1,56 @@
+{
+ "id": "multicast-fragment-coverage",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Tracking Multicast Fragment Coverage by Receiver",
+ "description": "Multicast sends the same datagram toward multiple receivers. Each receiver has to rebuild its own copy. Receiver A accepts the start. In this fixture the start is lost on Receiver B’s path. The later fragment reaches Receiver B, which can start a bounded reassembly context even though the start is missing. Each receiver now lacks a different range. Each receiver is missing a required range. Neither passes a datagram to IPv6. Receiver A’s wait started earlier, so its partial state expires first. Receiver B is still waiting for the start. Receiver B’s partial state also expires. Approve multicast only within the tested payload and recovery boundary.\n\nRead the chapter: https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html\nInteractive animation: https://iotclass.org/animations/multicast-fragment-coverage.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html",
+ "animation_link": "https://iotclass.org/animations/multicast-fragment-coverage.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "multicast-fragment-coverage-16x9-thumb.png",
+ "source_ref": "MD-11153",
+ "platforms": {
+  "youtube": {
+   "file": "multicast-fragment-coverage-16x9.mp4",
+   "captions": "multicast-fragment-coverage-16x9.srt",
+   "title": "Tracking Multicast Fragment Coverage by Receiver",
+   "description": "Multicast sends the same datagram toward multiple receivers. Each receiver has to rebuild its own copy. Receiver A accepts the start. In this fixture the start is lost on Receiver B’s path. The later fragment reaches Receiver B, which can start a bounded reassembly context even though the start is missing. Each receiver now lacks a different range. Each receiver is missing a required range. Neither passes a datagram to IPv6. Receiver A’s wait started earlier, so its partial state expires first. Receiver B is still waiting for the start. Receiver B’s partial state also expires. Approve multicast only within the tested payload and recovery boundary.\n\nRead the chapter: https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html\nInteractive animation: https://iotclass.org/animations/multicast-fragment-coverage.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "multicast-fragment-coverage-9x16.mp4",
+   "captions": "multicast-fragment-coverage-9x16.srt",
+   "title": "Tracking Multicast Fragment Coverage by Receiver #Shorts",
+   "description": "Multicast sends the same datagram toward multiple receivers. Each receiver has to rebuild its own copy. Receiver A accepts the start. In this fixture the start is lost on Receiver B’s path. The later fragment reaches Receiver B, which can start a bounded reassembly context even though the start is missing. Each receiver now lacks a different range. Each receiver is missing a required range. Neither passes a datagram to IPv6. Receiver A’s wait started earlier, so its partial state expires first. Receiver B is still waiting for the start. Receiver B’s partial state also expires. Approve multicast only within the tested payload and recovery boundary.\n\nRead the chapter: https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html\nInteractive animation: https://iotclass.org/animations/multicast-fragment-coverage.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "multicast-fragment-coverage-9x16.mp4",
+   "caption": "Tracking Multicast Fragment Coverage by Receiver #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html"
+  },
+  "instagram_reels": {
+   "file": "multicast-fragment-coverage-9x16.mp4",
+   "caption": "Tracking Multicast Fragment Coverage by Receiver\n\nMulticast sends the same datagram toward multiple receivers. Each receiver has to rebuild its own copy. Receiver A accepts the start. In this fixture the start is lost on Receiver B’s path. The later fragment reaches Receiver B, which can start a bounded reassembly context even though the start is missing. Each receiver now lacks a different range. Each receiver is missing a required range. Neither passes a datagram to IPv6. Receiver A’s wait started earlier, so its partial state expires first. Receiver B is still waiting for the start. Receiver B’s partial state also expires. Approve multicast only within the tested payload and recovery boundary.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

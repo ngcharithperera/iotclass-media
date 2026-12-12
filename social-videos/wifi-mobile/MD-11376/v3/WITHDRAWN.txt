@@ -1,0 +1,3 @@
+WITHDRAWN (do not post): novice judge clean on 0 of 3 runs (needs >=2).
+Blocking words seen: beat3:access point
+See MANIFEST-v3.tsv at the social-videos root.

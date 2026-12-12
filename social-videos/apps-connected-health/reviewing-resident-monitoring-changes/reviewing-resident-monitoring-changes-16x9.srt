@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,700
+Start with her usual routine so later observations have a personal reference.
+
+2
+00:00:06,700 --> 00:00:13,750
+The baseline brings daily activity, sleep, and recorded medication adherence into the comparison.
+
+3
+00:00:13,750 --> 00:00:22,750
+Read the changes together. Ask which baseline step count the decline was calculated from and how many doses were scheduled.
+
+4
+00:00:22,750 --> 00:00:29,450
+These risk flags guide a check-in. Several causes can produce similar patterns.
+
+5
+00:00:29,450 --> 00:00:35,450
+The visit reveals knee pain, and the doctor diagnoses arthritis.
+
+6
+00:00:35,450 --> 00:00:44,450
+Comparing the costs illustrates possible prevention value. Estimating return on investment also requires monitoring expense and the probability of preventing a fracture through the service.

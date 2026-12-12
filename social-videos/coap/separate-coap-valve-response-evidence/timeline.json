@@ -1,0 +1,48 @@
+{
+ "slug": "separate-coap-valve-response-evidence",
+ "frames": [
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "The client records what it asked for before sending the Confirmable GET.",
+   "start": 0,
+   "end": 6.699999999999999
+  },
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "The ACK confirms that the request arrived. The client is still waiting for the result.",
+   "start": 6.699999999999999,
+   "end": 14.45
+  },
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "The peer and Token match the pending GET, even though the response uses a new Message ID.",
+   "start": 14.45,
+   "end": 22.9
+  },
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "The client acknowledges receipt of the response. Application validation is still pending.",
+   "start": 22.9,
+   "end": 29.599999999999998
+  },
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "Check the response code before decoding the payload. Readable error text belongs on the error path.",
+   "start": 29.599999999999998,
+   "end": 37.699999999999996
+  },
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "The measurement is 50 ms old at display, within the valve application's limit. The read reports a measured position.",
+   "start": 37.699999999999996,
+   "end": 46.699999999999996
+  },
+  {
+   "heading": "Separate CoAP Valve Response Evidence",
+   "caption": "The piggybacked result uses the request’s Message ID and Token. The separate response uses a new Message ID and retains the request’s Token.",
+   "start": 46.699999999999996,
+   "end": 55.699999999999996
+  }
+ ],
+ "title": "Separate CoAP Valve Response Evidence"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "zigbee-coordinator-replacement-evidence",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Zigbee Coordinator Replacement Evidence",
+ "description": "Before replacement, the router relays traffic, while the coordinator’s Trust Center handles joining and key management. Existing routers can keep forwarding when the coordinator is lost. Trust Center service can still be disrupted. The receiving router still remembers a higher counter for the same sender and key context. Replay check rejects this frame. In the chapter’s recovery check, resumed secured traffic without rejoining supports recovered identity for the tested devices. Record the tested devices and open checks before renewing the deployment claim. Keep untested site segments outside that claim.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html\nInteractive animation: https://iotclass.org/animations/zigbee-coordinator-replacement-evidence.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html",
+ "animation_link": "https://iotclass.org/animations/zigbee-coordinator-replacement-evidence.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "zigbee-coordinator-replacement-evidence-16x9-thumb.png",
+ "source_ref": "MD-11163",
+ "platforms": {
+  "youtube": {
+   "file": "zigbee-coordinator-replacement-evidence-16x9.mp4",
+   "captions": "zigbee-coordinator-replacement-evidence-16x9.srt",
+   "title": "Zigbee Coordinator Replacement Evidence",
+   "description": "Before replacement, the router relays traffic, while the coordinator’s Trust Center handles joining and key management. Existing routers can keep forwarding when the coordinator is lost. Trust Center service can still be disrupted. The receiving router still remembers a higher counter for the same sender and key context. Replay check rejects this frame. In the chapter’s recovery check, resumed secured traffic without rejoining supports recovered identity for the tested devices. Record the tested devices and open checks before renewing the deployment claim. Keep untested site segments outside that claim.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html\nInteractive animation: https://iotclass.org/animations/zigbee-coordinator-replacement-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "zigbee-coordinator-replacement-evidence-9x16.mp4",
+   "captions": "zigbee-coordinator-replacement-evidence-9x16.srt",
+   "title": "Zigbee Coordinator Replacement Evidence #Shorts",
+   "description": "Before replacement, the router relays traffic, while the coordinator’s Trust Center handles joining and key management. Existing routers can keep forwarding when the coordinator is lost. Trust Center service can still be disrupted. The receiving router still remembers a higher counter for the same sender and key context. Replay check rejects this frame. In the chapter’s recovery check, resumed secured traffic without rejoining supports recovered identity for the tested devices. Record the tested devices and open checks before renewing the deployment claim. Keep untested site segments outside that claim.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html\nInteractive animation: https://iotclass.org/animations/zigbee-coordinator-replacement-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "zigbee-coordinator-replacement-evidence-9x16.mp4",
+   "caption": "Zigbee Coordinator Replacement Evidence #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html"
+  },
+  "instagram_reels": {
+   "file": "zigbee-coordinator-replacement-evidence-9x16.mp4",
+   "caption": "Zigbee Coordinator Replacement Evidence\n\nBefore replacement, the router relays traffic, while the coordinator’s Trust Center handles joining and key management. Existing routers can keep forwarding when the coordinator is lost. Trust Center service can still be disrupted. The receiving router still remembers a higher counter for the same sender and key context. Replay check rejects this frame. In the chapter’s recovery check, resumed secured traffic without rejoining supports recovered identity for the tested devices. Record the tested devices and open checks before renewing the deployment claim. Keep untested site segments outside that claim.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

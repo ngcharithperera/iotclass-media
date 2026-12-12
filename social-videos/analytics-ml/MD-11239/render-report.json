@@ -1,0 +1,21 @@
+{
+ "slug": "firmware-change-and-model-release-evidence",
+ "errors": [],
+ "clipping": [],
+ "guide": "dora",
+ "poses": {
+  "hook": "check",
+  "beat": "lecture",
+  "take": "lecture"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 39.1,
+  "minOutPx": 42
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 39.1,
+  "minOutPx": 42
+ }
+}

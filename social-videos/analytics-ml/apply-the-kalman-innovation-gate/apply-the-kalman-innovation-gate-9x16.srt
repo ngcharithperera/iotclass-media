@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+The filter estimates position along a line. The sensor measures that same position directly, so the predicted reading is the predicted position.
+
+2
+00:00:09,000 --> 00:00:17,450
+The innovation is the gap between the reading and what the filter expected the sensor to report.
+
+3
+00:00:17,450 --> 00:00:26,450
+Squaring the gap and dividing by its expected variance lets the gate judge the disagreement in light of the uncertainty.
+
+4
+00:00:26,450 --> 00:00:34,550
+This example quarantines the reading and publishes the prediction with its variance and a degraded status.
+
+5
+00:00:34,550 --> 00:00:43,550
+Both attempts publish the same position and variance. The records show whether a reading failed the gate or never arrived.

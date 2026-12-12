@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,650
+The gateway has observed Sensor A’s interface at 192.168.10.45.
+
+2
+00:00:05,650 --> 00:00:13,050
+The IP stays the same across these observations. Which part of the mapping changes?
+
+3
+00:00:13,050 --> 00:00:20,100
+The lease table records assignments. The switch’s MAC table helps locate each interface.
+
+4
+00:00:20,100 --> 00:00:28,550
+Sensor B has a lease record for .67, but its active static setting makes it claim .45.
+
+5
+00:00:28,550 --> 00:00:36,300
+Correct the competing claim, then compare later cache observations to confirm that .45 remains stable.

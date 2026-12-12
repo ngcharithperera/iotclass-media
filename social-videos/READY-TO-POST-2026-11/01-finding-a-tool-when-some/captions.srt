@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+A tool was spotted earlier. Where is it now?
+
+2
+00:00:04,500 --> 00:00:11,100
+A fixed device saw the tool earlier and saved what it saw.
+
+3
+00:00:11,100 --> 00:00:17,700
+A central device asks fixed devices in the area what they saved.
+
+4
+00:00:17,700 --> 00:00:24,600
+An earlier sighting and a missing reply leave the tool's current location unknown.
+
+5
+00:00:24,600 --> 00:00:30,900
+A missing reply cannot tell us where the tool is now.
+
+6
+00:00:30,900 --> 00:00:34,900
+Read the full lesson on iotclass.org

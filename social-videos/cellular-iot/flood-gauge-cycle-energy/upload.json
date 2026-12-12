@@ -1,0 +1,56 @@
+{
+ "id": "flood-gauge-cycle-energy",
+ "module": "cellular-iot",
+ "language": "en",
+ "title": "Flood Gauge Cycle Energy",
+ "description": "The gauge wakes every hour. Use the event log to identify what the whole device is doing between scheduled wakes. Follow the reference cycle from boot to the receiver’s record, then check what the complete gauge draws after the upload. Longer registration and bounded retries leave less time for sleep in this cycle. Both traces can still have similar sleep current. In this comparison, longer radio activity replaces low-current sleep and raises the cycle total. Use measured voltage and current to find the actual energy. Follow the PSM request through the network outcome, the modem state actually reached and the whole-board current measured in that state. Use the log and trace together to check delivery, recovery without a technician, and the energy spent along the way.\n\nRead the chapter: https://iotclass.org/cellular-iot/cellular-iot-implementations.html\nInteractive animation: https://iotclass.org/animations/flood-gauge-cycle-energy.html",
+ "chapter_link": "https://iotclass.org/cellular-iot/cellular-iot-implementations.html",
+ "animation_link": "https://iotclass.org/animations/flood-gauge-cycle-energy.html",
+ "playlist": "IoT Class: cellular-iot",
+ "thumbnail": "flood-gauge-cycle-energy-16x9-thumb.png",
+ "source_ref": "MD-11101",
+ "platforms": {
+  "youtube": {
+   "file": "flood-gauge-cycle-energy-16x9.mp4",
+   "captions": "flood-gauge-cycle-energy-16x9.srt",
+   "title": "Flood Gauge Cycle Energy",
+   "description": "The gauge wakes every hour. Use the event log to identify what the whole device is doing between scheduled wakes. Follow the reference cycle from boot to the receiver’s record, then check what the complete gauge draws after the upload. Longer registration and bounded retries leave less time for sleep in this cycle. Both traces can still have similar sleep current. In this comparison, longer radio activity replaces low-current sleep and raises the cycle total. Use measured voltage and current to find the actual energy. Follow the PSM request through the network outcome, the modem state actually reached and the whole-board current measured in that state. Use the log and trace together to check delivery, recovery without a technician, and the energy spent along the way.\n\nRead the chapter: https://iotclass.org/cellular-iot/cellular-iot-implementations.html\nInteractive animation: https://iotclass.org/animations/flood-gauge-cycle-energy.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "CellularIot"
+   ],
+   "playlist": "IoT Class: cellular-iot",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "flood-gauge-cycle-energy-9x16.mp4",
+   "captions": "flood-gauge-cycle-energy-9x16.srt",
+   "title": "Flood Gauge Cycle Energy #Shorts",
+   "description": "The gauge wakes every hour. Use the event log to identify what the whole device is doing between scheduled wakes. Follow the reference cycle from boot to the receiver’s record, then check what the complete gauge draws after the upload. Longer registration and bounded retries leave less time for sleep in this cycle. Both traces can still have similar sleep current. In this comparison, longer radio activity replaces low-current sleep and raises the cycle total. Use measured voltage and current to find the actual energy. Follow the PSM request through the network outcome, the modem state actually reached and the whole-board current measured in that state. Use the log and trace together to check delivery, recovery without a technician, and the energy spent along the way.\n\nRead the chapter: https://iotclass.org/cellular-iot/cellular-iot-implementations.html\nInteractive animation: https://iotclass.org/animations/flood-gauge-cycle-energy.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "CellularIot",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "flood-gauge-cycle-energy-9x16.mp4",
+   "caption": "Flood Gauge Cycle Energy #IoT #InternetOfThings #IoTClass #CellularIot https://iotclass.org/cellular-iot/cellular-iot-implementations.html"
+  },
+  "instagram_reels": {
+   "file": "flood-gauge-cycle-energy-9x16.mp4",
+   "caption": "Flood Gauge Cycle Energy\n\nThe gauge wakes every hour. Use the event log to identify what the whole device is doing between scheduled wakes. Follow the reference cycle from boot to the receiver’s record, then check what the complete gauge draws after the upload. Longer registration and bounded retries leave less time for sleep in this cycle. Both traces can still have similar sleep current. In this comparison, longer radio activity replaces low-current sleep and raises the cycle total. Use measured voltage and current to find the actual energy. Follow the PSM request through the network outcome, the modem state actually reached and the whole-board current measured in that state. Use the log and trace together to check delivery, recovery without a technician, and the energy spent along the way.\n\n#IoT #InternetOfThings #IoTClass #CellularIot\nChapter link: https://iotclass.org/cellular-iot/cellular-iot-implementations.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

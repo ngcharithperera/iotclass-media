@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,700
+The proposed tour passes the launch time check with 20% held back.
+
+2
+00:00:06,700 --> 00:00:15,500
+After each stop, the planner updates the battery state and estimates the return from the aircraft’s current position.
+
+3
+00:00:15,500 --> 00:00:24,500
+A weak link can lengthen the transfer. The timeout ends this attempt, and the retry still counts against the remaining battery.
+
+4
+00:00:24,500 --> 00:00:33,500
+The headwind extends the homeward flight at fixed airspeed. Returning from B still fits, while collecting at C and D before returning from D exceeds the remaining battery.
+
+5
+00:00:33,500 --> 00:00:42,500
+The shorter route through C fits without a retry allowance. Adding that allowance uses more energy than remains, so the drone returns now and defers the missed stops.
+
+6
+00:00:42,500 --> 00:00:49,900
+The aircraft returned safely. Recovery remains incomplete until the missing readings are accounted for.

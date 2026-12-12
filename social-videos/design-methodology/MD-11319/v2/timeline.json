@@ -1,0 +1,520 @@
+{
+ "slug": "capture-the-rail-at-the-sensor",
+ "title": "Capture the Rail at the Sensor",
+ "method": "social-card-v2",
+ "guide": "bina",
+ "16x9": {
+  "seconds": 37.9,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Are you checking power where the sensor actually receives it?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      450,
+      1848,
+      772
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      331,
+      632,
+      891
+     ],
+     "capFont": 88,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Measure the electrical push (voltage) where power enters the sensor, then compare with its allowed limits.",
+    "start": 4.5,
+    "end": 12.3,
+    "hold": 7.8,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 25.8125,
+     "labelPadRaw": 25.8125,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      230,
+      1848,
+      596
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Sending data can briefly lower the electrical push (voltage) below the sensor's allowed limits.",
+    "start": 12.3,
+    "end": 19.5,
+    "hold": 7.2,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 39.828125,
+     "labelPadRaw": 39.828125,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "After a power dip, check that the sensor starts again and gives valid readings.",
+    "start": 19.5,
+    "end": 26.7,
+    "hold": 7.2,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 28.140625,
+     "labelPadRaw": 28.140625,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      303,
+      1848,
+      523
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Check the sensor's power during startup, sleep, and data sending before trusting its readings.",
+    "start": 26.7,
+    "end": 33.9,
+    "hold": 7.2,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      481,
+      1848,
+      729
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 33.9,
+    "end": 37.9,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      470,
+      1848,
+      552
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ },
+ "9x16": {
+  "seconds": 37.9,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Are you checking power where the sensor actually receives it?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      996,
+      1016,
+      1406
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      223,
+      860,
+      863
+     ],
+     "capFont": 84,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Measure the electrical push (voltage) where power enters the sensor, then compare with its allowed limits.",
+    "start": 4.5,
+    "end": 12.3,
+    "hold": 7.8,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 39.140625,
+     "labelPadRaw": 39.140625,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Sending data can briefly lower the electrical push (voltage) below the sensor's allowed limits.",
+    "start": 12.3,
+    "end": 19.5,
+    "hold": 7.2,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 45.296875,
+     "labelPadRaw": 45.296875,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "After a power dip, check that the sensor starts again and gives valid readings.",
+    "start": 19.5,
+    "end": 26.7,
+    "hold": 7.2,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 15.78125,
+     "labelPadRaw": 15.78125,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1128,
+      1016,
+      1411
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Check the sensor's power during startup, sleep, and data sending before trusting its readings.",
+    "start": 26.7,
+    "end": 33.9,
+    "hold": 7.2,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1027,
+      1016,
+      1359
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 33.9,
+    "end": 37.9,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1016,
+      1016,
+      1182
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ }
+}

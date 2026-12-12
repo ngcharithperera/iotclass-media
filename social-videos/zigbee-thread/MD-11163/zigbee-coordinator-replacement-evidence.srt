@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Does passing messages mean every part of your network works?
+
+2
+00:00:04,500 --> 00:00:11,100
+One device passes messages along; another decides which new devices can connect.
+
+3
+00:00:11,100 --> 00:00:18,000
+Messages may keep moving after the device that controls new connections is lost.
+
+4
+00:00:18,000 --> 00:00:25,800
+Write down which devices you tested and what still needs checking before claiming the system works.
+
+5
+00:00:25,800 --> 00:00:31,200
+Only claim success for the parts you tested.
+
+6
+00:00:31,200 --> 00:00:35,200
+Read the full lesson on iotclass.org

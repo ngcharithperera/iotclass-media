@@ -1,0 +1,104 @@
+{
+ "slug": "goodnight-scene-confirmation-evidence",
+ "hook": "Goodnight started\u2014but did everything happen?",
+ "beats": [
+  {
+   "text": "Goodnight has started. The screen shows planned actions, while results are still unknown.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "preview"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Planned actions"
+     },
+     {
+      "icon": "clock",
+      "label": "Waiting for results"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The instruction to lock the door was sent. We still need to know whether the door locked.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "lock command"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Lock instruction sent"
+     },
+     {
+      "icon": "lock",
+      "label": "Locked?"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Time ran out without news about the lock. Check the door before relying on Goodnight.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "reporting deadline"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Time ran out"
+     },
+     {
+      "icon": "lock",
+      "label": "Status unknown"
+     },
+     {
+      "icon": "person",
+      "label": "Check the door"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Sending an instruction to lock the door does not tell you whether it locked.",
+  "cites": [
+   2
+  ],
+  "key_terms": [
+   "lock command"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/semantic-mapping-risks.html"
+ },
+ "meta": {
+  "title": "Goodnight Started. Did the Door Lock?",
+  "description": "Goodnight can start while the door's lock status remains unknown. Learn why sending an instruction is different from knowing what happened, and when to check the door.",
+  "tags": [
+   "iot",
+   "smart-home",
+   "door-lock",
+   "goodnight",
+   "user-experience",
+   "connected-devices"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear, relatable question about whether the door actually locked.",
+ "batch": 1
+}

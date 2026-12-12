@@ -1,0 +1,520 @@
+{
+ "slug": "track-fusion-source-dependence",
+ "title": "Combining Tracks With Shared or Independent Evidence",
+ "method": "social-card-v2",
+ "guide": "dora",
+ "16x9": {
+  "seconds": 37,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Two nearby positions: should you combine them?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      504,
+      1848,
+      719
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      331,
+      632,
+      891
+     ],
+     "capFont": 88,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Two devices give nearby positions. Check what observations support each before combining them.",
+    "start": 4.5,
+    "end": 11.4,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 32.765625,
+     "labelPadRaw": 32.765625,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Both positions may use the same observation, so it could be counted twice.",
+    "start": 11.4,
+    "end": 18.3,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 40,
+     "labelPadRaw": 40,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      303,
+      1848,
+      523
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Shared evidence can make the combined position seem more certain than it is.",
+    "start": 18.3,
+    "end": 25.200000000000003,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 54.109375,
+     "labelPadRaw": 54.109375,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Preserve source history with each estimate so later users can judge whether evidence was counted twice.",
+    "start": 25.200000000000003,
+    "end": 33,
+    "hold": 7.8,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      439,
+      1848,
+      771
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 33,
+    "end": 37,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      497,
+      1848,
+      580
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ },
+ "9x16": {
+  "seconds": 37,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Two nearby positions: should you combine them?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1074,
+      1016,
+      1382
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      276,
+      860,
+      916
+     ],
+     "capFont": 84,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Two devices give nearby positions. Check what observations support each before combining them.",
+    "start": 4.5,
+    "end": 11.4,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 19.265625,
+     "labelPadRaw": 19.265625,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1057,
+      1016,
+      1482
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Both positions may use the same observation, so it could be counted twice.",
+    "start": 11.4,
+    "end": 18.3,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 45.296875,
+     "labelPadRaw": 45.296875,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1128,
+      1016,
+      1411
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Shared evidence can make the combined position seem more certain than it is.",
+    "start": 18.3,
+    "end": 25.200000000000003,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 49.15625,
+     "labelPadRaw": 49.15625,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1128,
+      1016,
+      1411
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Preserve source history with each estimate so later users can judge whether evidence was counted twice.",
+    "start": 25.200000000000003,
+    "end": 33,
+    "hold": 7.8,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1027,
+      1016,
+      1359
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 33,
+    "end": 37,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1016,
+      1016,
+      1182
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ }
+}

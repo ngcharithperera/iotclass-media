@@ -1,0 +1,56 @@
+{
+ "id": "oscore-visibility-at-the-gateway",
+ "module": "coap",
+ "language": "en",
+ "title": "What the Gateway Can Read with OSCORE",
+ "description": "The thermostat and service share the keys and state for protecting and verifying the request content. The thermostat protects the reading, request method and inner resource path inside an outer CoAP message. The gateway sees the traffic and the fields it needs to forward the message. It lacks the keys to open the protected content. The service verifies and decrypts the protected content using the shared OSCORE security context. The terminating gateway can read the outer fields after removing DTLS protection, while the OSCORE content stays sealed on the outgoing hop.\n\nRead the chapter: https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html\nInteractive animation: https://iotclass.org/animations/oscore-visibility-at-the-gateway.html",
+ "chapter_link": "https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html",
+ "animation_link": "https://iotclass.org/animations/oscore-visibility-at-the-gateway.html",
+ "playlist": "IoT Class: coap",
+ "thumbnail": "oscore-visibility-at-the-gateway-16x9-thumb.png",
+ "source_ref": "MD-11269",
+ "platforms": {
+  "youtube": {
+   "file": "oscore-visibility-at-the-gateway-16x9.mp4",
+   "captions": "oscore-visibility-at-the-gateway-16x9.srt",
+   "title": "What the Gateway Can Read with OSCORE",
+   "description": "The thermostat and service share the keys and state for protecting and verifying the request content. The thermostat protects the reading, request method and inner resource path inside an outer CoAP message. The gateway sees the traffic and the fields it needs to forward the message. It lacks the keys to open the protected content. The service verifies and decrypts the protected content using the shared OSCORE security context. The terminating gateway can read the outer fields after removing DTLS protection, while the OSCORE content stays sealed on the outgoing hop.\n\nRead the chapter: https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html\nInteractive animation: https://iotclass.org/animations/oscore-visibility-at-the-gateway.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Coap"
+   ],
+   "playlist": "IoT Class: coap",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "oscore-visibility-at-the-gateway-9x16.mp4",
+   "captions": "oscore-visibility-at-the-gateway-9x16.srt",
+   "title": "What the Gateway Can Read with OSCORE #Shorts",
+   "description": "The thermostat and service share the keys and state for protecting and verifying the request content. The thermostat protects the reading, request method and inner resource path inside an outer CoAP message. The gateway sees the traffic and the fields it needs to forward the message. It lacks the keys to open the protected content. The service verifies and decrypts the protected content using the shared OSCORE security context. The terminating gateway can read the outer fields after removing DTLS protection, while the OSCORE content stays sealed on the outgoing hop.\n\nRead the chapter: https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html\nInteractive animation: https://iotclass.org/animations/oscore-visibility-at-the-gateway.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Coap",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "oscore-visibility-at-the-gateway-9x16.mp4",
+   "caption": "What the Gateway Can Read with OSCORE #IoT #InternetOfThings #IoTClass #Coap https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html"
+  },
+  "instagram_reels": {
+   "file": "oscore-visibility-at-the-gateway-9x16.mp4",
+   "caption": "What the Gateway Can Read with OSCORE\n\nThe thermostat and service share the keys and state for protecting and verifying the request content. The thermostat protects the reading, request method and inner resource path inside an outer CoAP message. The gateway sees the traffic and the fields it needs to forward the message. It lacks the keys to open the protected content. The service verifies and decrypts the protected content using the shared OSCORE security context. The terminating gateway can read the outer fields after removing DTLS protection, while the OSCORE content stays sealed on the outgoing hop.\n\n#IoT #InternetOfThings #IoTClass #Coap\nChapter link: https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

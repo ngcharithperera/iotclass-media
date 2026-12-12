@@ -1,0 +1,520 @@
+{
+ "slug": "zigbee-frame-counter-restart-check",
+ "title": "Checking Zigbee Frame Counters Across Restarts",
+ "method": "social-card-v2",
+ "guide": "remi",
+ "16x9": {
+  "seconds": 36.7,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Why would a receiver remember a sender's last number?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      450,
+      1848,
+      772
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      331,
+      632,
+      891
+     ],
+     "capFont": 88,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "The receiver remembers the last message number it accepted from the sender.",
+    "start": 4.5,
+    "end": 11.1,
+    "hold": 6.6,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 29.328125,
+     "labelPadRaw": 29.328125,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      303,
+      1848,
+      523
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "A higher number is accepted and remembered; an equal or lower number is rejected.",
+    "start": 11.1,
+    "end": 18.3,
+    "hold": 7.2,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 25.84375,
+     "labelPadRaw": 25.84375,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "After a reset, the sender's number can return to zero, so valid messages may be rejected.",
+    "start": 18.3,
+    "end": 26.1,
+    "hold": 7.8,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 35.125,
+     "labelPadRaw": 35.125,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "After a reset, check the remembered numbers and test the behavior again.",
+    "start": 26.1,
+    "end": 32.7,
+    "hold": 6.6,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      481,
+      1848,
+      729
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 32.7,
+    "end": 36.7,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      497,
+      1848,
+      580
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ },
+ "9x16": {
+  "seconds": 36.7,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Why would a receiver remember a sender's last number?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1074,
+      1016,
+      1382
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      276,
+      860,
+      916
+     ],
+     "capFont": 84,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "The receiver remembers the last message number it accepted from the sender.",
+    "start": 4.5,
+    "end": 11.1,
+    "hold": 6.6,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 42.65625,
+     "labelPadRaw": 42.65625,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "A higher number is accepted and remembered; an equal or lower number is rejected.",
+    "start": 11.1,
+    "end": 18.3,
+    "hold": 7.2,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 39.171875,
+     "labelPadRaw": 39.171875,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "After a reset, the sender's number can return to zero, so valid messages may be rejected.",
+    "start": 18.3,
+    "end": 26.1,
+    "hold": 7.8,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 48.453125,
+     "labelPadRaw": 48.453125,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "After a reset, check the remembered numbers and test the behavior again.",
+    "start": 26.1,
+    "end": 32.7,
+    "hold": 6.6,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1069,
+      1016,
+      1317
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 32.7,
+    "end": 36.7,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1044,
+      1016,
+      1209
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ }
+}

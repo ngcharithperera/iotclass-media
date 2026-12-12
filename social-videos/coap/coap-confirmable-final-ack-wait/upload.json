@@ -1,0 +1,56 @@
+{
+ "id": "coap-confirmable-final-ack-wait",
+ "module": "coap",
+ "language": "en",
+ "title": "Last CoAP Send and the Final ACK Wait",
+ "description": "The initial CON starts the wait. The retry limit counts later sends. The first wait expires at 2 seconds, so the sender retransmits and doubles the next wait. With no ACK at 6 seconds, the sender retries and doubles the wait again. At 14 seconds the sender retries again and starts a longer wait. The last retry goes out at 30 seconds. The sender is still waiting for a matching ACK. A matching ACK during the final wait confirms receipt even though the sender has used all its retries. With no matching ACK or RST, the final wait expires at 62 seconds and delivery is still unconfirmed.\n\nRead the chapter: https://iotclass.org/coap/coap-message-types.html\nInteractive animation: https://iotclass.org/animations/coap-confirmable-final-ack-wait.html",
+ "chapter_link": "https://iotclass.org/coap/coap-message-types.html",
+ "animation_link": "https://iotclass.org/animations/coap-confirmable-final-ack-wait.html",
+ "playlist": "IoT Class: coap",
+ "thumbnail": "coap-confirmable-final-ack-wait-16x9-thumb.png",
+ "source_ref": "MD-11264",
+ "platforms": {
+  "youtube": {
+   "file": "coap-confirmable-final-ack-wait-16x9.mp4",
+   "captions": "coap-confirmable-final-ack-wait-16x9.srt",
+   "title": "Last CoAP Send and the Final ACK Wait",
+   "description": "The initial CON starts the wait. The retry limit counts later sends. The first wait expires at 2 seconds, so the sender retransmits and doubles the next wait. With no ACK at 6 seconds, the sender retries and doubles the wait again. At 14 seconds the sender retries again and starts a longer wait. The last retry goes out at 30 seconds. The sender is still waiting for a matching ACK. A matching ACK during the final wait confirms receipt even though the sender has used all its retries. With no matching ACK or RST, the final wait expires at 62 seconds and delivery is still unconfirmed.\n\nRead the chapter: https://iotclass.org/coap/coap-message-types.html\nInteractive animation: https://iotclass.org/animations/coap-confirmable-final-ack-wait.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Coap"
+   ],
+   "playlist": "IoT Class: coap",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "coap-confirmable-final-ack-wait-9x16.mp4",
+   "captions": "coap-confirmable-final-ack-wait-9x16.srt",
+   "title": "Last CoAP Send and the Final ACK Wait #Shorts",
+   "description": "The initial CON starts the wait. The retry limit counts later sends. The first wait expires at 2 seconds, so the sender retransmits and doubles the next wait. With no ACK at 6 seconds, the sender retries and doubles the wait again. At 14 seconds the sender retries again and starts a longer wait. The last retry goes out at 30 seconds. The sender is still waiting for a matching ACK. A matching ACK during the final wait confirms receipt even though the sender has used all its retries. With no matching ACK or RST, the final wait expires at 62 seconds and delivery is still unconfirmed.\n\nRead the chapter: https://iotclass.org/coap/coap-message-types.html\nInteractive animation: https://iotclass.org/animations/coap-confirmable-final-ack-wait.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Coap",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "coap-confirmable-final-ack-wait-9x16.mp4",
+   "caption": "Last CoAP Send and the Final ACK Wait #IoT #InternetOfThings #IoTClass #Coap https://iotclass.org/coap/coap-message-types.html"
+  },
+  "instagram_reels": {
+   "file": "coap-confirmable-final-ack-wait-9x16.mp4",
+   "caption": "Last CoAP Send and the Final ACK Wait\n\nThe initial CON starts the wait. The retry limit counts later sends. The first wait expires at 2 seconds, so the sender retransmits and doubles the next wait. With no ACK at 6 seconds, the sender retries and doubles the wait again. At 14 seconds the sender retries again and starts a longer wait. The last retry goes out at 30 seconds. The sender is still waiting for a matching ACK. A matching ACK during the final wait confirms receipt even though the sender has used all its retries. With no matching ACK or RST, the final wait expires at 62 seconds and delivery is still unconfirmed.\n\n#IoT #InternetOfThings #IoTClass #Coap\nChapter link: https://iotclass.org/coap/coap-message-types.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

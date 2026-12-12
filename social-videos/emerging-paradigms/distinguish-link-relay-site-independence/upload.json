@@ -1,0 +1,56 @@
+{
+ "id": "distinguish-link-relay-site-independence",
+ "module": "emerging-paradigms",
+ "language": "en",
+ "title": "Two routes can share one failure",
+ "description": "Trace both candidates. Every link is different, but the paths both pass through the same relay. A single relay failure takes down both routes even though the routes are link-disjoint. The routes now share no intermediate relay. The lower route stays available when only the upper relay fails. Separate relays can still fail together when a shared dependency goes down. Test the backup under the failures that matter to the service, then record whether promotion met the budget.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html\nInteractive animation: https://iotclass.org/animations/distinguish-link-relay-site-independence.html",
+ "chapter_link": "https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html",
+ "animation_link": "https://iotclass.org/animations/distinguish-link-relay-site-independence.html",
+ "playlist": "IoT Class: emerging-paradigms",
+ "thumbnail": "distinguish-link-relay-site-independence-16x9-thumb.png",
+ "source_ref": "MD-11411",
+ "platforms": {
+  "youtube": {
+   "file": "distinguish-link-relay-site-independence-16x9.mp4",
+   "captions": "distinguish-link-relay-site-independence-16x9.srt",
+   "title": "Two routes can share one failure",
+   "description": "Trace both candidates. Every link is different, but the paths both pass through the same relay. A single relay failure takes down both routes even though the routes are link-disjoint. The routes now share no intermediate relay. The lower route stays available when only the upper relay fails. Separate relays can still fail together when a shared dependency goes down. Test the backup under the failures that matter to the service, then record whether promotion met the budget.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html\nInteractive animation: https://iotclass.org/animations/distinguish-link-relay-site-independence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms"
+   ],
+   "playlist": "IoT Class: emerging-paradigms",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "distinguish-link-relay-site-independence-9x16.mp4",
+   "captions": "distinguish-link-relay-site-independence-9x16.srt",
+   "title": "Two routes can share one failure #Shorts",
+   "description": "Trace both candidates. Every link is different, but the paths both pass through the same relay. A single relay failure takes down both routes even though the routes are link-disjoint. The routes now share no intermediate relay. The lower route stays available when only the upper relay fails. Separate relays can still fail together when a shared dependency goes down. Test the backup under the failures that matter to the service, then record whether promotion met the budget.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html\nInteractive animation: https://iotclass.org/animations/distinguish-link-relay-site-independence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "distinguish-link-relay-site-independence-9x16.mp4",
+   "caption": "Two routes can share one failure #IoT #InternetOfThings #IoTClass #EmergingParadigms https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html"
+  },
+  "instagram_reels": {
+   "file": "distinguish-link-relay-site-independence-9x16.mp4",
+   "caption": "Two routes can share one failure\n\nTrace both candidates. Every link is different, but the paths both pass through the same relay. A single relay failure takes down both routes even though the routes are link-disjoint. The routes now share no intermediate relay. The lower route stays available when only the upper relay fails. Separate relays can still fail together when a shared dependency goes down. Test the backup under the failures that matter to the service, then record whether promotion met the budget.\n\n#IoT #InternetOfThings #IoTClass #EmergingParadigms\nChapter link: https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

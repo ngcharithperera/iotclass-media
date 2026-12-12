@@ -1,0 +1,520 @@
+{
+ "slug": "compare-batched-and-recomputed-imu-summaries",
+ "title": "Compare Batched and Recomputed IMU Summaries",
+ "method": "social-card-v2",
+ "guide": "dora",
+ "16x9": {
+  "seconds": 35.2,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Does sending less often mean sending fewer values?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      450,
+      1848,
+      772
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      331,
+      632,
+      891
+     ],
+     "capFont": 88,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Each second, the device keeps nine numbers describing motion.",
+    "start": 4.5,
+    "end": 10.2,
+    "hold": 5.699999999999999,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 33.96875,
+     "labelPadRaw": 33.96875,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      303,
+      1848,
+      523
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Sending a minute's numbers together still sends all the same numbers.",
+    "start": 10.2,
+    "end": 16.5,
+    "hold": 6.3,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 33.96875,
+     "labelPadRaw": 33.96875,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Instead, describe the whole minute with just nine numbers, so fewer numbers leave the device.",
+    "start": 16.5,
+    "end": 24,
+    "hold": 7.5,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 22.3125,
+     "labelPadRaw": 22.3125,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Send fewer numbers, but check they still show the motion you need to understand.",
+    "start": 24,
+    "end": 31.2,
+    "hold": 7.2,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      481,
+      1848,
+      729
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 31.2,
+    "end": 35.2,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      497,
+      1848,
+      580
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ },
+ "9x16": {
+  "seconds": 35.2,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Does sending less often mean sending fewer values?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1074,
+      1016,
+      1382
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      276,
+      860,
+      916
+     ],
+     "capFont": 84,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Each second, the device keeps nine numbers describing motion.",
+    "start": 4.5,
+    "end": 10.2,
+    "hold": 5.699999999999999,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 45.296875,
+     "labelPadRaw": 45.296875,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1128,
+      1016,
+      1411
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Sending a minute's numbers together still sends all the same numbers.",
+    "start": 10.2,
+    "end": 16.5,
+    "hold": 6.3,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 45.296875,
+     "labelPadRaw": 45.296875,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1128,
+      1016,
+      1411
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Instead, describe the whole minute with just nine numbers, so fewer numbers leave the device.",
+    "start": 16.5,
+    "end": 24,
+    "hold": 7.5,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 35.640625,
+     "labelPadRaw": 35.640625,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Send fewer numbers, but check they still show the motion you need to understand.",
+    "start": 24,
+    "end": 31.2,
+    "hold": 7.2,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1027,
+      1016,
+      1359
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 31.2,
+    "end": 35.2,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "labelPad": 99,
+     "labelPadRaw": 99,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1016,
+      1016,
+      1182
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ }
+}

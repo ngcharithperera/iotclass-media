@@ -1,0 +1,56 @@
+{
+ "id": "retest-audio-evidence-after-a-housing-change",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Retest Audio Evidence After a Housing Change",
+ "description": "Pin a reference setup Start with labelled cases from the existing setup so the retest has a reference. Change the acoustic boundary A sealed housing can attenuate high frequencies before the feature extractor receives the sound. Run the fast loop The fast loop checks for capture problems and shifts in confidence or latency while the device runs. Review labelled hard cases The slower loop checks hard cases against their labels to see which mistakes the changed setup can make. Open the case evidence drawer Keep only the evidence needed to explain a decision. For safety-sensitive use, check that it can also reproduce false accepts and false rejects. Assess the changed deployment Use results from the changed setup to decide whether its deployment claim is supported and record the tested boundary and next retest trigger.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-audio-features.html\nInteractive animation: https://iotclass.org/animations/retest-audio-evidence-after-a-housing-change.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-audio-features.html",
+ "animation_link": "https://iotclass.org/animations/retest-audio-evidence-after-a-housing-change.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "retest-audio-evidence-after-a-housing-change-16x9-thumb.png",
+ "source_ref": "MD-11236",
+ "platforms": {
+  "youtube": {
+   "file": "retest-audio-evidence-after-a-housing-change-16x9.mp4",
+   "captions": "retest-audio-evidence-after-a-housing-change-16x9.srt",
+   "title": "Retest Audio Evidence After a Housing Change",
+   "description": "Pin a reference setup Start with labelled cases from the existing setup so the retest has a reference. Change the acoustic boundary A sealed housing can attenuate high frequencies before the feature extractor receives the sound. Run the fast loop The fast loop checks for capture problems and shifts in confidence or latency while the device runs. Review labelled hard cases The slower loop checks hard cases against their labels to see which mistakes the changed setup can make. Open the case evidence drawer Keep only the evidence needed to explain a decision. For safety-sensitive use, check that it can also reproduce false accepts and false rejects. Assess the changed deployment Use results from the changed setup to decide whether its deployment claim is supported and record the tested boundary and next retest trigger.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-audio-features.html\nInteractive animation: https://iotclass.org/animations/retest-audio-evidence-after-a-housing-change.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "retest-audio-evidence-after-a-housing-change-9x16.mp4",
+   "captions": "retest-audio-evidence-after-a-housing-change-9x16.srt",
+   "title": "Retest Audio Evidence After a Housing Change #Shorts",
+   "description": "Pin a reference setup Start with labelled cases from the existing setup so the retest has a reference. Change the acoustic boundary A sealed housing can attenuate high frequencies before the feature extractor receives the sound. Run the fast loop The fast loop checks for capture problems and shifts in confidence or latency while the device runs. Review labelled hard cases The slower loop checks hard cases against their labels to see which mistakes the changed setup can make. Open the case evidence drawer Keep only the evidence needed to explain a decision. For safety-sensitive use, check that it can also reproduce false accepts and false rejects. Assess the changed deployment Use results from the changed setup to decide whether its deployment claim is supported and record the tested boundary and next retest trigger.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-audio-features.html\nInteractive animation: https://iotclass.org/animations/retest-audio-evidence-after-a-housing-change.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "retest-audio-evidence-after-a-housing-change-9x16.mp4",
+   "caption": "Retest Audio Evidence After a Housing Change #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/modeling-audio-features.html"
+  },
+  "instagram_reels": {
+   "file": "retest-audio-evidence-after-a-housing-change-9x16.mp4",
+   "caption": "Retest Audio Evidence After a Housing Change\n\nPin a reference setup Start with labelled cases from the existing setup so the retest has a reference. Change the acoustic boundary A sealed housing can attenuate high frequencies before the feature extractor receives the sound. Run the fast loop The fast loop checks for capture problems and shifts in confidence or latency while the device runs. Review labelled hard cases The slower loop checks hard cases against their labels to see which mistakes the changed setup can make. Open the case evidence drawer Keep only the evidence needed to explain a decision. For safety-sensitive use, check that it can also reproduce false accepts and false rejects. Assess the changed deployment Use results from the changed setup to decide whether its deployment claim is supported and record the tested boundary and next retest trigger.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/modeling-audio-features.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

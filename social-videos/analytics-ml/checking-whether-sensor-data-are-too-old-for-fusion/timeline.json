@@ -1,0 +1,36 @@
+{
+ "slug": "checking-whether-sensor-data-are-too-old-for-fusion",
+ "frames": [
+  {
+   "heading": "Track motion to the fusion instant",
+   "caption": "At the fusion update, the tracked object is moving at 1.6 m/s. Its sensor readings were captured earlier.",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "Put the captures on the same ruler",
+   "caption": "The camera captured its reading 120 ms before the update. The lidar captured its reading 40 ms before the update. Measure age from capture time.",
+   "start": 8.8,
+   "end": 17.8
+  },
+  {
+   "heading": "Convert age into distance moved",
+   "caption": "At 1.6 m/s, the object moves 0.192 m in the camera’s 0.120 s and 0.064 m in the lidar’s 0.040 s.",
+   "start": 17.8,
+   "end": 26.8
+  },
+  {
+   "heading": "Compare against the stale-error budget",
+   "caption": "The camera’s 0.192 m exceeds the 0.10 m budget. The lidar’s 0.064 m passes the timing check and proceeds to the other checks.",
+   "start": 26.8,
+   "end": 35.8
+  },
+  {
+   "heading": "Decide which evidence can proceed",
+   "caption": "Any retained camera evidence joins the lidar at the quality checks. Record each disposition, then check the minimum evidence before publishing confidence or applying the fallback.",
+   "start": 35.8,
+   "end": 44.8
+  }
+ ],
+ "title": "Checking Whether Sensor Data Are Too Old for Fusion"
+}

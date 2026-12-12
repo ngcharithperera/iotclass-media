@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Did the light actually turn on?
+
+2
+00:00:04,500 --> 00:00:11,400
+You ask for the bedroom lamp to turn on, and the system understands.
+
+3
+00:00:11,400 --> 00:00:18,600
+The system may say it understood while the lamp is still waiting to respond.
+
+4
+00:00:18,600 --> 00:00:26,100
+If the lamp reports it is on, the interface can show that it is on.
+
+5
+00:00:26,100 --> 00:00:31,800
+Understanding a request does not prove the light changed.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

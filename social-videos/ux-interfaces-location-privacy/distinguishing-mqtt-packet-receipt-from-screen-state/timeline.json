@@ -1,0 +1,48 @@
+{
+ "slug": "distinguishing-mqtt-packet-receipt-from-screen-state",
+ "frames": [
+  {
+   "heading": "Publish the changed device state",
+   "caption": "The device changes from ON to OFF and publishes the update.",
+   "start": 0,
+   "end": 6.35
+  },
+  {
+   "heading": "Broker stores the retained state",
+   "caption": "The broker stores the retained OFF message while both screens still show the earlier report.",
+   "start": 6.35,
+   "end": 14.1
+  },
+  {
+   "heading": "Compare receipt and application",
+   "caption": "Both clients can acknowledge receipt while their screen updates are still pending.",
+   "start": 14.1,
+   "end": 20.799999999999997
+  },
+  {
+   "heading": "The app updates first",
+   "caption": "The app displays OFF. The dashboard keeps its old value visibly marked stale while processing is delayed.",
+   "start": 20.799999999999997,
+   "end": 29.249999999999996
+  },
+  {
+   "heading": "Predict from the evidence",
+   "caption": "Both clients sent PUBACK. Which screen shows the latest reported OFF, and how can you tell?",
+   "start": 29.249999999999996,
+   "end": 37.349999999999994
+  },
+  {
+   "heading": "Read the display state",
+   "caption": "Only the app shows the latest OFF. The dashboard has acknowledged receipt and still marks its old display value stale.",
+   "start": 37.349999999999994,
+   "end": 46.349999999999994
+  },
+  {
+   "heading": "The dashboard catches up",
+   "caption": "The dashboard applies the update. Both screens now display OFF.",
+   "start": 46.349999999999994,
+   "end": 52.349999999999994
+  }
+ ],
+ "title": "Distinguishing MQTT Packet Receipt from Screen State"
+}

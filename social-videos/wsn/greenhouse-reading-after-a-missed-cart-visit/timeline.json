@@ -1,0 +1,48 @@
+{
+ "slug": "greenhouse-reading-after-a-missed-cart-visit",
+ "frames": [
+  {
+   "heading": "Queue the oldest undelivered reading",
+   "caption": "The fixed sensor records the aisle and measurement time, then holds the reading for the cart’s planned morning visit.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "The morning visit is missed",
+   "caption": "The missed visit leaves the reading at the sensor. Check the oldest undelivered reading and remaining buffer space, and flag the missing aisle before staff use the review.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Review the aisle before mobile recovery",
+   "caption": "This branch uses a fixed gateway if available when mobile collection cannot meet the decision’s freshness requirement. Keep the aisle uncertain while usable evidence is pending.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Approach the next contact opportunity",
+   "caption": "The next visit is a recovery opportunity if the sensor still holds the reading. If the visit is missed again, keep the aisle flagged and check the buffer.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Confirm the source-to-cart handoff",
+   "caption": "Confirm custody when the cart receives the reading. Gateway ingestion evidence is still pending.",
+   "start": 36,
+   "end": 43.4
+  },
+  {
+   "heading": "Confirm ingestion at the gateway",
+   "caption": "Confirm custody when the cart receives the reading, then record gateway upload separately. Keep the original measurement time visible.",
+   "start": 43.4,
+   "end": 52.4
+  },
+  {
+   "heading": "Check availability and measurement age",
+   "caption": "Recovery makes the reading available for history. It came too late for this review, and even an on-time upload needs a separate check of the measurement’s age.",
+   "start": 52.4,
+   "end": 61.4
+  }
+ ],
+ "title": "Greenhouse Reading After a Missed Cart Visit"
+}

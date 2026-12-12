@@ -1,0 +1,36 @@
+{
+ "slug": "reused-address-reading-attribution",
+ "frames": [
+  {
+   "heading": "When a Reused Address Misattributes a Reading",
+   "caption": "The original reading belongs to the old record because the original unit was enrolled for that measurement point. The managed enrollment gives the replacement its own identity and intended record.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "When a Reused Address Misattributes a Reading",
+   "caption": "The address now belongs to the replacement’s interface. The dashboard still has a rule left over from the original unit.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "When a Reused Address Misattributes a Reading",
+   "caption": "The dashboard receives the reading and can separately reach the reused address. Its old address rule puts the reading under the wrong measurement point.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "When a Reused Address Misattributes a Reading",
+   "caption": "The application verifies who sent the reading and checks the enrollment before attributing it to the intended record.",
+   "start": 27,
+   "end": 35.8
+  },
+  {
+   "heading": "When a Reused Address Misattributes a Reading",
+   "caption": "After restart, check both delivery to the dashboard and the verified attribution to the intended measurement point.",
+   "start": 35.8,
+   "end": 44.25
+  }
+ ],
+ "title": "When a Reused Address Misattributes a Reading"
+}

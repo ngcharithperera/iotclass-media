@@ -1,0 +1,116 @@
+{
+ "slug": "test-fixed-cabinet-radio-and-service",
+ "hook": "Wi-Fi bars can stay while sensor reports stop\u2014where should you check?",
+ "beats": [
+  {
+   "text": "Measure where the sensor will sit, with its case fitted and doors in normal positions.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "final sensor position",
+    "fitted case"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "sensor"
+     },
+     {
+      "icon": "device",
+      "label": "cabinet"
+     },
+     {
+      "icon": "magnifier",
+      "label": "measure"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Wi-Fi can still show while new reports stop; check the reading at the service itself.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "local Wi-Fi signal",
+    "outside service"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "wifi",
+      "label": "Wi-Fi"
+     },
+     {
+      "icon": "cross",
+      "label": "no reports"
+     },
+     {
+      "icon": "dashboard",
+      "label": "service"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Restart and rejoin the sensor, then check that fresh reports reach the service again.",
+   "cites": [
+    6
+   ],
+   "key_terms": [
+    "failed-join recovery",
+    "current reports"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "restart"
+     },
+     {
+      "icon": "wifi",
+      "label": "rejoin"
+     },
+     {
+      "icon": "check",
+      "label": "reports return"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A Wi-Fi signal does not prove that new sensor reports reach the service.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "local Wi-Fi signal",
+   "outside service"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html"
+ },
+ "meta": {
+  "title": "Test a Cabinet Sensor at Its Installed Site",
+  "description": "Measure at the sensor's final position, check the service when reports stop, and test that reports return after a restart.",
+  "tags": [
+   "wifi",
+   "sensor",
+   "iot",
+   "site-test",
+   "connectivity",
+   "service"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a relatable mismatch and asks a clear question that invites the reader to find out where to check.",
+ "batch": 1
+}

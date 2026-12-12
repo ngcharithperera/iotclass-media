@@ -1,0 +1,21 @@
+{
+ "errors": [],
+ "clipping_9x16": [],
+ "clipping_16x9": [],
+ "16x9": {
+  "plays": true,
+  "dims_ok": true,
+  "seconds": 48.5,
+  "dur_matches_timeline": true,
+  "captions_match_timeline": true
+ },
+ "9x16": {
+  "plays": true,
+  "dims_ok": true,
+  "seconds": 48.5,
+  "dur_matches_timeline": true,
+  "captions_match_timeline": true
+ },
+ "captions_in_page_source": true,
+ "pass": true
+}

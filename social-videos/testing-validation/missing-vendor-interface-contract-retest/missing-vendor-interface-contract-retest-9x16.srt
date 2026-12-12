@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:08,800
+The other building systems depended on Vendor E's energy interface, which was missing when the team needed it.
+
+2
+00:00:08,800 --> 00:00:17,800
+Vendor E delivered later than promised. The energy integration took 16 weeks against an estimate of 4 weeks, a 12-week gap.
+
+3
+00:00:17,800 --> 00:00:26,800
+Agree on the interface the building code will use. The adapter translates between that contract and the vendor API when it arrives.
+
+4
+00:00:26,800 --> 00:00:35,800
+A mock stands in for the missing interface so the building-side code can be exercised while real vendor compatibility remains pending.
+
+5
+00:00:35,800 --> 00:00:44,600
+The mock passed against the agreed contract. The real API exposes a reply the adapter has to translate.
+
+6
+00:00:44,600 --> 00:00:52,700
+Reopen the plan, reserve integration and commissioning time, and correct the adapter against the pinned contract.
+
+7
+00:00:52,700 --> 00:01:00,450
+Release evidence becomes available only after the corrected real integration passes compatibility and commissioning checks.

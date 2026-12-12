@@ -1,0 +1,30 @@
+{
+ "slug": "testing-cold-room-design-assumptions",
+ "frames": [
+  {
+   "heading": "Testing Cold-Room Design Assumptions",
+   "caption": "Each assumption needs its own test. Use the board to see what a result would justify.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Testing Cold-Room Design Assumptions",
+   "caption": "Compare who learns about the possible fault, who can act and who owns the response under each alert path.",
+   "start": 8.1,
+   "end": 17.1
+  },
+  {
+   "heading": "Testing Cold-Room Design Assumptions",
+   "caption": "Predict the sensing-prototype decision and the release decision, then select Step.",
+   "start": 17.1,
+   "end": 23.450000000000003
+  },
+  {
+   "heading": "Testing Cold-Room Design Assumptions",
+   "caption": "Credible placement guidance supports a sensing prototype. Release stays on hold until the team has a named support path.",
+   "start": 23.450000000000003,
+   "end": 32.45
+  }
+ ],
+ "title": "Testing Cold-Room Design Assumptions"
+}

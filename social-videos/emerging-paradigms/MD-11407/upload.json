@@ -1,0 +1,25 @@
+{
+ "id": "MD-11407",
+ "slug": "predict-forwarding-after-dsdv-link-break",
+ "title": "What happens when D's path to G breaks?",
+ "description": "Follow a message from D as a broken path is discovered and the news reaches D.\n\nFull lesson: https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html",
+ "tags": [
+  "wireless",
+  "networks",
+  "routing",
+  "dsdv",
+  "link failure"
+ ],
+ "chapter_link": "https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html",
+ "playlist": "IoT Class: Emerging Paradigms",
+ "language": "en",
+ "files": {
+  "landscape": "predict-forwarding-after-dsdv-link-break-16x9.mp4",
+  "9x16": "predict-forwarding-after-dsdv-link-break-9x16.mp4",
+  "captions": "predict-forwarding-after-dsdv-link-break.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 3,
+ "batch": 2
+}

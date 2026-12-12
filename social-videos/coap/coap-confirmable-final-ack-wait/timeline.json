@@ -1,0 +1,48 @@
+{
+ "slug": "coap-confirmable-final-ack-wait",
+ "frames": [
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "The initial CON starts the wait. The retry limit counts later sends.",
+   "start": 0,
+   "end": 6.699999999999999
+  },
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "The first wait expires at 2 seconds, so the sender retransmits and doubles the next wait.",
+   "start": 6.699999999999999,
+   "end": 14.799999999999999
+  },
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "With no ACK at 6 seconds, the sender retries and doubles the wait again.",
+   "start": 14.799999999999999,
+   "end": 22.2
+  },
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "At 14 seconds the sender retries again and starts a longer wait.",
+   "start": 22.2,
+   "end": 28.9
+  },
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "The last retry goes out at 30 seconds. The sender is still waiting for a matching ACK.",
+   "start": 28.9,
+   "end": 37.349999999999994
+  },
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "A matching ACK during the final wait confirms receipt even though the sender has used all its retries.",
+   "start": 37.349999999999994,
+   "end": 46.14999999999999
+  },
+  {
+   "heading": "Last CoAP Send and the Final ACK Wait",
+   "caption": "With no matching ACK or RST, the final wait expires at 62 seconds and delivery is still unconfirmed.",
+   "start": 46.14999999999999,
+   "end": 54.94999999999999
+  }
+ ],
+ "title": "Last CoAP Send and the Final ACK Wait"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "thread-off-mesh-service-evidence",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Thread Off-Mesh Service Evidence",
+ "description": "The review asks whether the controller outside the mesh can reach a named service inside it. The mesh-local probe reaches the service. Its result supports reachability from inside the mesh. The Border Router status says it is up. The controller still needs its own service evidence. The controller resolves the intended service to Endpoint S. Its service response and forwarding evidence are still pending. The controller gets the expected response from Endpoint S. The controller capture does not identify the forwarding router on its own. The named Border Router’s forwarding record matches the controller exchange. Record off-mesh reachability for this service and path.\n\nRead the chapter: https://iotclass.org/zigbee-thread/thread-introduction.html\nInteractive animation: https://iotclass.org/animations/thread-off-mesh-service-evidence.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/thread-introduction.html",
+ "animation_link": "https://iotclass.org/animations/thread-off-mesh-service-evidence.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "thread-off-mesh-service-evidence-16x9-thumb.png",
+ "source_ref": "MD-11158",
+ "platforms": {
+  "youtube": {
+   "file": "thread-off-mesh-service-evidence-16x9.mp4",
+   "captions": "thread-off-mesh-service-evidence-16x9.srt",
+   "title": "Thread Off-Mesh Service Evidence",
+   "description": "The review asks whether the controller outside the mesh can reach a named service inside it. The mesh-local probe reaches the service. Its result supports reachability from inside the mesh. The Border Router status says it is up. The controller still needs its own service evidence. The controller resolves the intended service to Endpoint S. Its service response and forwarding evidence are still pending. The controller gets the expected response from Endpoint S. The controller capture does not identify the forwarding router on its own. The named Border Router’s forwarding record matches the controller exchange. Record off-mesh reachability for this service and path.\n\nRead the chapter: https://iotclass.org/zigbee-thread/thread-introduction.html\nInteractive animation: https://iotclass.org/animations/thread-off-mesh-service-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "thread-off-mesh-service-evidence-9x16.mp4",
+   "captions": "thread-off-mesh-service-evidence-9x16.srt",
+   "title": "Thread Off-Mesh Service Evidence #Shorts",
+   "description": "The review asks whether the controller outside the mesh can reach a named service inside it. The mesh-local probe reaches the service. Its result supports reachability from inside the mesh. The Border Router status says it is up. The controller still needs its own service evidence. The controller resolves the intended service to Endpoint S. Its service response and forwarding evidence are still pending. The controller gets the expected response from Endpoint S. The controller capture does not identify the forwarding router on its own. The named Border Router’s forwarding record matches the controller exchange. Record off-mesh reachability for this service and path.\n\nRead the chapter: https://iotclass.org/zigbee-thread/thread-introduction.html\nInteractive animation: https://iotclass.org/animations/thread-off-mesh-service-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "thread-off-mesh-service-evidence-9x16.mp4",
+   "caption": "Thread Off-Mesh Service Evidence #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/thread-introduction.html"
+  },
+  "instagram_reels": {
+   "file": "thread-off-mesh-service-evidence-9x16.mp4",
+   "caption": "Thread Off-Mesh Service Evidence\n\nThe review asks whether the controller outside the mesh can reach a named service inside it. The mesh-local probe reaches the service. Its result supports reachability from inside the mesh. The Border Router status says it is up. The controller still needs its own service evidence. The controller resolves the intended service to Endpoint S. Its service response and forwarding evidence are still pending. The controller gets the expected response from Endpoint S. The controller capture does not identify the forwarding router on its own. The named Border Router’s forwarding record matches the controller exchange. Record off-mesh reachability for this service and path.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/thread-introduction.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

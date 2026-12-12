@@ -1,0 +1,56 @@
+{
+ "id": "permission-change-radio-observations-and-stored-history",
+ "module": "privacy-compliance",
+ "language": "en",
+ "title": "Permission Change, Radio Observations and Stored History",
+ "description": "Repeated observations supply the token, times and places. A distinctive route inferred from them can help link the nameless record to a person. The journey service holds a separate record. The phone can still scan nearby beacons in this scenario. A nearby observer can separately receive phone emissions. Repeated radio observations may support a coarse inference about presence or movement. This reset changes the illustrated broadcast identifier. Changing broadcast identifiers can make some tracking harder. Sensing and linking can still be possible. The journey service still holds its earlier record after the reset. Whether an outside recipient holds a copy is a separate question. Check what is collected after the change, what remains in storage and what outside recipients hold. Check ambient presence estimates against records of who was actually there.\n\nRead the chapter: https://iotclass.org/privacy-compliance/mobile-privacy.html\nInteractive animation: https://iotclass.org/animations/permission-change-radio-observations-and-stored-history.html",
+ "chapter_link": "https://iotclass.org/privacy-compliance/mobile-privacy.html",
+ "animation_link": "https://iotclass.org/animations/permission-change-radio-observations-and-stored-history.html",
+ "playlist": "IoT Class: privacy-compliance",
+ "thumbnail": "permission-change-radio-observations-and-stored-history-16x9-thumb.png",
+ "source_ref": "MD-11278",
+ "platforms": {
+  "youtube": {
+   "file": "permission-change-radio-observations-and-stored-history-16x9.mp4",
+   "captions": "permission-change-radio-observations-and-stored-history-16x9.srt",
+   "title": "Permission Change, Radio Observations and Stored History",
+   "description": "Repeated observations supply the token, times and places. A distinctive route inferred from them can help link the nameless record to a person. The journey service holds a separate record. The phone can still scan nearby beacons in this scenario. A nearby observer can separately receive phone emissions. Repeated radio observations may support a coarse inference about presence or movement. This reset changes the illustrated broadcast identifier. Changing broadcast identifiers can make some tracking harder. Sensing and linking can still be possible. The journey service still holds its earlier record after the reset. Whether an outside recipient holds a copy is a separate question. Check what is collected after the change, what remains in storage and what outside recipients hold. Check ambient presence estimates against records of who was actually there.\n\nRead the chapter: https://iotclass.org/privacy-compliance/mobile-privacy.html\nInteractive animation: https://iotclass.org/animations/permission-change-radio-observations-and-stored-history.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "PrivacyCompliance"
+   ],
+   "playlist": "IoT Class: privacy-compliance",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "permission-change-radio-observations-and-stored-history-9x16.mp4",
+   "captions": "permission-change-radio-observations-and-stored-history-9x16.srt",
+   "title": "Permission Change, Radio Observations and Stored History #Shorts",
+   "description": "Repeated observations supply the token, times and places. A distinctive route inferred from them can help link the nameless record to a person. The journey service holds a separate record. The phone can still scan nearby beacons in this scenario. A nearby observer can separately receive phone emissions. Repeated radio observations may support a coarse inference about presence or movement. This reset changes the illustrated broadcast identifier. Changing broadcast identifiers can make some tracking harder. Sensing and linking can still be possible. The journey service still holds its earlier record after the reset. Whether an outside recipient holds a copy is a separate question. Check what is collected after the change, what remains in storage and what outside recipients hold. Check ambient presence estimates against records of who was actually there.\n\nRead the chapter: https://iotclass.org/privacy-compliance/mobile-privacy.html\nInteractive animation: https://iotclass.org/animations/permission-change-radio-observations-and-stored-history.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "PrivacyCompliance",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "permission-change-radio-observations-and-stored-history-9x16.mp4",
+   "caption": "Permission Change, Radio Observations and Stored History #IoT #InternetOfThings #IoTClass #PrivacyCompliance https://iotclass.org/privacy-compliance/mobile-privacy.html"
+  },
+  "instagram_reels": {
+   "file": "permission-change-radio-observations-and-stored-history-9x16.mp4",
+   "caption": "Permission Change, Radio Observations and Stored History\n\nRepeated observations supply the token, times and places. A distinctive route inferred from them can help link the nameless record to a person. The journey service holds a separate record. The phone can still scan nearby beacons in this scenario. A nearby observer can separately receive phone emissions. Repeated radio observations may support a coarse inference about presence or movement. This reset changes the illustrated broadcast identifier. Changing broadcast identifiers can make some tracking harder. Sensing and linking can still be possible. The journey service still holds its earlier record after the reset. Whether an outside recipient holds a copy is a separate question. Check what is collected after the change, what remains in storage and what outside recipients hold. Check ambient presence estimates against records of who was actually there.\n\n#IoT #InternetOfThings #IoTClass #PrivacyCompliance\nChapter link: https://iotclass.org/privacy-compliance/mobile-privacy.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

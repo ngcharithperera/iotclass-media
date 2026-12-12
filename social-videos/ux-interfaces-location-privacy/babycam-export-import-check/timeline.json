@@ -1,0 +1,42 @@
+{
+ "slug": "babycam-export-import-check",
+ "frames": [
+  {
+   "heading": "Checking a BabyCam Export in the Receiving App",
+   "caption": "Start with what the receiving app must do and what the person is entitled to move.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Checking a BabyCam Export in the Receiving App",
+   "caption": "Check scope before export. Art. 20 portability covers eligible records. Derived sleep insights can be offered separately.",
+   "start": 8.1,
+   "end": 16.549999999999997
+  },
+  {
+   "heading": "Checking a BabyCam Export in the Receiving App",
+   "caption": "The first package has a local capture time. The recipient needs the source offset to determine the recording instant.",
+   "start": 16.549999999999997,
+   "end": 25.549999999999997
+  },
+  {
+   "heading": "Checking a BabyCam Export in the Receiving App",
+   "caption": "Check the clip and Celsius preference separately. The recording instant is still unresolved.",
+   "start": 25.549999999999997,
+   "end": 32.599999999999994
+  },
+  {
+   "heading": "Checking a BabyCam Export in the Receiving App",
+   "caption": "The source offset tells the receiver how to interpret the same local clock reading.",
+   "start": 32.599999999999994,
+   "end": 39.99999999999999
+  },
+  {
+   "heading": "Checking a BabyCam Export in the Receiving App",
+   "caption": "Compare the decoded UTC instant with the source reference, then check the clip and Celsius preference in each trial.",
+   "start": 39.99999999999999,
+   "end": 48.99999999999999
+  }
+ ],
+ "title": "Checking a BabyCam Export in the Receiving App"
+}

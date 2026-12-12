@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Did you count the delivery details sent with your message?
+
+2
+00:00:04,500 --> 00:00:11,100
+Count the whole message, including the extra delivery details sent with it.
+
+3
+00:00:11,100 --> 00:00:18,300
+A faster connection takes less time to put the same message onto the wire.
+
+4
+00:00:18,300 --> 00:00:24,900
+In this busy example, waiting to be sent causes the biggest delay.
+
+5
+00:00:24,900 --> 00:00:32,400
+Find the biggest cause of delay, then test your fix while the connection is busy.
+
+6
+00:00:32,400 --> 00:00:36,400
+Read the full lesson on iotclass.org

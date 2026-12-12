@@ -1,0 +1,36 @@
+{
+ "slug": "oscore-visibility-at-the-gateway",
+ "frames": [
+  {
+   "heading": "What the Gateway Can Read with OSCORE",
+   "caption": "The thermostat and service share the keys and state for protecting and verifying the request content.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "What the Gateway Can Read with OSCORE",
+   "caption": "The thermostat protects the reading, request method and inner resource path inside an outer CoAP message.",
+   "start": 8.1,
+   "end": 16.2
+  },
+  {
+   "heading": "What the Gateway Can Read with OSCORE",
+   "caption": "The gateway sees the traffic and the fields it needs to forward the message. It lacks the keys to open the protected content.",
+   "start": 16.2,
+   "end": 25.2
+  },
+  {
+   "heading": "What the Gateway Can Read with OSCORE",
+   "caption": "The service verifies and decrypts the protected content using the shared OSCORE security context.",
+   "start": 25.2,
+   "end": 32.6
+  },
+  {
+   "heading": "What the Gateway Can Read with OSCORE",
+   "caption": "The terminating gateway can read the outer fields after removing DTLS protection, while the OSCORE content stays sealed on the outgoing hop.",
+   "start": 32.6,
+   "end": 41.6
+  }
+ ],
+ "title": "What the Gateway Can Read with OSCORE"
+}

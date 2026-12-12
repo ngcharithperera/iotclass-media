@@ -1,0 +1,107 @@
+{
+ "slug": "trace-a-scheduled-read-into-a-ring-buffer",
+ "hook": "Can a device take readings before it sends them?",
+ "beats": [
+  {
+   "text": "A device can take readings and send them on separate schedules.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "sample schedule",
+    "forwarding schedule"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Take readings"
+     },
+     {
+      "icon": "clock",
+      "label": "Send later"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "A timer triggers a reading even while an upload is waiting.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "timer interrupt"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Timer"
+     },
+     {
+      "icon": "sensor",
+      "label": "Reading"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "When storage is full, each new reading replaces the oldest one.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "buffer"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "database",
+      "label": "Full storage"
+     },
+     {
+      "icon": "document",
+      "label": "New reading"
+     },
+     {
+      "icon": "document",
+      "label": "Oldest reading"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Save readings needed later before newer ones replace them.",
+  "cites": [
+   5,
+   6
+  ],
+  "key_terms": [
+   "rolling buffer"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-device-architecture.html"
+ },
+ "meta": {
+  "title": "From Scheduled Readings to Rolling Storage",
+  "description": "See how a device takes readings on a schedule and replaces old readings when its storage fills.",
+  "tags": [
+   "iot",
+   "sensors",
+   "sampling",
+   "storage",
+   "timing",
+   "readings"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question is clear and creates curiosity about whether readings can happen before sending.",
+ "batch": 1
+}

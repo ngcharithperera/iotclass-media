@@ -1,0 +1,36 @@
+{
+ "slug": "verifying-actuator-state-after-command-retry",
+ "frames": [
+  {
+   "heading": "Verifying Actuator State After a Command Retry",
+   "caption": "Both runs start with the same device position and will send the same authorized actuator command.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Verifying Actuator State After a Command Retry",
+   "caption": "The actuator moves before the reply reaches the screen.",
+   "start": 8.1,
+   "end": 13.75
+  },
+  {
+   "heading": "Verifying Actuator State After a Command Retry",
+   "caption": "The client received no reply by its deadline and still cannot tell whether the command was applied. Predict what the retry will do.",
+   "start": 13.75,
+   "end": 22.75
+  },
+  {
+   "heading": "Verifying Actuator State After a Command Retry",
+   "caption": "Only the device with a duplicate rule recognizes the retry and skips the repeated action.",
+   "start": 22.75,
+   "end": 30.5
+  },
+  {
+   "heading": "Verifying Actuator State After a Command Retry",
+   "caption": "Use the final position and the correlated log to check whether the retry repeated the action.",
+   "start": 30.5,
+   "end": 38.6
+  }
+ ],
+ "title": "Verifying Actuator State After a Command Retry"
+}

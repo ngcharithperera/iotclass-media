@@ -1,0 +1,36 @@
+{
+ "slug": "compare-bench-and-field-update-readiness",
+ "frames": [
+  {
+   "heading": "Compare Bench and Field Update Readiness",
+   "caption": "The charger-powered unit passed. Review the sealed device on the supply it will actually use.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Compare Bench and Field Update Readiness",
+   "caption": "Low power defers the update. A new field check can clear that reason once the supply can support the whole attempt.",
+   "start": 7.75,
+   "end": 16.75
+  },
+  {
+   "heading": "Compare Bench and Field Update Readiness",
+   "caption": "Adequate energy cannot clear a critical-operation deferral. Review the device again when critical use ends.",
+   "start": 16.75,
+   "end": 24.5
+  },
+  {
+   "heading": "Compare Bench and Field Update Readiness",
+   "caption": "With field readiness verified, the update can proceed. Starting the attempt leaves the outcome to verify.",
+   "start": 24.5,
+   "end": 32.6
+  },
+  {
+   "heading": "Compare Bench and Field Update Readiness",
+   "caption": "Record the outcome on field power. A verified fallback restores the old build after a failed update, and missing recovery evidence leaves the result unresolved.",
+   "start": 32.6,
+   "end": 41.6
+  }
+ ],
+ "title": "Compare Bench and Field Update Readiness"
+}

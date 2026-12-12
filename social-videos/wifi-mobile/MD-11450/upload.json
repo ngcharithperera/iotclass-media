@@ -1,0 +1,26 @@
+{
+ "id": "MD-11450",
+ "slug": "finding-the-first-failed-wifi-publish-stage",
+ "title": "Strong Wi-Fi Signal, Failed Data: What to Check First",
+ "description": "Strong signal does not guarantee a successful data send. Check how the device joins Wi-Fi, then repeat the original send after fixing the setup.\n\nFull lesson: https://iotclass.org/wifi-mobile/mobile-labs-wifi-spectrum.html",
+ "tags": [
+  "wifi",
+  "iot",
+  "networking",
+  "troubleshooting",
+  "sensors",
+  "beginners"
+ ],
+ "chapter_link": "https://iotclass.org/wifi-mobile/mobile-labs-wifi-spectrum.html",
+ "playlist": "IoT Class: Wifi Mobile",
+ "language": "en",
+ "files": {
+  "landscape": "finding-the-first-failed-wifi-publish-stage-16x9.mp4",
+  "9x16": "finding-the-first-failed-wifi-publish-stage-9x16.mp4",
+  "captions": "finding-the-first-failed-wifi-publish-stage.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,56 @@
+{
+ "id": "testing-independence-of-management-controls",
+ "module": "security-threats",
+ "language": "en",
+ "title": "Testing Independence of Management Controls",
+ "description": "Both designs require a role check and approval before a configuration change can proceed. Who controls those decisions? Trace who can change each rule. In the shared design, the same account administers both controls. This test request has a permitted role and lacks approval. Both designs deny the change under their starting policies. Losing trust in the same account puts both shared rules in doubt. In the separate design, the approval rule is outside that account’s authority. Under the tested policy states, the missing approval matters only where the approval requirement is still enforced. The separate gate denies the change. Use policy ownership, audit records, and test results to support the claim. Then check whether another dependency could still affect both controls.\n\nRead the chapter: https://iotclass.org/security-threats/security-overview-architecture.html\nInteractive animation: https://iotclass.org/animations/testing-independence-of-management-controls.html",
+ "chapter_link": "https://iotclass.org/security-threats/security-overview-architecture.html",
+ "animation_link": "https://iotclass.org/animations/testing-independence-of-management-controls.html",
+ "playlist": "IoT Class: security-threats",
+ "thumbnail": "testing-independence-of-management-controls-16x9-thumb.png",
+ "source_ref": "MD-11443",
+ "platforms": {
+  "youtube": {
+   "file": "testing-independence-of-management-controls-16x9.mp4",
+   "captions": "testing-independence-of-management-controls-16x9.srt",
+   "title": "Testing Independence of Management Controls",
+   "description": "Both designs require a role check and approval before a configuration change can proceed. Who controls those decisions? Trace who can change each rule. In the shared design, the same account administers both controls. This test request has a permitted role and lacks approval. Both designs deny the change under their starting policies. Losing trust in the same account puts both shared rules in doubt. In the separate design, the approval rule is outside that account’s authority. Under the tested policy states, the missing approval matters only where the approval requirement is still enforced. The separate gate denies the change. Use policy ownership, audit records, and test results to support the claim. Then check whether another dependency could still affect both controls.\n\nRead the chapter: https://iotclass.org/security-threats/security-overview-architecture.html\nInteractive animation: https://iotclass.org/animations/testing-independence-of-management-controls.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats"
+   ],
+   "playlist": "IoT Class: security-threats",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "testing-independence-of-management-controls-9x16.mp4",
+   "captions": "testing-independence-of-management-controls-9x16.srt",
+   "title": "Testing Independence of Management Controls #Shorts",
+   "description": "Both designs require a role check and approval before a configuration change can proceed. Who controls those decisions? Trace who can change each rule. In the shared design, the same account administers both controls. This test request has a permitted role and lacks approval. Both designs deny the change under their starting policies. Losing trust in the same account puts both shared rules in doubt. In the separate design, the approval rule is outside that account’s authority. Under the tested policy states, the missing approval matters only where the approval requirement is still enforced. The separate gate denies the change. Use policy ownership, audit records, and test results to support the claim. Then check whether another dependency could still affect both controls.\n\nRead the chapter: https://iotclass.org/security-threats/security-overview-architecture.html\nInteractive animation: https://iotclass.org/animations/testing-independence-of-management-controls.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "testing-independence-of-management-controls-9x16.mp4",
+   "caption": "Testing Independence of Management Controls #IoT #InternetOfThings #IoTClass #SecurityThreats https://iotclass.org/security-threats/security-overview-architecture.html"
+  },
+  "instagram_reels": {
+   "file": "testing-independence-of-management-controls-9x16.mp4",
+   "caption": "Testing Independence of Management Controls\n\nBoth designs require a role check and approval before a configuration change can proceed. Who controls those decisions? Trace who can change each rule. In the shared design, the same account administers both controls. This test request has a permitted role and lacks approval. Both designs deny the change under their starting policies. Losing trust in the same account puts both shared rules in doubt. In the separate design, the approval rule is outside that account’s authority. Under the tested policy states, the missing approval matters only where the approval requirement is still enforced. The separate gate denies the change. Use policy ownership, audit records, and test results to support the claim. Then check whether another dependency could still affect both controls.\n\n#IoT #InternetOfThings #IoTClass #SecurityThreats\nChapter link: https://iotclass.org/security-threats/security-overview-architecture.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

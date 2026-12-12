@@ -1,0 +1,103 @@
+{
+ "slug": "spoken-lighting-correction",
+ "hook": "Did the light actually turn on?",
+ "beats": [
+  {
+   "text": "You ask for the bedroom lamp to turn on, and the system understands.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "intent recognition"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Turn it on"
+     },
+     {
+      "icon": "device",
+      "label": "Understood"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The system may say it understood while the lamp is still waiting to respond.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "acknowledgement"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Understood"
+     },
+     {
+      "icon": "clock",
+      "label": "Waiting"
+     },
+     {
+      "icon": "device",
+      "label": "Lamp"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If the lamp reports it is on, the interface can show that it is on.",
+   "cites": [
+    7
+   ],
+   "key_terms": [
+    "lamp report"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Lamp on"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Shows on"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Understanding a request does not prove the light changed.",
+  "cites": [
+   7
+  ],
+  "key_terms": [
+   "intent recognition"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html"
+ },
+ "meta": {
+  "title": "Did the light actually turn on?",
+  "description": "See why understanding a spoken request is different from knowing whether a lamp turned on.",
+  "tags": [
+   "voice",
+   "lighting",
+   "smart homes",
+   "interfaces",
+   "accessibility"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "A simple question about whether the lamp worked creates a clear, relatable reason to keep reading.",
+ "batch": 1
+}

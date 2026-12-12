@@ -1,0 +1,26 @@
+{
+ "id": "MD-11386",
+ "slug": "asset-lookup-with-partial-node-replies",
+ "title": "Finding a Tool When Some Devices Don't Reply",
+ "description": "An earlier sighting and missing replies can leave a tool's current location unknown.\n\nFull lesson: https://iotclass.org/wsn/wsn-tracking-formulations.html",
+ "tags": [
+  "tracking",
+  "sensors",
+  "devices",
+  "location",
+  "evidence",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/wsn/wsn-tracking-formulations.html",
+ "playlist": "IoT Class: Wsn",
+ "language": "en",
+ "files": {
+  "landscape": "asset-lookup-with-partial-node-replies-16x9.mp4",
+  "9x16": "asset-lookup-with-partial-node-replies-9x16.mp4",
+  "captions": "asset-lookup-with-partial-node-replies.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "pete",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "locate-failures-in-platform-planes",
+ "hook": "Why can someone read building data but not change it?",
+ "beats": [
+  {
+   "text": "A worker can read building data, but their permissions block a setting change.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "policy"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Worker"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Building data"
+     },
+     {
+      "icon": "cross",
+      "label": "Change blocked"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "A command can be blocked when the device's status is out of date.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "device status"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Old status"
+     },
+     {
+      "icon": "device",
+      "label": "Device"
+     },
+     {
+      "icon": "cross",
+      "label": "Command blocked"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Disabling a worker's account stops their access, while the device connection keeps reporting.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "gateway"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Worker"
+     },
+     {
+      "icon": "cross",
+      "label": "Access stopped"
+     },
+     {
+      "icon": "device",
+      "label": "Still reporting"
+     }
+    ],
+    "arrows": false
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Find where the failure happened and check what still works.",
+  "cites": [
+   6
+  ],
+  "key_terms": [
+   "account state"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/emerging-paradigms/m2m-comm-platforms.html"
+ },
+ "meta": {
+  "title": "Locate Failures in Platform Planes",
+  "description": "See how permissions, outdated device status, and disabled accounts affect different parts of a connected system.",
+  "tags": [
+   "iot",
+   "devices",
+   "permissions",
+   "platforms",
+   "troubleshooting"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question describes a clear, relatable problem that invites readers to find out why.",
+ "batch": 1
+}

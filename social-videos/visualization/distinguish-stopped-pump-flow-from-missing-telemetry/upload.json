@@ -1,0 +1,56 @@
+{
+ "id": "distinguish-stopped-pump-flow-from-missing-telemetry",
+ "module": "visualization",
+ "language": "en",
+ "title": "Distinguish Stopped Pump Flow from Missing Telemetry",
+ "description": "The fresh flow measurement supports Running. The heartbeat separately shows that the source is reporting. The fresh zero reading supports Stopped. The current heartbeat separately confirms that the source is reporting. The last measured flow was zero. Its age leaves current flow unconfirmed. Flow evidence is missing. The heartbeat alert describes the heartbeat stream, and the old zero remains available as history. The heartbeat is back. A fresh usable flow report is still needed to confirm current flow. Fresh zero supports Stopped again. The sequence shows a missed flow report that was never replayed.\n\nRead the chapter: https://iotclass.org/visualization/data-visualization-realtime.html\nInteractive animation: https://iotclass.org/animations/distinguish-stopped-pump-flow-from-missing-telemetry.html",
+ "chapter_link": "https://iotclass.org/visualization/data-visualization-realtime.html",
+ "animation_link": "https://iotclass.org/animations/distinguish-stopped-pump-flow-from-missing-telemetry.html",
+ "playlist": "IoT Class: visualization",
+ "thumbnail": "distinguish-stopped-pump-flow-from-missing-telemetry-16x9-thumb.png",
+ "source_ref": "MD-11150",
+ "platforms": {
+  "youtube": {
+   "file": "distinguish-stopped-pump-flow-from-missing-telemetry-16x9.mp4",
+   "captions": "distinguish-stopped-pump-flow-from-missing-telemetry-16x9.srt",
+   "title": "Distinguish Stopped Pump Flow from Missing Telemetry",
+   "description": "The fresh flow measurement supports Running. The heartbeat separately shows that the source is reporting. The fresh zero reading supports Stopped. The current heartbeat separately confirms that the source is reporting. The last measured flow was zero. Its age leaves current flow unconfirmed. Flow evidence is missing. The heartbeat alert describes the heartbeat stream, and the old zero remains available as history. The heartbeat is back. A fresh usable flow report is still needed to confirm current flow. Fresh zero supports Stopped again. The sequence shows a missed flow report that was never replayed.\n\nRead the chapter: https://iotclass.org/visualization/data-visualization-realtime.html\nInteractive animation: https://iotclass.org/animations/distinguish-stopped-pump-flow-from-missing-telemetry.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Visualization"
+   ],
+   "playlist": "IoT Class: visualization",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "distinguish-stopped-pump-flow-from-missing-telemetry-9x16.mp4",
+   "captions": "distinguish-stopped-pump-flow-from-missing-telemetry-9x16.srt",
+   "title": "Distinguish Stopped Pump Flow from Missing Telemetry #Shorts",
+   "description": "The fresh flow measurement supports Running. The heartbeat separately shows that the source is reporting. The fresh zero reading supports Stopped. The current heartbeat separately confirms that the source is reporting. The last measured flow was zero. Its age leaves current flow unconfirmed. Flow evidence is missing. The heartbeat alert describes the heartbeat stream, and the old zero remains available as history. The heartbeat is back. A fresh usable flow report is still needed to confirm current flow. Fresh zero supports Stopped again. The sequence shows a missed flow report that was never replayed.\n\nRead the chapter: https://iotclass.org/visualization/data-visualization-realtime.html\nInteractive animation: https://iotclass.org/animations/distinguish-stopped-pump-flow-from-missing-telemetry.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Visualization",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "distinguish-stopped-pump-flow-from-missing-telemetry-9x16.mp4",
+   "caption": "Distinguish Stopped Pump Flow from Missing Telemetry #IoT #InternetOfThings #IoTClass #Visualization https://iotclass.org/visualization/data-visualization-realtime.html"
+  },
+  "instagram_reels": {
+   "file": "distinguish-stopped-pump-flow-from-missing-telemetry-9x16.mp4",
+   "caption": "Distinguish Stopped Pump Flow from Missing Telemetry\n\nThe fresh flow measurement supports Running. The heartbeat separately shows that the source is reporting. The fresh zero reading supports Stopped. The current heartbeat separately confirms that the source is reporting. The last measured flow was zero. Its age leaves current flow unconfirmed. Flow evidence is missing. The heartbeat alert describes the heartbeat stream, and the old zero remains available as history. The heartbeat is back. A fresh usable flow report is still needed to confirm current flow. Fresh zero supports Stopped again. The sequence shows a missed flow report that was never replayed.\n\n#IoT #InternetOfThings #IoTClass #Visualization\nChapter link: https://iotclass.org/visualization/data-visualization-realtime.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

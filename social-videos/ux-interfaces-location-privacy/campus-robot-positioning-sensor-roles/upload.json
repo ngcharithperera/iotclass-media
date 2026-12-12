@@ -1,0 +1,56 @@
+{
+ "id": "campus-robot-positioning-sensor-roles",
+ "module": "ux-interfaces-location-privacy",
+ "language": "en",
+ "title": "Campus Robot Positioning and Sensor Roles",
+ "description": "The robot’s intended sidewalk is 1.5 m wide. A modeled 3 m starting error puts the GPS estimate on the wrong sidewalk while the actual robot holds its original position. A modeled 3 m starting error produces the wrong sidewalk match. Following the resulting route takes the robot into the traffic lane. The robot returns to its original position on the intended sidewalk for the sensor-fusion replay. Standard GPS locates the robot in the campus area. Its 5–10 m accuracy cannot reliably identify the sidewalk. Computer vision detects sidewalk edges so the robot can track its intended path. GPS supplies campus context, vision tracks the sidewalk edges and lidar detects the person ahead. The display ends at detection.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-accuracy-enhancement-decisions.html\nInteractive animation: https://iotclass.org/animations/campus-robot-positioning-sensor-roles.html",
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/location-awareness-accuracy-enhancement-decisions.html",
+ "animation_link": "https://iotclass.org/animations/campus-robot-positioning-sensor-roles.html",
+ "playlist": "IoT Class: ux-interfaces-location-privacy",
+ "thumbnail": "campus-robot-positioning-sensor-roles-16x9-thumb.png",
+ "source_ref": "MD-11139",
+ "platforms": {
+  "youtube": {
+   "file": "campus-robot-positioning-sensor-roles-16x9.mp4",
+   "captions": "campus-robot-positioning-sensor-roles-16x9.srt",
+   "title": "Campus Robot Positioning and Sensor Roles",
+   "description": "The robot’s intended sidewalk is 1.5 m wide. A modeled 3 m starting error puts the GPS estimate on the wrong sidewalk while the actual robot holds its original position. A modeled 3 m starting error produces the wrong sidewalk match. Following the resulting route takes the robot into the traffic lane. The robot returns to its original position on the intended sidewalk for the sensor-fusion replay. Standard GPS locates the robot in the campus area. Its 5–10 m accuracy cannot reliably identify the sidewalk. Computer vision detects sidewalk edges so the robot can track its intended path. GPS supplies campus context, vision tracks the sidewalk edges and lidar detects the person ahead. The display ends at detection.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-accuracy-enhancement-decisions.html\nInteractive animation: https://iotclass.org/animations/campus-robot-positioning-sensor-roles.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy"
+   ],
+   "playlist": "IoT Class: ux-interfaces-location-privacy",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "campus-robot-positioning-sensor-roles-9x16.mp4",
+   "captions": "campus-robot-positioning-sensor-roles-9x16.srt",
+   "title": "Campus Robot Positioning and Sensor Roles #Shorts",
+   "description": "The robot’s intended sidewalk is 1.5 m wide. A modeled 3 m starting error puts the GPS estimate on the wrong sidewalk while the actual robot holds its original position. A modeled 3 m starting error produces the wrong sidewalk match. Following the resulting route takes the robot into the traffic lane. The robot returns to its original position on the intended sidewalk for the sensor-fusion replay. Standard GPS locates the robot in the campus area. Its 5–10 m accuracy cannot reliably identify the sidewalk. Computer vision detects sidewalk edges so the robot can track its intended path. GPS supplies campus context, vision tracks the sidewalk edges and lidar detects the person ahead. The display ends at detection.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-accuracy-enhancement-decisions.html\nInteractive animation: https://iotclass.org/animations/campus-robot-positioning-sensor-roles.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "campus-robot-positioning-sensor-roles-9x16.mp4",
+   "caption": "Campus Robot Positioning and Sensor Roles #IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy https://iotclass.org/ux-interfaces-location-privacy/location-awareness-accuracy-enhancement-decisions.html"
+  },
+  "instagram_reels": {
+   "file": "campus-robot-positioning-sensor-roles-9x16.mp4",
+   "caption": "Campus Robot Positioning and Sensor Roles\n\nThe robot’s intended sidewalk is 1.5 m wide. A modeled 3 m starting error puts the GPS estimate on the wrong sidewalk while the actual robot holds its original position. A modeled 3 m starting error produces the wrong sidewalk match. Following the resulting route takes the robot into the traffic lane. The robot returns to its original position on the intended sidewalk for the sensor-fusion replay. Standard GPS locates the robot in the campus area. Its 5–10 m accuracy cannot reliably identify the sidewalk. Computer vision detects sidewalk edges so the robot can track its intended path. GPS supplies campus context, vision tracks the sidewalk edges and lidar detects the person ahead. The display ends at detection.\n\n#IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy\nChapter link: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-accuracy-enhancement-decisions.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

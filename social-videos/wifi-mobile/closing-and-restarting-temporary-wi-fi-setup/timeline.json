@@ -1,0 +1,48 @@
+{
+ "slug": "closing-and-restarting-temporary-wi-fi-setup",
+ "frames": [
+  {
+   "heading": "Start with setup closed",
+   "caption": "Installation starts with the temporary setup path closed.",
+   "start": 0,
+   "end": 5.3
+  },
+  {
+   "heading": "Verify authorized entry",
+   "caption": "The installer opens a bounded setup session after proving possession or completing the pairing step.",
+   "start": 5.3,
+   "end": 13.05
+  },
+  {
+   "heading": "Transfer credentials within the session",
+   "caption": "Protect the credential during setup and keep it out of logs, UI screenshots, source code and support messages.",
+   "start": 13.05,
+   "end": 21.85
+  },
+  {
+   "heading": "Check closure from each independent exit",
+   "caption": "Check access after each exit. Each branch closes the temporary setup path.",
+   "start": 21.85,
+   "end": 28.55
+  },
+  {
+   "heading": "Try restart without fresh proof",
+   "caption": "The unauthorized restart is blocked, and access stays closed.",
+   "start": 28.55,
+   "end": 34.2
+  },
+  {
+   "heading": "Verify fresh proof in a separate restart",
+   "caption": "Fresh authorization opens a new session. Check previous credential handling separately.",
+   "start": 34.2,
+   "end": 40.550000000000004
+  },
+  {
+   "heading": "Review the complete setup lifecycle",
+   "caption": "Accept the setup path only when the evidence shows that every exit closes access, restart requires fresh authorization, and no permanent management path stays open.",
+   "start": 40.550000000000004,
+   "end": 49.550000000000004
+  }
+ ],
+ "title": "Closing and Restarting Temporary Wi-Fi Setup"
+}

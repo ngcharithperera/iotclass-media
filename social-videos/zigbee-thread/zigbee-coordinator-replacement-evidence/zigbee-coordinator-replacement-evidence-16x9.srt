@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,100
+Before replacement, the router relays traffic, while the coordinator’s Trust Center handles joining and key management.
+
+2
+00:00:08,100 --> 00:00:16,550
+Existing routers can keep forwarding when the coordinator is lost. Trust Center service can still be disrupted.
+
+3
+00:00:16,550 --> 00:00:25,550
+The receiving router still remembers a higher counter for the same sender and key context. Replay check rejects this frame.
+
+4
+00:00:25,550 --> 00:00:34,000
+In the chapter’s recovery check, resumed secured traffic without rejoining supports recovered identity for the tested devices.
+
+5
+00:00:34,000 --> 00:00:43,000
+Record the tested devices and open checks before renewing the deployment claim. Keep untested site segments outside that claim.

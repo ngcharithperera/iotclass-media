@@ -1,0 +1,27 @@
+{
+ "id": "MD-11304",
+ "slug": "cloud-and-gateway-control-during-a-wan-outage",
+ "title": "Who Controls Cooling When the Connection Fails?",
+ "description": "A cold store is above its temperature limit. See why a nearby controller can still decide when the connection to a remote computer fails.\n\nFull lesson: https://iotclass.org/analytics-ml/edge-acq-control-paths.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "cloud",
+  "localcontrol",
+  "connectivity",
+  "coldstorage"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "cloud-and-gateway-control-during-a-wan-outage-16x9.mp4",
+  "9x16": "cloud-and-gateway-control-during-a-wan-outage-9x16.mp4",
+  "captions": "cloud-and-gateway-control-during-a-wan-outage.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

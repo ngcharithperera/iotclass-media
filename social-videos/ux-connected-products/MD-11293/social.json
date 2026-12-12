@@ -1,0 +1,113 @@
+{
+ "slug": "resolve-a-delayed-room-assignment",
+ "hook": "Two apps, one lamp: who decides which room it belongs in?",
+ "beats": [
+  {
+   "text": "Both apps start with the lamp assigned to the same room.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "room assignment"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "dashboard",
+      "label": "Same room"
+     },
+     {
+      "icon": "device",
+      "label": "Lamp"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Same room"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "While a Hallway move waits to arrive, a change made nearby puts the lamp in Living Room.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "local edit"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Hallway move waiting"
+     },
+     {
+      "icon": "device",
+      "label": "Living Room"
+     },
+     {
+      "icon": "check",
+      "label": "Change accepted"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "The delayed change uses an older room choice, so it is rejected. The lamp stays in Living Room.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "older version"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Older room choice"
+     },
+     {
+      "icon": "cross",
+      "label": "Change rejected"
+     },
+     {
+      "icon": "device",
+      "label": "Living Room"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check the lamp's current room before asking to move it again.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "current assignment"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/semantic-mapping-risks.html"
+ },
+ "meta": {
+  "title": "Why a Delayed Room Change Gets Rejected",
+  "description": "Two apps start with the same lamp location. A nearby change moves it to Living Room, and a delayed request based on the older room choice gets rejected.",
+  "tags": [
+   "iot",
+   "smarthome",
+   "connecteddevices",
+   "roomassignment",
+   "userexperience",
+   "beginners"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The one-lamp, two-app situation is easy to picture, and the question creates curiosity about who controls the room assignment.",
+ "batch": 1
+}

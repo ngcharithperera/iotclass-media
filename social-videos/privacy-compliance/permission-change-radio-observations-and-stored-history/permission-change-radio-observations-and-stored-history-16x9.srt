@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+Repeated observations supply the token, times and places. A distinctive route inferred from them can help link the nameless record to a person. The journey service holds a separate record.
+
+2
+00:00:09,000 --> 00:00:18,000
+The phone can still scan nearby beacons in this scenario. A nearby observer can separately receive phone emissions. Repeated radio observations may support a coarse inference about presence or movement.
+
+3
+00:00:18,000 --> 00:00:27,000
+This reset changes the illustrated broadcast identifier. Changing broadcast identifiers can make some tracking harder. Sensing and linking can still be possible.
+
+4
+00:00:27,000 --> 00:00:36,000
+The journey service still holds its earlier record after the reset. Whether an outside recipient holds a copy is a separate question.
+
+5
+00:00:36,000 --> 00:00:45,000
+Check what is collected after the change, what remains in storage and what outside recipients hold. Check ambient presence estimates against records of who was actually there.

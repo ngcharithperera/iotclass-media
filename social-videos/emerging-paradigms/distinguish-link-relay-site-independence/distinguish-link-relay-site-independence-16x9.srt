@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,100
+Trace both candidates. Every link is different, but the paths both pass through the same relay.
+
+2
+00:00:08,100 --> 00:00:15,500
+A single relay failure takes down both routes even though the routes are link-disjoint.
+
+3
+00:00:15,500 --> 00:00:24,300
+The routes now share no intermediate relay. The lower route stays available when only the upper relay fails.
+
+4
+00:00:24,300 --> 00:00:31,000
+Separate relays can still fail together when a shared dependency goes down.
+
+5
+00:00:31,000 --> 00:00:39,800
+Test the backup under the failures that matter to the service, then record whether promotion met the budget.

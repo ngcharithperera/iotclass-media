@@ -1,0 +1,56 @@
+{
+ "id": "predict-forwarding-after-dsdv-link-break",
+ "module": "emerging-paradigms",
+ "language": "en",
+ "title": "Can D still forward after the relay breaks?",
+ "description": "D’s route to G is already in the table. The application probe travels from D through F and E to G. F detects the break and advertises G as unreachable. D has yet to receive the update, so its table still points to F. D sends the packet to F using the old entry. F has already marked G unreachable, so the packet gets no farther. D receives the newer update. Its infinite metric marks G unreachable, so D stops forwarding packets for G to F. The earlier probe left D and failed at F. This probe cannot leave D for G. Forwarding can resume when D accepts a valid replacement route.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html\nInteractive animation: https://iotclass.org/animations/predict-forwarding-after-dsdv-link-break.html",
+ "chapter_link": "https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html",
+ "animation_link": "https://iotclass.org/animations/predict-forwarding-after-dsdv-link-break.html",
+ "playlist": "IoT Class: emerging-paradigms",
+ "thumbnail": "predict-forwarding-after-dsdv-link-break-16x9-thumb.png",
+ "source_ref": "MD-11407",
+ "platforms": {
+  "youtube": {
+   "file": "predict-forwarding-after-dsdv-link-break-16x9.mp4",
+   "captions": "predict-forwarding-after-dsdv-link-break-16x9.srt",
+   "title": "Can D still forward after the relay breaks?",
+   "description": "D’s route to G is already in the table. The application probe travels from D through F and E to G. F detects the break and advertises G as unreachable. D has yet to receive the update, so its table still points to F. D sends the packet to F using the old entry. F has already marked G unreachable, so the packet gets no farther. D receives the newer update. Its infinite metric marks G unreachable, so D stops forwarding packets for G to F. The earlier probe left D and failed at F. This probe cannot leave D for G. Forwarding can resume when D accepts a valid replacement route.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html\nInteractive animation: https://iotclass.org/animations/predict-forwarding-after-dsdv-link-break.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms"
+   ],
+   "playlist": "IoT Class: emerging-paradigms",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "predict-forwarding-after-dsdv-link-break-9x16.mp4",
+   "captions": "predict-forwarding-after-dsdv-link-break-9x16.srt",
+   "title": "Can D still forward after the relay breaks? #Shorts",
+   "description": "D’s route to G is already in the table. The application probe travels from D through F and E to G. F detects the break and advertises G as unreachable. D has yet to receive the update, so its table still points to F. D sends the packet to F using the old entry. F has already marked G unreachable, so the packet gets no farther. D receives the newer update. Its infinite metric marks G unreachable, so D stops forwarding packets for G to F. The earlier probe left D and failed at F. This probe cannot leave D for G. Forwarding can resume when D accepts a valid replacement route.\n\nRead the chapter: https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html\nInteractive animation: https://iotclass.org/animations/predict-forwarding-after-dsdv-link-break.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "EmergingParadigms",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "predict-forwarding-after-dsdv-link-break-9x16.mp4",
+   "caption": "Can D still forward after the relay breaks? #IoT #InternetOfThings #IoTClass #EmergingParadigms https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html"
+  },
+  "instagram_reels": {
+   "file": "predict-forwarding-after-dsdv-link-break-9x16.mp4",
+   "caption": "Can D still forward after the relay breaks?\n\nD’s route to G is already in the table. The application probe travels from D through F and E to G. F detects the break and advertises G as unreachable. D has yet to receive the update, so its table still points to F. D sends the packet to F using the old entry. F has already marked G unreachable, so the packet gets no farther. D receives the newer update. Its infinite metric marks G unreachable, so D stops forwarding packets for G to F. The earlier probe left D and failed at F. This probe cannot leave D for G. Forwarding can resume when D accepts a valid replacement route.\n\n#IoT #InternetOfThings #IoTClass #EmergingParadigms\nChapter link: https://iotclass.org/emerging-paradigms/adhoc-dsdv-fundamentals.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

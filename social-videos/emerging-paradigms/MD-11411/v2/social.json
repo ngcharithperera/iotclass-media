@@ -1,0 +1,113 @@
+{
+ "slug": "distinguish-link-relay-site-independence",
+ "hook": "Different links, same relay: can both routes still fail?",
+ "beats": [
+  {
+   "text": "Different links can still use the same relay, a device that passes messages along.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "relay"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "wifi",
+      "label": "New links"
+     },
+     {
+      "icon": "device",
+      "label": "Same relay"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If that relay fails, both routes stop, even when they use different links.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "routes",
+    "link-disjoint"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Relay"
+     },
+     {
+      "icon": "cross",
+      "label": "Fails"
+     },
+     {
+      "icon": "warning",
+      "label": "Both stop"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Separate relays help, but a shared dependency can still stop both routes.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "intermediate relay",
+    "shared dependency"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Split relays"
+     },
+     {
+      "icon": "warning",
+      "label": "Shared need"
+     },
+     {
+      "icon": "cross",
+      "label": "Both stop"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A backup helps only if it avoids failures that can stop both routes.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "shared dependency",
+   "backup"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/emerging-paradigms/adhoc-prod-framework.html"
+ },
+ "meta": {
+  "title": "When different routes share one failure",
+  "description": "Two routes may use different links yet depend on the same relay. See why backups need separate failure checks and tests.",
+  "tags": [
+   "networking",
+   "routing",
+   "wireless",
+   "reliability",
+   "backup",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question creates a clear failure puzzle and invites readers to find out how different links can still fail together.",
+ "batch": 1
+}

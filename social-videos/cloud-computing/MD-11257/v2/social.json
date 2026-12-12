@@ -1,0 +1,109 @@
+{
+ "slug": "sign-in-and-report-permission-review",
+ "hook": "What does signing in actually check?",
+ "beats": [
+  {
+   "text": "Signing in checks who you are.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "identity"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "You"
+     },
+     {
+      "icon": "check",
+      "label": "Identity checked"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Your assigned permissions (role) let you read the report.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "role"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "key",
+      "label": "Assigned permission"
+     },
+     {
+      "icon": "document",
+      "label": "Assigned report"
+     },
+     {
+      "icon": "check",
+      "label": "Read allowed"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "After removing permission, check that another report read is denied.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "role"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "key",
+      "label": "Permission removed"
+     },
+     {
+      "icon": "document",
+      "label": "Try reading"
+     },
+     {
+      "icon": "cross",
+      "label": "Read denied"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Review roles when jobs change, and remove access when staff leave.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "roles"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/cloud-computing/cloud-security-fundamentals.html"
+ },
+ "meta": {
+  "title": "Signing In and Reading a Report: Two Different Checks",
+  "description": "See how signing in checks who you are, permissions allow a report read, and a fresh check confirms access was removed.",
+  "tags": [
+   "security",
+   "signin",
+   "permissions",
+   "identity",
+   "cloud",
+   "access"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It asks a clear question, though it sounds more informative than surprising.",
+ "batch": 2
+}

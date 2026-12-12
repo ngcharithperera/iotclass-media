@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+The daily budget estimates charge use across the planned workload. The supply-voltage trace shows whether the board can stay running at each moment.
+
+2
+00:00:09,000 --> 00:00:18,000
+The radio draws a burst of current. The device rail stays above its brownout threshold with the full source. Predict what changes as the source nears empty.
+
+3
+00:00:18,000 --> 00:00:27,000
+At the same scheduled burst, the near-empty source sags below the brownout threshold in this run. The device resets before transmission completes.
+
+4
+00:00:27,000 --> 00:00:36,000
+Which observation fails the peak test? The monitored rail dipped below the threshold long enough for the device to reset during the transmission.
+
+5
+00:00:36,000 --> 00:00:45,000
+Repeat the peak test under the stated source conditions. Capture brief bursts and long quiet periods, and test simultaneous loads when the device allows them.

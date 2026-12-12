@@ -1,0 +1,27 @@
+{
+ "id": "MD-11339",
+ "slug": "review-device-transfer-or-retirement-evidence",
+ "title": "Review Device Transfer or Retirement Evidence",
+ "description": "See why a working device needs access checks before transfer or retirement.\n\nFull lesson: https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html",
+ "tags": [
+  "connected devices",
+  "device transfer",
+  "retirement",
+  "access",
+  "security",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html",
+ "playlist": "IoT Class: Ux Connected Products",
+ "language": "en",
+ "files": {
+  "landscape": "review-device-transfer-or-retirement-evidence-16x9.mp4",
+  "9x16": "review-device-transfer-or-retirement-evidence-9x16.mp4",
+  "captions": "review-device-transfer-or-retirement-evidence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

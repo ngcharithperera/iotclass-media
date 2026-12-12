@@ -1,0 +1,56 @@
+{
+ "id": "sign-in-and-report-permission-review",
+ "module": "cloud-computing",
+ "language": "en",
+ "title": "Sign-In and Report Permission Review",
+ "description": "Authentication checks the analyst’s identity at sign-in. Authorization allows the read because the analyst’s role includes that action on the assigned report. The signed-in analyst is denied when the request falls outside the role. Review roles when jobs change, and remove access when staff leave. The removed role no longer allows the report read. Compare the report reads before and after role removal. The final audit row shows the denial from the updated-policy check.\n\nRead the chapter: https://iotclass.org/cloud-computing/cloud-security-fundamentals.html\nInteractive animation: https://iotclass.org/animations/sign-in-and-report-permission-review.html",
+ "chapter_link": "https://iotclass.org/cloud-computing/cloud-security-fundamentals.html",
+ "animation_link": "https://iotclass.org/animations/sign-in-and-report-permission-review.html",
+ "playlist": "IoT Class: cloud-computing",
+ "thumbnail": "sign-in-and-report-permission-review-16x9-thumb.png",
+ "source_ref": "MD-11257",
+ "platforms": {
+  "youtube": {
+   "file": "sign-in-and-report-permission-review-16x9.mp4",
+   "captions": "sign-in-and-report-permission-review-16x9.srt",
+   "title": "Sign-In and Report Permission Review",
+   "description": "Authentication checks the analyst’s identity at sign-in. Authorization allows the read because the analyst’s role includes that action on the assigned report. The signed-in analyst is denied when the request falls outside the role. Review roles when jobs change, and remove access when staff leave. The removed role no longer allows the report read. Compare the report reads before and after role removal. The final audit row shows the denial from the updated-policy check.\n\nRead the chapter: https://iotclass.org/cloud-computing/cloud-security-fundamentals.html\nInteractive animation: https://iotclass.org/animations/sign-in-and-report-permission-review.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "CloudComputing"
+   ],
+   "playlist": "IoT Class: cloud-computing",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "sign-in-and-report-permission-review-9x16.mp4",
+   "captions": "sign-in-and-report-permission-review-9x16.srt",
+   "title": "Sign-In and Report Permission Review #Shorts",
+   "description": "Authentication checks the analyst’s identity at sign-in. Authorization allows the read because the analyst’s role includes that action on the assigned report. The signed-in analyst is denied when the request falls outside the role. Review roles when jobs change, and remove access when staff leave. The removed role no longer allows the report read. Compare the report reads before and after role removal. The final audit row shows the denial from the updated-policy check.\n\nRead the chapter: https://iotclass.org/cloud-computing/cloud-security-fundamentals.html\nInteractive animation: https://iotclass.org/animations/sign-in-and-report-permission-review.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "CloudComputing",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "sign-in-and-report-permission-review-9x16.mp4",
+   "caption": "Sign-In and Report Permission Review #IoT #InternetOfThings #IoTClass #CloudComputing https://iotclass.org/cloud-computing/cloud-security-fundamentals.html"
+  },
+  "instagram_reels": {
+   "file": "sign-in-and-report-permission-review-9x16.mp4",
+   "caption": "Sign-In and Report Permission Review\n\nAuthentication checks the analyst’s identity at sign-in. Authorization allows the read because the analyst’s role includes that action on the assigned report. The signed-in analyst is denied when the request falls outside the role. Review roles when jobs change, and remove access when staff leave. The removed role no longer allows the report read. Compare the report reads before and after role removal. The final audit row shows the denial from the updated-policy check.\n\n#IoT #InternetOfThings #IoTClass #CloudComputing\nChapter link: https://iotclass.org/cloud-computing/cloud-security-fundamentals.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

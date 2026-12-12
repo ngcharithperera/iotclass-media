@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What happens when a battery report matches the power available?
+
+2
+00:00:04,500 --> 00:00:11,700
+When the charge report matches plentiful power, the device can keep taking measurements normally.
+
+3
+00:00:11,700 --> 00:00:18,900
+A falsely high battery report may prevent power saving until the device shuts down.
+
+4
+00:00:18,900 --> 00:00:26,100
+A falsely low battery report may slow measurements even when plenty of power remains.
+
+5
+00:00:26,100 --> 00:00:32,400
+Compare actual battery power, reported charge, and how the device behaves.
+
+6
+00:00:32,400 --> 00:00:36,400
+Read the full lesson on iotclass.org

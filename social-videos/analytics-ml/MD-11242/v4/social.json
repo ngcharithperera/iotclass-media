@@ -1,0 +1,119 @@
+{
+ "slug": "labelling-windows-across-a-movement-change",
+ "hook": "What can a phone learn from two seconds of movement?",
+ "beats": [
+  {
+   "text": "A phone groups motion readings into five two-second chunks, called windows.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "samples",
+    "windows"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Phone"
+     },
+     {
+      "icon": "document",
+      "label": "Readings"
+     },
+     {
+      "icon": "clock",
+      "label": "Five 2-second windows"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "When the bus starts moving halfway through the third chunk, it contains stillness and movement.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "window",
+    "states"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Still"
+     },
+     {
+      "icon": "arrow-right"
+     },
+     {
+      "icon": "device",
+      "label": "Moving"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Mark the mixed chunk as a change, or leave it out using a written rule.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "transition",
+    "samples"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Mixed chunk"
+     },
+     {
+      "icon": "warning",
+      "label": "Change"
+     },
+     {
+      "icon": "cross",
+      "label": "Leave out"
+     }
+    ],
+    "arrows": false
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A chunk that spans a change needs special handling.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "transition"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/modeling-mobile-sensing-labels-pipeline.html"
+ },
+ "meta": {
+  "title": "Labelling Windows Across a Movement Change",
+  "description": "See how a phone's motion readings are grouped, and how to handle a chunk that contains both stillness and movement.",
+  "tags": [
+   "mobile sensing",
+   "motion",
+   "labels",
+   "windows",
+   "data",
+   "learning"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 3
+}

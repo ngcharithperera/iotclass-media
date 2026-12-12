@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a daily power estimate miss a sudden shutdown?
+
+2
+00:00:04,500 --> 00:00:12,300
+A daily estimate shows charge use; a voltage trace shows if the device can keep running.
+
+3
+00:00:12,300 --> 00:00:19,800
+With a full power source, the device stays running during a burst of radio activity.
+
+4
+00:00:19,800 --> 00:00:28,200
+In this test, a near-empty source dips too low during the burst, resetting the device before sending finishes.
+
+5
+00:00:28,200 --> 00:00:35,700
+Test whether a nearly empty power source can keep the device running during short bursts.
+
+6
+00:00:35,700 --> 00:00:39,700
+Read the full lesson on iotclass.org

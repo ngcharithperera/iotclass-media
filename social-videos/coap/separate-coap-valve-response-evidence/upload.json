@@ -1,0 +1,56 @@
+{
+ "id": "separate-coap-valve-response-evidence",
+ "module": "coap",
+ "language": "en",
+ "title": "Separate CoAP Valve Response Evidence",
+ "description": "The client records what it asked for before sending the Confirmable GET. The ACK confirms that the request arrived. The client is still waiting for the result. The peer and Token match the pending GET, even though the response uses a new Message ID. The client acknowledges receipt of the response. Application validation is still pending. Check the response code before decoding the payload. Readable error text belongs on the error path. The measurement is 50 ms old at display, within the valve application's limit. The read reports a measured position. The piggybacked result uses the request’s Message ID and Token. The separate response uses a new Message ID and retains the request’s Token.\n\nRead the chapter: https://iotclass.org/coap/coap-implementation-stack-trace-contracts.html\nInteractive animation: https://iotclass.org/animations/separate-coap-valve-response-evidence.html",
+ "chapter_link": "https://iotclass.org/coap/coap-implementation-stack-trace-contracts.html",
+ "animation_link": "https://iotclass.org/animations/separate-coap-valve-response-evidence.html",
+ "playlist": "IoT Class: coap",
+ "thumbnail": "separate-coap-valve-response-evidence-16x9-thumb.png",
+ "source_ref": "MD-11261",
+ "platforms": {
+  "youtube": {
+   "file": "separate-coap-valve-response-evidence-16x9.mp4",
+   "captions": "separate-coap-valve-response-evidence-16x9.srt",
+   "title": "Separate CoAP Valve Response Evidence",
+   "description": "The client records what it asked for before sending the Confirmable GET. The ACK confirms that the request arrived. The client is still waiting for the result. The peer and Token match the pending GET, even though the response uses a new Message ID. The client acknowledges receipt of the response. Application validation is still pending. Check the response code before decoding the payload. Readable error text belongs on the error path. The measurement is 50 ms old at display, within the valve application's limit. The read reports a measured position. The piggybacked result uses the request’s Message ID and Token. The separate response uses a new Message ID and retains the request’s Token.\n\nRead the chapter: https://iotclass.org/coap/coap-implementation-stack-trace-contracts.html\nInteractive animation: https://iotclass.org/animations/separate-coap-valve-response-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Coap"
+   ],
+   "playlist": "IoT Class: coap",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "separate-coap-valve-response-evidence-9x16.mp4",
+   "captions": "separate-coap-valve-response-evidence-9x16.srt",
+   "title": "Separate CoAP Valve Response Evidence #Shorts",
+   "description": "The client records what it asked for before sending the Confirmable GET. The ACK confirms that the request arrived. The client is still waiting for the result. The peer and Token match the pending GET, even though the response uses a new Message ID. The client acknowledges receipt of the response. Application validation is still pending. Check the response code before decoding the payload. Readable error text belongs on the error path. The measurement is 50 ms old at display, within the valve application's limit. The read reports a measured position. The piggybacked result uses the request’s Message ID and Token. The separate response uses a new Message ID and retains the request’s Token.\n\nRead the chapter: https://iotclass.org/coap/coap-implementation-stack-trace-contracts.html\nInteractive animation: https://iotclass.org/animations/separate-coap-valve-response-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Coap",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "separate-coap-valve-response-evidence-9x16.mp4",
+   "caption": "Separate CoAP Valve Response Evidence #IoT #InternetOfThings #IoTClass #Coap https://iotclass.org/coap/coap-implementation-stack-trace-contracts.html"
+  },
+  "instagram_reels": {
+   "file": "separate-coap-valve-response-evidence-9x16.mp4",
+   "caption": "Separate CoAP Valve Response Evidence\n\nThe client records what it asked for before sending the Confirmable GET. The ACK confirms that the request arrived. The client is still waiting for the result. The peer and Token match the pending GET, even though the response uses a new Message ID. The client acknowledges receipt of the response. Application validation is still pending. Check the response code before decoding the payload. Readable error text belongs on the error path. The measurement is 50 ms old at display, within the valve application's limit. The read reports a measured position. The piggybacked result uses the request’s Message ID and Token. The separate response uses a new Message ID and retains the request’s Token.\n\n#IoT #InternetOfThings #IoTClass #Coap\nChapter link: https://iotclass.org/coap/coap-implementation-stack-trace-contracts.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

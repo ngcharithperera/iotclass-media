@@ -1,0 +1,36 @@
+{
+ "slug": "diagnose-and-repair-a-duplicate-address",
+ "frames": [
+  {
+   "heading": "Diagnose and Repair a Duplicate Address",
+   "caption": "The gateway has observed Sensor A’s interface at 192.168.10.45.",
+   "start": 0,
+   "end": 5.65
+  },
+  {
+   "heading": "Diagnose and Repair a Duplicate Address",
+   "caption": "The IP stays the same across these observations. Which part of the mapping changes?",
+   "start": 5.65,
+   "end": 13.05
+  },
+  {
+   "heading": "Diagnose and Repair a Duplicate Address",
+   "caption": "The lease table records assignments. The switch’s MAC table helps locate each interface.",
+   "start": 13.05,
+   "end": 20.1
+  },
+  {
+   "heading": "Diagnose and Repair a Duplicate Address",
+   "caption": "Sensor B has a lease record for .67, but its active static setting makes it claim .45.",
+   "start": 20.1,
+   "end": 28.55
+  },
+  {
+   "heading": "Diagnose and Repair a Duplicate Address",
+   "caption": "Correct the competing claim, then compare later cache observations to confirm that .45 remains stable.",
+   "start": 28.55,
+   "end": 36.3
+  }
+ ],
+ "title": "Diagnose and Repair a Duplicate Address"
+}

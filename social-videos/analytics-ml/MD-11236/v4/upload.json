@@ -1,0 +1,26 @@
+{
+ "id": "MD-11236",
+ "slug": "retest-audio-evidence-after-a-housing-change",
+ "title": "Retest Audio After a Housing Change",
+ "description": "See why a microphone case change calls for another sound detection test.\n\nFull lesson: https://iotclass.org/analytics-ml/modeling-audio-features.html",
+ "tags": [
+  "audio",
+  "microphone",
+  "testing",
+  "sound",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-audio-features.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "retest-audio-evidence-after-a-housing-change-16x9.mp4",
+  "9x16": "retest-audio-evidence-after-a-housing-change-9x16.mp4",
+  "captions": "retest-audio-evidence-after-a-housing-change.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 3,
+ "batch": 2,
+ "version": "v4"
+}

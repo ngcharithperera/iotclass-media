@@ -1,0 +1,42 @@
+{
+ "slug": "estimate-current-from-a-firmware-cycle",
+ "frames": [
+  {
+   "heading": "Estimate Current from a Firmware Cycle",
+   "caption": "Start a firmware log at the update and use the next update as the cycle boundary.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Estimate Current from a Firmware Cycle",
+   "caption": "Log startup and warm-up when they recur, and mark when firmware can first use the reading.",
+   "start": 8.1,
+   "end": 16.2
+  },
+  {
+   "heading": "Estimate Current from a Firmware Cycle",
+   "caption": "Use current for the whole board in each interval, including loads that remain powered during sleep.",
+   "start": 16.2,
+   "end": 24.299999999999997
+  },
+  {
+   "heading": "Estimate Current from a Firmware Cycle",
+   "caption": "Multiply each mean current by its duration, add the contributions, then divide by the whole cycle time.",
+   "start": 24.299999999999997,
+   "end": 32.75
+  },
+  {
+   "heading": "Estimate Current from a Firmware Cycle",
+   "caption": "Check peak current separately on the board. A short burst can brown out the rail even when average current is low.",
+   "start": 32.75,
+   "end": 41.75
+  },
+  {
+   "heading": "Estimate Current from a Firmware Cycle",
+   "caption": "Use the estimate to plan measurements. Check the board and battery assumptions before making a battery-life claim.",
+   "start": 41.75,
+   "end": 50.2
+  }
+ ],
+ "title": "Estimate Current from a Firmware Cycle"
+}

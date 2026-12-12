@@ -1,0 +1,26 @@
+{
+ "id": "MD-11138",
+ "slug": "spoken-lighting-correction",
+ "title": "Did the light actually turn on?",
+ "description": "See why understanding a spoken request is different from knowing whether a lamp turned on.\n\nFull lesson: https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html",
+ "tags": [
+  "voice",
+  "lighting",
+  "smart homes",
+  "interfaces",
+  "accessibility"
+ ],
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/interface-worked-gesture-multimodal.html",
+ "playlist": "IoT Class: Ux Interfaces Location Privacy",
+ "language": "en",
+ "files": {
+  "landscape": "spoken-lighting-correction-16x9.mp4",
+  "9x16": "spoken-lighting-correction-9x16.mp4",
+  "captions": "spoken-lighting-correction.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

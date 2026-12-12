@@ -1,0 +1,116 @@
+{
+ "slug": "reviewing-battery-report-and-power-mode-mismatches",
+ "hook": "What happens when a battery report matches the power available?",
+ "beats": [
+  {
+   "text": "When the charge report matches plentiful power, the device can keep taking measurements normally.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "charge report",
+    "device"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Good report"
+     },
+     {
+      "icon": "battery",
+      "label": "Full power"
+     },
+     {
+      "icon": "sensor",
+      "label": "Normal reads"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A falsely high battery report may prevent power saving until the device shuts down.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "battery",
+    "power saving"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "False high"
+     },
+     {
+      "icon": "battery",
+      "label": "Low power"
+     },
+     {
+      "icon": "cross",
+      "label": "Device stops"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A falsely low battery report may slow measurements even when plenty of power remains.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "battery"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "False low"
+     },
+     {
+      "icon": "battery",
+      "label": "Full power"
+     },
+     {
+      "icon": "clock",
+      "label": "Slow reads"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Compare actual battery power, reported charge, and how the device behaves.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "battery",
+   "device"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html"
+ },
+ "meta": {
+  "title": "When Battery Reports Don't Match Available Power",
+  "description": "False battery reports can stop power saving or slow measurements unnecessarily. Compare actual power, reported charge, and device behavior.",
+  "tags": [
+   "battery",
+   "iot",
+   "power",
+   "sensors",
+   "security",
+   "measurements"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It raises a clear question about battery reports, but the phrase 'power available' is somewhat abstract and the mismatch stakes are not immediately clear.",
+ "batch": 2
+}

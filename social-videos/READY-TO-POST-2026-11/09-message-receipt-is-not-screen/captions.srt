@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a screen say ON after the OFF message arrives?
+
+2
+00:00:04,500 --> 00:00:10,200
+The device changes to OFF and sends the update.
+
+3
+00:00:10,200 --> 00:00:16,800
+The broker stores OFF, while both screens still show the earlier report.
+
+4
+00:00:16,800 --> 00:00:22,800
+Both clients can acknowledge receipt before either screen finishes updating.
+
+5
+00:00:22,800 --> 00:00:29,700
+A message receipt does not prove that a screen shows the new state.
+
+6
+00:00:29,700 --> 00:00:33,700
+Read the full lesson on iotclass.org

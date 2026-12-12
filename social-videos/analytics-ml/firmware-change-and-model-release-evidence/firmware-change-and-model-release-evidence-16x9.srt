@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,750
+The release record ties this motor decision to the evaluated input path and target-board measurements.
+
+2
+00:00:07,750 --> 00:00:15,850
+Firmware can change sampling order or radio duty cycle while the model checksum stays the same.
+
+3
+00:00:15,850 --> 00:00:24,850
+A change in sampling order can alter the feature window. Compare the candidate input path with the evaluated recipe.
+
+4
+00:00:24,850 --> 00:00:33,850
+A different radio schedule can change contention. Measure the whole decision path with the changed workload on the target board.
+
+5
+00:00:33,850 --> 00:00:42,850
+If input quality is too poor for the model decision, use the documented fallback and log what triggered it.
+
+6
+00:00:42,850 --> 00:00:51,850
+The candidate needs review until its retest evidence is collected and evaluated. The release owner uses the record to see what the earlier approval covered.

@@ -1,0 +1,26 @@
+{
+ "id": "MD-11464",
+ "slug": "trace-sleeping-node-command-outcomes",
+ "title": "Did the sleeping device follow the instruction?",
+ "description": "See how a sleeping device can miss an instruction, discard it if it arrives too late, or follow it even when its reply is lost.\n\nFull lesson: https://iotclass.org/wsn/wsn-fund-architecture.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "wireless",
+  "sleep",
+  "commands",
+  "communication"
+ ],
+ "chapter_link": "https://iotclass.org/wsn/wsn-fund-architecture.html",
+ "playlist": "IoT Class: Wsn",
+ "language": "en",
+ "files": {
+  "landscape": "trace-sleeping-node-command-outcomes-16x9.mp4",
+  "9x16": "trace-sleeping-node-command-outcomes-9x16.mp4",
+  "captions": "trace-sleeping-node-command-outcomes.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "pete",
+ "hook_score": 4,
+ "batch": 1
+}

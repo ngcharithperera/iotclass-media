@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can two different routes fail at the same point?
+
+2
+00:00:04,500 --> 00:00:10,500
+Different connections can still pass through the same middle device.
+
+3
+00:00:10,500 --> 00:00:17,400
+If that middle device fails, both routes stop, even when their connections differ.
+
+4
+00:00:17,400 --> 00:00:24,300
+Separate middle devices help, but one shared cause can still stop both routes.
+
+5
+00:00:24,300 --> 00:00:31,500
+A backup is safer when it avoids the same devices and causes of failure.
+
+6
+00:00:31,500 --> 00:00:35,500
+Read the full lesson on iotclass.org

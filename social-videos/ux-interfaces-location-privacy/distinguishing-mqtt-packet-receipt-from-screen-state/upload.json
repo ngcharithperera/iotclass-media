@@ -1,0 +1,56 @@
+{
+ "id": "distinguishing-mqtt-packet-receipt-from-screen-state",
+ "module": "ux-interfaces-location-privacy",
+ "language": "en",
+ "title": "Distinguishing MQTT Packet Receipt from Screen State",
+ "description": "The device changes from ON to OFF and publishes the update. The broker stores the retained OFF message while both screens still show the earlier report. Both clients can acknowledge receipt while their screen updates are still pending. The app displays OFF. The dashboard keeps its old value visibly marked stale while processing is delayed. Both clients sent PUBACK. Which screen shows the latest reported OFF, and how can you tell? Only the app shows the latest OFF. The dashboard has acknowledged receipt and still marks its old display value stale. The dashboard applies the update. Both screens now display OFF.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html\nInteractive animation: https://iotclass.org/animations/distinguishing-mqtt-packet-receipt-from-screen-state.html",
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html",
+ "animation_link": "https://iotclass.org/animations/distinguishing-mqtt-packet-receipt-from-screen-state.html",
+ "playlist": "IoT Class: ux-interfaces-location-privacy",
+ "thumbnail": "distinguishing-mqtt-packet-receipt-from-screen-state-16x9-thumb.png",
+ "source_ref": "MD-11149",
+ "platforms": {
+  "youtube": {
+   "file": "distinguishing-mqtt-packet-receipt-from-screen-state-16x9.mp4",
+   "captions": "distinguishing-mqtt-packet-receipt-from-screen-state-16x9.srt",
+   "title": "Distinguishing MQTT Packet Receipt from Screen State",
+   "description": "The device changes from ON to OFF and publishes the update. The broker stores the retained OFF message while both screens still show the earlier report. Both clients can acknowledge receipt while their screen updates are still pending. The app displays OFF. The dashboard keeps its old value visibly marked stale while processing is delayed. Both clients sent PUBACK. Which screen shows the latest reported OFF, and how can you tell? Only the app shows the latest OFF. The dashboard has acknowledged receipt and still marks its old display value stale. The dashboard applies the update. Both screens now display OFF.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html\nInteractive animation: https://iotclass.org/animations/distinguishing-mqtt-packet-receipt-from-screen-state.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy"
+   ],
+   "playlist": "IoT Class: ux-interfaces-location-privacy",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "distinguishing-mqtt-packet-receipt-from-screen-state-9x16.mp4",
+   "captions": "distinguishing-mqtt-packet-receipt-from-screen-state-9x16.srt",
+   "title": "Distinguishing MQTT Packet Receipt from Screen State #Shorts",
+   "description": "The device changes from ON to OFF and publishes the update. The broker stores the retained OFF message while both screens still show the earlier report. Both clients can acknowledge receipt while their screen updates are still pending. The app displays OFF. The dashboard keeps its old value visibly marked stale while processing is delayed. Both clients sent PUBACK. Which screen shows the latest reported OFF, and how can you tell? Only the app shows the latest OFF. The dashboard has acknowledged receipt and still marks its old display value stale. The dashboard applies the update. Both screens now display OFF.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html\nInteractive animation: https://iotclass.org/animations/distinguishing-mqtt-packet-receipt-from-screen-state.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "distinguishing-mqtt-packet-receipt-from-screen-state-9x16.mp4",
+   "caption": "Distinguishing MQTT Packet Receipt from Screen State #IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html"
+  },
+  "instagram_reels": {
+   "file": "distinguishing-mqtt-packet-receipt-from-screen-state-9x16.mp4",
+   "caption": "Distinguishing MQTT Packet Receipt from Screen State\n\nThe device changes from ON to OFF and publishes the update. The broker stores the retained OFF message while both screens still show the earlier report. Both clients can acknowledge receipt while their screen updates are still pending. The app displays OFF. The dashboard keeps its old value visibly marked stale while processing is delayed. Both clients sent PUBACK. Which screen shows the latest reported OFF, and how can you tell? Only the app shows the latest OFF. The dashboard has acknowledged receipt and still marks its old display value stale. The dashboard applies the update. Both screens now display OFF.\n\n#IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy\nChapter link: https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

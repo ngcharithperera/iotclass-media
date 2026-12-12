@@ -1,0 +1,108 @@
+{
+ "slug": "cloud-and-gateway-control-during-a-wan-outage",
+ "hook": "The temperature is above the limit. Who decides what happens?",
+ "beats": [
+  {
+   "text": "The temperature is 7.8 \u00b0C, above the 5 \u00b0C limit.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "sensor"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "7.8 \u00b0C"
+     },
+     {
+      "icon": "warning",
+      "label": "Max 5 \u00b0C"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A remote computer (cloud) can decide while the connection works.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "cloud"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Temp"
+     },
+     {
+      "icon": "cloud",
+      "label": "Cloud"
+     },
+     {
+      "icon": "device",
+      "label": "Cooler"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A nearby controller can decide even when the connection to the remote computer fails.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "local decision"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Temp"
+     },
+     {
+      "icon": "gateway",
+      "label": "Near"
+     },
+     {
+      "icon": "device",
+      "label": "Cooler"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Keeping decisions nearby lets control continue when the outside connection fails.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "local decision"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+ },
+ "meta": {
+  "title": "Who Controls Cooling When the Connection Fails?",
+  "description": "A cold store is above its temperature limit. See why a nearby controller can still decide when the connection to a remote computer fails.",
+  "tags": [
+   "iot",
+   "sensors",
+   "cloud",
+   "localcontrol",
+   "connectivity",
+   "coldstorage"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The high temperature creates an immediate problem, and asking who decides makes me curious about what happens next.",
+ "batch": 1
+}

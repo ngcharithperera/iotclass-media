@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+The original reading belongs to the old record because the original unit was enrolled for that measurement point. The managed enrollment gives the replacement its own identity and intended record.
+
+2
+00:00:09,000 --> 00:00:18,000
+The address now belongs to the replacement’s interface. The dashboard still has a rule left over from the original unit.
+
+3
+00:00:18,000 --> 00:00:27,000
+The dashboard receives the reading and can separately reach the reused address. Its old address rule puts the reading under the wrong measurement point.
+
+4
+00:00:27,000 --> 00:00:35,800
+The application verifies who sent the reading and checks the enrollment before attributing it to the intended record.
+
+5
+00:00:35,800 --> 00:00:44,250
+After restart, check both delivery to the dashboard and the verified attribution to the intended measurement point.

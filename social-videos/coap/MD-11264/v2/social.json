@@ -1,0 +1,113 @@
+{
+ "slug": "coap-confirmable-final-ack-wait",
+ "hook": "What happens after a message is sent?",
+ "beats": [
+  {
+   "text": "Sending a message that asks for a receipt starts the wait.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "CON"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Sender"
+     },
+     {
+      "icon": "packet",
+      "label": "Message"
+     },
+     {
+      "icon": "clock",
+      "label": "Wait"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If no receipt arrives, the sender sends again and doubles the next wait.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "retransmits"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "No receipt"
+     },
+     {
+      "icon": "packet",
+      "label": "Send again"
+     },
+     {
+      "icon": "clock",
+      "label": "Longer wait"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Even after the last resend, a matching receipt can still show the message arrived.",
+   "cites": [
+    5,
+    6
+   ],
+   "key_terms": [
+    "ACK"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Last send"
+     },
+     {
+      "icon": "clock",
+      "label": "Final wait"
+     },
+     {
+      "icon": "check",
+      "label": "Receipt"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Plan what the sender should do if delivery remains unconfirmed.",
+  "cites": [
+   7
+  ],
+  "key_terms": [
+   "unconfirmed"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/coap/coap-message-types.html"
+ },
+ "meta": {
+  "title": "The Last Send and the Wait for a Receipt",
+  "description": "See why a sender keeps waiting for a receipt after sending a message for the last time.",
+  "tags": [
+   "coap",
+   "messages",
+   "receipts",
+   "retries",
+   "iot"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "The question is clear and relatable, but it is broad and does not hint at the surprising final wait.",
+ "batch": 2
+}

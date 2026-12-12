@@ -1,0 +1,36 @@
+{
+ "slug": "zigbee-analyzer-and-gateway-review",
+ "frames": [
+  {
+   "heading": "Comparing Zigbee Analyzer and Gateway Evidence",
+   "caption": "Start with the room sensor’s intermittent report and mark the window you want to review.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Comparing Zigbee Analyzer and Gateway Evidence",
+   "caption": "The analyzer records repeated attempts, a parent-path change and a device-health clue within the reviewed window.",
+   "start": 7.75,
+   "end": 15.85
+  },
+  {
+   "heading": "Comparing Zigbee Analyzer and Gateway Evidence",
+   "caption": "The gateway log records a support-visible gap. Establish a common review window before comparing it with the analyzer activity.",
+   "start": 15.85,
+   "end": 24.85
+  },
+  {
+   "heading": "Comparing Zigbee Analyzer and Gateway Evidence",
+   "caption": "The analyzer activity and gateway gap fall within the same review window for this endpoint.",
+   "start": 24.85,
+   "end": 32.6
+  },
+  {
+   "heading": "Comparing Zigbee Analyzer and Gateway Evidence",
+   "caption": "Name the owner, record the chosen retest and collect field context before changing the deployment record. Placement retest, parent-dependency review and continued observation remain options.",
+   "start": 32.6,
+   "end": 41.6
+  }
+ ],
+ "title": "Comparing Zigbee Analyzer and Gateway Evidence"
+}

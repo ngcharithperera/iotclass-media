@@ -1,0 +1,109 @@
+{
+ "slug": "federated-update-visibility-and-privacy-checks",
+ "hook": "What happens when devices learn from their own data?",
+ "beats": [
+  {
+   "text": "A central computer sends a shared learning system to devices.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "shared model",
+    "server"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "server",
+      "label": "Central computer"
+     },
+     {
+      "icon": "device",
+      "label": "Devices"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Each device learns from its own data, but the changes it sends may reveal information.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "model update"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Own data"
+     },
+     {
+      "icon": "packet",
+      "label": "Changes"
+     },
+     {
+      "icon": "warning",
+      "label": "May reveal"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Combining changes securely lets the central computer see their total without seeing each change.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "secure aggregation"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Devices"
+     },
+     {
+      "icon": "lock",
+      "label": "Combine securely"
+     },
+     {
+      "icon": "server",
+      "label": "Total only"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Changes sent by devices can reveal information, so test what might leak.",
+  "cites": [
+   2,
+   6
+  ],
+  "key_terms": [
+   "model update"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html"
+ },
+ "meta": {
+  "title": "Federated Updates and Privacy Checks",
+  "description": "See why changes sent by devices can reveal information and how combining them securely limits what the central computer sees.",
+  "tags": [
+   "privacy",
+   "devices",
+   "machine learning",
+   "data protection",
+   "secure aggregation"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "It asks a clear question, though the idea of devices learning from data may feel abstract and not especially surprising.",
+ "batch": 2
+}

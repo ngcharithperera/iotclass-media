@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What happens when devices learn from their own data?
+
+2
+00:00:04,500 --> 00:00:10,500
+A central computer sends a shared learning system to devices.
+
+3
+00:00:10,500 --> 00:00:18,000
+Each device learns from its own data, but the changes it sends may reveal information.
+
+4
+00:00:18,000 --> 00:00:25,200
+Combining changes securely lets the central computer see their total without seeing each change.
+
+5
+00:00:25,200 --> 00:00:31,800
+Changes sent by devices can reveal information, so test what might leak.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

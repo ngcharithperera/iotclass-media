@@ -1,0 +1,56 @@
+{
+ "id": "trace-sleeping-node-command-outcomes",
+ "module": "wsn",
+ "language": "en",
+ "title": "Did the sleeping node apply the command?",
+ "description": "The gateway regularly receives reports when the node is awake. The node can still be asleep when a configuration command is sent. The sleeping node misses the downlink. The gateway has no acknowledgement for the command. An unchecked command can be applied after the decision window. A node that checks expiry can discard the late command. The node applied the command, but its acknowledgement was lost. The gateway cannot infer the outcome from silence. A retry can repeat application. In the guarded example, the node recognises the command and acknowledges its recorded outcome without applying it again. When the window closes or retries run out, use the configured safe fallback and keep the command outcome marked unconfirmed.\n\nRead the chapter: https://iotclass.org/wsn/wsn-fund-architecture.html\nInteractive animation: https://iotclass.org/animations/trace-sleeping-node-command-outcomes.html",
+ "chapter_link": "https://iotclass.org/wsn/wsn-fund-architecture.html",
+ "animation_link": "https://iotclass.org/animations/trace-sleeping-node-command-outcomes.html",
+ "playlist": "IoT Class: wsn",
+ "thumbnail": "trace-sleeping-node-command-outcomes-16x9-thumb.png",
+ "source_ref": "MD-11464",
+ "platforms": {
+  "youtube": {
+   "file": "trace-sleeping-node-command-outcomes-16x9.mp4",
+   "captions": "trace-sleeping-node-command-outcomes-16x9.srt",
+   "title": "Did the sleeping node apply the command?",
+   "description": "The gateway regularly receives reports when the node is awake. The node can still be asleep when a configuration command is sent. The sleeping node misses the downlink. The gateway has no acknowledgement for the command. An unchecked command can be applied after the decision window. A node that checks expiry can discard the late command. The node applied the command, but its acknowledgement was lost. The gateway cannot infer the outcome from silence. A retry can repeat application. In the guarded example, the node recognises the command and acknowledges its recorded outcome without applying it again. When the window closes or retries run out, use the configured safe fallback and keep the command outcome marked unconfirmed.\n\nRead the chapter: https://iotclass.org/wsn/wsn-fund-architecture.html\nInteractive animation: https://iotclass.org/animations/trace-sleeping-node-command-outcomes.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn"
+   ],
+   "playlist": "IoT Class: wsn",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "trace-sleeping-node-command-outcomes-9x16.mp4",
+   "captions": "trace-sleeping-node-command-outcomes-9x16.srt",
+   "title": "Did the sleeping node apply the command? #Shorts",
+   "description": "The gateway regularly receives reports when the node is awake. The node can still be asleep when a configuration command is sent. The sleeping node misses the downlink. The gateway has no acknowledgement for the command. An unchecked command can be applied after the decision window. A node that checks expiry can discard the late command. The node applied the command, but its acknowledgement was lost. The gateway cannot infer the outcome from silence. A retry can repeat application. In the guarded example, the node recognises the command and acknowledges its recorded outcome without applying it again. When the window closes or retries run out, use the configured safe fallback and keep the command outcome marked unconfirmed.\n\nRead the chapter: https://iotclass.org/wsn/wsn-fund-architecture.html\nInteractive animation: https://iotclass.org/animations/trace-sleeping-node-command-outcomes.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "trace-sleeping-node-command-outcomes-9x16.mp4",
+   "caption": "Did the sleeping node apply the command? #IoT #InternetOfThings #IoTClass #Wsn https://iotclass.org/wsn/wsn-fund-architecture.html"
+  },
+  "instagram_reels": {
+   "file": "trace-sleeping-node-command-outcomes-9x16.mp4",
+   "caption": "Did the sleeping node apply the command?\n\nThe gateway regularly receives reports when the node is awake. The node can still be asleep when a configuration command is sent. The sleeping node misses the downlink. The gateway has no acknowledgement for the command. An unchecked command can be applied after the decision window. A node that checks expiry can discard the late command. The node applied the command, but its acknowledgement was lost. The gateway cannot infer the outcome from silence. A retry can repeat application. In the guarded example, the node recognises the command and acknowledges its recorded outcome without applying it again. When the window closes or retries run out, use the configured safe fallback and keep the command outcome marked unconfirmed.\n\n#IoT #InternetOfThings #IoTClass #Wsn\nChapter link: https://iotclass.org/wsn/wsn-fund-architecture.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

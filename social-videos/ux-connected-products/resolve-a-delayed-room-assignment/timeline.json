@@ -1,0 +1,36 @@
+{
+ "slug": "resolve-a-delayed-room-assignment",
+ "frames": [
+  {
+   "heading": "Resolve a Delayed Room Assignment",
+   "caption": "Both controllers start from the same room assignment. The hub keeps the definitive copy.",
+   "start": 0,
+   "end": 7.3999999999999995
+  },
+  {
+   "heading": "Resolve a Delayed Room Assignment",
+   "caption": "The cloud controller requests a move to Hallway using the original assignment. Its request is still waiting to reach the hub.",
+   "start": 7.3999999999999995,
+   "end": 16.4
+  },
+  {
+   "heading": "Resolve a Delayed Room Assignment",
+   "caption": "The hub accepts the local edit and assigns the lamp to Living Room in the app.",
+   "start": 16.4,
+   "end": 24.5
+  },
+  {
+   "heading": "Resolve a Delayed Room Assignment",
+   "caption": "The delayed write carries an older version. The hub rejects it and keeps Living Room.",
+   "start": 24.5,
+   "end": 32.25
+  },
+  {
+   "heading": "Resolve a Delayed Room Assignment",
+   "caption": "The cloud controller refreshes from the hub. The user can review the current assignment before requesting another move.",
+   "start": 32.25,
+   "end": 41.05
+  }
+ ],
+ "title": "Resolve a Delayed Room Assignment"
+}

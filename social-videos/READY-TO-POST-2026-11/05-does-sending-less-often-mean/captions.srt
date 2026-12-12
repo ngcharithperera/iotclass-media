@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Does sending less often mean sending fewer values?
+
+2
+00:00:04,500 --> 00:00:10,200
+Each second, the device keeps nine numbers describing motion.
+
+3
+00:00:10,200 --> 00:00:16,500
+Sending a minute's numbers together still sends all the same numbers.
+
+4
+00:00:16,500 --> 00:00:24,000
+Instead, describe the whole minute with just nine numbers, so fewer numbers leave the device.
+
+5
+00:00:24,000 --> 00:00:31,200
+Send fewer numbers, but check they still show the motion you need to understand.
+
+6
+00:00:31,200 --> 00:00:35,200
+Read the full lesson on iotclass.org

@@ -1,0 +1,108 @@
+{
+ "slug": "tracing-a-doorway-reading-through-a-backhaul-outage",
+ "hook": "Can your phone show a door's past, not its present?",
+ "beats": [
+  {
+   "text": "A door switch sends a reading to your phone, which shows the door was closed.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "door switch"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Door switch"
+     },
+     {
+      "icon": "device",
+      "label": "Phone: closed"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The door opens, but a broken connection leaves the phone showing the earlier closed reading.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "backhaul"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Door opens"
+     },
+     {
+      "icon": "cross",
+      "label": "Connection down"
+     },
+     {
+      "icon": "device",
+      "label": "Still closed"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The old reading is too old to tell you whether the door is open now.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "stale"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Old reading"
+     },
+     {
+      "icon": "clock",
+      "label": "Too old"
+     },
+     {
+      "icon": "warning",
+      "label": "Door unknown"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "An old door reading cannot tell you the door's current state.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "stale"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html"
+ },
+ "meta": {
+  "title": "A Door Reading During a Connection Outage",
+  "description": "Follow a door reading when a connection fails, and see why an old reading cannot tell you the door's current state.",
+  "tags": [
+   "iot",
+   "sensors",
+   "door",
+   "connectivity",
+   "data freshness",
+   "outages"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question creates a clear puzzle about why a phone might show an old door state, which invites a reader to find out.",
+ "batch": 1
+}

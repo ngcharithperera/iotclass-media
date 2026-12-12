@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:09,000
+For this trace, a report and heartbeat arrive together at the start, and the interface begins in the Current state.
+
+2
+00:00:09,000 --> 00:00:18,000
+The first expected report is missing. This gap is evidence of a missed report, and the example’s stale-status threshold has yet to be reached.
+
+3
+00:00:18,000 --> 00:00:27,000
+The second expected report is missing. Choose what should happen to status and heartbeat if the next report is missing too.

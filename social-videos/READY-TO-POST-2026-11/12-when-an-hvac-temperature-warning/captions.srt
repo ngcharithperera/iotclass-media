@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+When should a brief temperature rise trigger a warning?
+
+2
+00:00:04,500 --> 00:00:12,900
+Temperature, timer, and alert are separate, so a rising reading does not always mean a warning has appeared.
+
+3
+00:00:12,900 --> 00:00:21,000
+At 27 °C, both readings enter the warning range; the timer starts, but no warning appears yet.
+
+4
+00:00:21,000 --> 00:00:29,400
+If the room cools before the delay ends, the timer resets; it must stay high again to warn.
+
+5
+00:00:29,400 --> 00:00:37,200
+A warning waits until a high temperature lasts long enough; a brief rise resets the wait.
+
+6
+00:00:37,200 --> 00:00:41,200
+Read the full lesson on iotclass.org

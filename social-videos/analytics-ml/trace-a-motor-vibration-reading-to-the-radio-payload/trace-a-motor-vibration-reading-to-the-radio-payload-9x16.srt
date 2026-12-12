@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+Read all axes together Each IMU read adds one value to each of the six axis buffers. The sensor is read at 100 Hz.
+
+2
+00:00:09,000 --> 00:00:18,000
+Fill a one-second window At 100 Hz, a full one-second window contains 100 readings per axis, or 600 scalar values. The aggregator waits for a full window.
+
+3
+00:00:18,000 --> 00:00:27,000
+Calculate from the oldest complete window Root mean square (RMS) describes each axis signal’s magnitude across the window, which can help track vibration energy. Peak absolute acceleration helps reveal impacts on each accelerometer axis. Each gyroscope axis contributes RMS.
+
+4
+00:00:27,000 --> 00:00:36,000
+Export and consume only the summarized window The summary has nine statistic values, plus timestamp and sample count in the dictionary. The code clears only the samples it consumed.
+
+5
+00:00:36,000 --> 00:00:45,000
+Compare numerical-value byte counts At one window per second, 1200 B/s becomes 18 B/s, about a 67× reduction for numerical values under the example’s two-byte encoding. The serialized record needs its own byte budget.
+
+6
+00:00:45,000 --> 00:00:54,000
+Read the cloud’s available evidence The cloud receives summaries. This rise in accel_x_rms may flag a developing bearing fault. At the example’s 1 Hz cadence, the one-second window must fill before its summary is available.

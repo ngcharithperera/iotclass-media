@@ -1,0 +1,42 @@
+{
+ "slug": "trace-room-availability-evidence",
+ "frames": [
+  {
+   "heading": "Trace Room Availability Evidence",
+   "caption": "The sensor measures motion. The review starts with that observation and its capture time.",
+   "start": 0,
+   "end": 7.3999999999999995
+  },
+  {
+   "heading": "Trace Room Availability Evidence",
+   "caption": "The gateway infers availability from motion and passes along the observation that supports its inference.",
+   "start": 7.3999999999999995,
+   "end": 15.149999999999999
+  },
+  {
+   "heading": "Trace Room Availability Evidence",
+   "caption": "The broker is holding an inferred availability update. The dashboard still shows an earlier result with its own evidence.",
+   "start": 15.149999999999999,
+   "end": 24.15
+  },
+  {
+   "heading": "Trace Room Availability Evidence",
+   "caption": "The rule requests a change to the room indicator. A report from the indicator would show whether the command was applied.",
+   "start": 24.15,
+   "end": 33.15
+  },
+  {
+   "heading": "Trace Room Availability Evidence",
+   "caption": "During the outage, the display depends on the evidence it still has. Which actions can the device or gateway still perform locally?",
+   "start": 33.15,
+   "end": 42.15
+  },
+  {
+   "heading": "Trace Room Availability Evidence",
+   "caption": "An update delivered after reconnect can carry expired evidence. Without any usable evidence, the display reports Unknown.",
+   "start": 42.15,
+   "end": 50.599999999999994
+  }
+ ],
+ "title": "Trace Room Availability Evidence"
+}

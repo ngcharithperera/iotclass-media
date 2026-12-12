@@ -1,0 +1,26 @@
+{
+ "id": "MD-11293",
+ "slug": "resolve-a-delayed-room-assignment",
+ "title": "Why a Delayed Room Change Gets Rejected",
+ "description": "Two apps start with the same lamp location. A nearby change moves it to Living Room, and a delayed request based on the older room choice gets rejected.\n\nFull lesson: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html",
+ "tags": [
+  "iot",
+  "smarthome",
+  "connecteddevices",
+  "roomassignment",
+  "userexperience",
+  "beginners"
+ ],
+ "chapter_link": "https://iotclass.org/ux-connected-products/semantic-mapping-risks.html",
+ "playlist": "IoT Class: Ux Connected Products",
+ "language": "en",
+ "files": {
+  "landscape": "resolve-a-delayed-room-assignment-16x9.mp4",
+  "9x16": "resolve-a-delayed-room-assignment-9x16.mp4",
+  "captions": "resolve-a-delayed-room-assignment.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1
+}

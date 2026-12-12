@@ -1,0 +1,117 @@
+{
+ "slug": "capture-the-rail-at-the-sensor",
+ "hook": "Are you checking power where the sensor actually receives it?",
+ "beats": [
+  {
+   "text": "Measure the electrical push (voltage) where power enters the sensor, then compare with its allowed limits.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "voltage",
+    "sensor"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "magnifier",
+      "label": "Measure voltage"
+     },
+     {
+      "icon": "sensor",
+      "label": "At sensor"
+     },
+     {
+      "icon": "document",
+      "label": "Compare limits"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Sending data can briefly lower the electrical push (voltage) below the sensor's allowed limits.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "voltage",
+    "sensor"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "wifi",
+      "label": "Sending data"
+     },
+     {
+      "icon": "sensor",
+      "label": "Power drops"
+     },
+     {
+      "icon": "warning",
+      "label": "Outside limits"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "After a power dip, check that the sensor starts again and gives valid readings.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "sensor",
+    "readings"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Power dips"
+     },
+     {
+      "icon": "sensor",
+      "label": "Starts again"
+     },
+     {
+      "icon": "check",
+      "label": "Readings checked"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check power at the sensor and test its readings after power dips.",
+  "cites": [
+   1,
+   5
+  ],
+  "key_terms": [
+   "sensor",
+   "readings"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/design-methodology/spec-sheet-fundamentals.html"
+ },
+ "meta": {
+  "title": "Check Power Where It Reaches Your Sensor",
+  "description": "Measure power at the sensor, watch for brief dips while sending data, and check that valid readings return afterward.",
+  "tags": [
+   "sensors",
+   "electronics",
+   "power",
+   "voltage",
+   "testing",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a concrete question about a common troubleshooting check and makes me curious whether I am measuring in the right place.",
+ "batch": 1
+}

@@ -1,0 +1,26 @@
+{
+ "id": "MD-11269",
+ "slug": "oscore-visibility-at-the-gateway",
+ "title": "Who Can Read a Protected Temperature Reading?",
+ "description": "See how a thermostat keeps a reading sealed while a forwarding device passes it to a service.\n\nFull lesson: https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html",
+ "tags": [
+  "iot",
+  "security",
+  "privacy",
+  "oscore",
+  "thermostat",
+  "coap"
+ ],
+ "chapter_link": "https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html",
+ "playlist": "IoT Class: Coap",
+ "language": "en",
+ "files": {
+  "landscape": "oscore-visibility-at-the-gateway-16x9.mp4",
+  "9x16": "oscore-visibility-at-the-gateway-9x16.mp4",
+  "captions": "oscore-visibility-at-the-gateway.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bex",
+ "hook_score": 4,
+ "batch": 1
+}

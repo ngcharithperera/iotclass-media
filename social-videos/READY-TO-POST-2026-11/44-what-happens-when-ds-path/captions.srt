@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What happens when D's path to G breaks?
+
+2
+00:00:04,500 --> 00:00:11,100
+A test message travels from D through F and E to G.
+
+3
+00:00:11,100 --> 00:00:18,300
+F knows the path is broken, but D still sends a message to F.
+
+4
+00:00:18,300 --> 00:00:25,200
+Once D gets the news, it stops sending messages for G to F.
+
+5
+00:00:25,200 --> 00:00:32,400
+A device may use a broken path until news of the break reaches it.
+
+6
+00:00:32,400 --> 00:00:36,400
+Read the full lesson on iotclass.org

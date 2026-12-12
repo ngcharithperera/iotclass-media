@@ -1,0 +1,56 @@
+{
+ "id": "classify-and-summarize-classroom-sound",
+ "module": "sensor-applications",
+ "language": "en",
+ "title": "Classify and Summarize Classroom Sound",
+ "description": "These 12 records are being reviewed against the current prompt. Where should a 5 s sample from the older prompt go? Missing placement and the older prompt leave three records suspect or incomplete. Denied microphone access stays in a separate bucket. Only the eight comparable readings enter the summary. Once they’re sorted, which positions will determine the median? Average the middle pair for the median. Read the lowest and highest accepted values for the range. Report what the accepted samples show within the exercise window. Broader claims require calibration, repeated windows, and a reference measurement plan.\n\nRead the chapter: https://iotclass.org/sensor-applications/mobile-phone-participatory-sensing.html\nInteractive animation: https://iotclass.org/animations/classify-and-summarize-classroom-sound.html",
+ "chapter_link": "https://iotclass.org/sensor-applications/mobile-phone-participatory-sensing.html",
+ "animation_link": "https://iotclass.org/animations/classify-and-summarize-classroom-sound.html",
+ "playlist": "IoT Class: sensor-applications",
+ "thumbnail": "classify-and-summarize-classroom-sound-16x9-thumb.png",
+ "source_ref": "MD-11336",
+ "platforms": {
+  "youtube": {
+   "file": "classify-and-summarize-classroom-sound-16x9.mp4",
+   "captions": "classify-and-summarize-classroom-sound-16x9.srt",
+   "title": "Classify and Summarize Classroom Sound",
+   "description": "These 12 records are being reviewed against the current prompt. Where should a 5 s sample from the older prompt go? Missing placement and the older prompt leave three records suspect or incomplete. Denied microphone access stays in a separate bucket. Only the eight comparable readings enter the summary. Once they’re sorted, which positions will determine the median? Average the middle pair for the median. Read the lowest and highest accepted values for the range. Report what the accepted samples show within the exercise window. Broader claims require calibration, repeated windows, and a reference measurement plan.\n\nRead the chapter: https://iotclass.org/sensor-applications/mobile-phone-participatory-sensing.html\nInteractive animation: https://iotclass.org/animations/classify-and-summarize-classroom-sound.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SensorApplications"
+   ],
+   "playlist": "IoT Class: sensor-applications",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "classify-and-summarize-classroom-sound-9x16.mp4",
+   "captions": "classify-and-summarize-classroom-sound-9x16.srt",
+   "title": "Classify and Summarize Classroom Sound #Shorts",
+   "description": "These 12 records are being reviewed against the current prompt. Where should a 5 s sample from the older prompt go? Missing placement and the older prompt leave three records suspect or incomplete. Denied microphone access stays in a separate bucket. Only the eight comparable readings enter the summary. Once they’re sorted, which positions will determine the median? Average the middle pair for the median. Read the lowest and highest accepted values for the range. Report what the accepted samples show within the exercise window. Broader claims require calibration, repeated windows, and a reference measurement plan.\n\nRead the chapter: https://iotclass.org/sensor-applications/mobile-phone-participatory-sensing.html\nInteractive animation: https://iotclass.org/animations/classify-and-summarize-classroom-sound.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SensorApplications",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "classify-and-summarize-classroom-sound-9x16.mp4",
+   "caption": "Classify and Summarize Classroom Sound #IoT #InternetOfThings #IoTClass #SensorApplications https://iotclass.org/sensor-applications/mobile-phone-participatory-sensing.html"
+  },
+  "instagram_reels": {
+   "file": "classify-and-summarize-classroom-sound-9x16.mp4",
+   "caption": "Classify and Summarize Classroom Sound\n\nThese 12 records are being reviewed against the current prompt. Where should a 5 s sample from the older prompt go? Missing placement and the older prompt leave three records suspect or incomplete. Denied microphone access stays in a separate bucket. Only the eight comparable readings enter the summary. Once they’re sorted, which positions will determine the median? Average the middle pair for the median. Read the lowest and highest accepted values for the range. Report what the accepted samples show within the exercise window. Broader claims require calibration, repeated windows, and a reference measurement plan.\n\n#IoT #InternetOfThings #IoTClass #SensorApplications\nChapter link: https://iotclass.org/sensor-applications/mobile-phone-participatory-sensing.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

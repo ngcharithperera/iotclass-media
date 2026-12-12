@@ -1,0 +1,118 @@
+{
+ "slug": "sign-in-and-report-permission-review",
+ "hook": "What does signing in actually prove?",
+ "beats": [
+  {
+   "text": "Signing in checks who you are (Authentication).",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "Authentication"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Who are you?"
+     },
+     {
+      "icon": "check",
+      "label": "Identity checked"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Being allowed to read a report (Authorization) does not mean you can edit it.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "Authorization"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Your report"
+     },
+     {
+      "icon": "check",
+      "label": "Read allowed"
+     },
+     {
+      "icon": "cross",
+      "label": "Edit blocked"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "After removing someone's right to read, check that another attempt is blocked.",
+   "cites": [
+    4,
+    5
+   ],
+   "key_terms": [
+    "role removal"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "key",
+      "label": "Right removed"
+     },
+     {
+      "icon": "document",
+      "label": "Try reading again"
+     },
+     {
+      "icon": "cross",
+      "label": "Read blocked"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Signing in proves who you are; it does not let you do everything.",
+  "cites": [
+   1,
+   2,
+   3
+  ],
+  "key_terms": [
+   "Authentication",
+   "Authorization"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/cloud-computing/cloud-security-fundamentals.html"
+ },
+ "meta": {
+  "title": "Signing In Does Not Let You Do Everything",
+  "description": "Signing in checks who you are. Reading and editing a report need separate checks. When someone's right to read is removed, test that reading is blocked.",
+  "tags": [
+   "security",
+   "signin",
+   "authentication",
+   "authorization",
+   "cloud",
+   "learning"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 3
+}

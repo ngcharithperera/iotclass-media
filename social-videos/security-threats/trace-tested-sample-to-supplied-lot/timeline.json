@@ -1,0 +1,42 @@
+{
+ "slug": "trace-tested-sample-to-supplied-lot",
+ "frames": [
+  {
+   "heading": "Trace a tested chip to its supplied lot",
+   "caption": "A receiving test passed. Which supplied parts can the report tell us about?",
+   "start": 0,
+   "end": 7.05
+  },
+  {
+   "heading": "Trace a tested chip to its supplied lot",
+   "caption": "The hand-off record documents the claimed supplier and delivery. The controlled bill of materials independently identifies the approved part.",
+   "start": 7.05,
+   "end": 16.05
+  },
+  {
+   "heading": "Trace a tested chip to its supplied lot",
+   "caption": "The model matches. What record would show whether Sample Cedar came from Lot Ash?",
+   "start": 16.05,
+   "end": 23.45
+  },
+  {
+   "heading": "Trace a tested chip to its supplied lot",
+   "caption": "The receiving sampling record traces Sample Cedar to Lot Ash. The pass still applies only to the sampled chip in the reported test.",
+   "start": 23.45,
+   "end": 32.45
+  },
+  {
+   "heading": "Trace a tested chip to its supplied lot",
+   "caption": "The hash match supports the firmware image check. The receiving sampling record traces the chip to its lot.",
+   "start": 32.45,
+   "end": 41.25
+  },
+  {
+   "heading": "Trace a tested chip to its supplied lot",
+   "caption": "Document the claimed source, the receiving link, and the test scope separately. A pass can leave a trigger unexercised or an effect unobserved.",
+   "start": 41.25,
+   "end": 50.25
+  }
+ ],
+ "title": "Trace a tested chip to its supplied lot"
+}

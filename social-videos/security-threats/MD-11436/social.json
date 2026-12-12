@@ -1,0 +1,112 @@
+{
+ "slug": "trace-tested-sample-to-supplied-lot",
+ "hook": "One chip passed a test. What about the other delivered parts?",
+ "beats": [
+  {
+   "text": "A chip passed a test. Which delivered parts does that result cover?",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "receiving test"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "chip",
+      "label": "Tested chip"
+     },
+     {
+      "icon": "document",
+      "label": "Test result"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Which parts?"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A record links the tested chip to its delivered batch.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "receiving sampling record"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "chip",
+      "label": "Tested chip"
+     },
+     {
+      "icon": "document",
+      "label": "Written link"
+     },
+     {
+      "icon": "chip",
+      "label": "Delivered batch"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The pass covers only the chip tested, under the conditions reported.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "sampled chip"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "chip",
+      "label": "Tested chip"
+     },
+     {
+      "icon": "check",
+      "label": "Passed this test"
+     },
+     {
+      "icon": "document",
+      "label": "Test conditions"
+     }
+    ],
+    "arrows": false
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Keep a written link to the delivered batch, but remember only the tested chip passed.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "receiving sampling record"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html"
+ },
+ "meta": {
+  "title": "One chip passed: which delivered parts does that cover?",
+  "description": "A written record links a tested chip to its delivered batch. Learn why a passing result still applies only to the chip and test reported.",
+  "tags": [
+   "iot",
+   "hardware",
+   "security",
+   "chips",
+   "testing",
+   "supplychain"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question raises a clear, practical concern about whether one test speaks for all delivered parts.",
+ "batch": 1
+}

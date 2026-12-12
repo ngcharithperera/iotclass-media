@@ -1,0 +1,27 @@
+{
+ "id": "MD-11123",
+ "slug": "checking-an-lldp-switch-port-mismatch",
+ "title": "Check an LLDP switch-port mismatch",
+ "description": "Use the cable map and a fresh LLDP advertisement to check where a moved gateway cable ends. LLDP shows the neighboring switch port; test application data separately.\n\nFull lesson: https://iotclass.org/networking-core/wired-comm-fundamentals.html",
+ "tags": [
+  "iot",
+  "networking",
+  "lldp",
+  "switch",
+  "ethernet",
+  "gateway"
+ ],
+ "chapter_link": "https://iotclass.org/networking-core/wired-comm-fundamentals.html",
+ "playlist": "IoT Class: Networking Core",
+ "language": "en",
+ "files": {
+  "landscape": "checking-an-lldp-switch-port-mismatch-16x9.mp4",
+  "9x16": "checking-an-lldp-switch-port-mismatch-9x16.mp4",
+  "captions": "checking-an-lldp-switch-port-mismatch.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "pete",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

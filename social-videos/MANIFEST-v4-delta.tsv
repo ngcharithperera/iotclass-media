@@ -1,0 +1,12 @@
+module	id	slug	batch	use_version	hook_score	novice_clean_runs_of_3	box_path
+analytics-ml	MD-11215	checking-whether-sensor-data-are-too-old-for-fusion	1	v4	4	3	analytics-ml/MD-11215/v4/
+analytics-ml	MD-11305	compare-batched-and-recomputed-imu-summaries	1	v4	4	2	analytics-ml/MD-11305/v4/
+emerging-paradigms	MD-11411	distinguish-link-relay-site-independence	1	v4	4	3	emerging-paradigms/MD-11411/v4/
+analytics-ml	MD-11242	labelling-windows-across-a-movement-change	1	v4	4	3	analytics-ml/MD-11242/v4/
+ux-connected-products	MD-11287	locate-a-radio-burst-brownout	1	v4	4	3	ux-connected-products/MD-11287/v4/
+zigbee-thread	MD-11164	locating-missing-zigbee-monitoring-reports	1	v4	4	3	zigbee-thread/MD-11164/v4/
+analytics-ml	MD-11236	retest-audio-evidence-after-a-housing-change	2	v4	3	3	analytics-ml/MD-11236/v4/
+ux-connected-products	MD-11339	review-device-transfer-or-retirement-evidence	1	v4	4	2	ux-connected-products/MD-11339/v4/
+wifi-mobile	MD-11365	scoping-a-mixed-building-sensor-rollout	1	v4	4	2	wifi-mobile/MD-11365/v4/
+cloud-computing	MD-11257	sign-in-and-report-permission-review	1	v4	4	3	cloud-computing/MD-11257/v4/
+analytics-ml	MD-11230	trace-a-motor-vibration-reading-to-the-radio-payload	2	v4	3	2	analytics-ml/MD-11230/v4/

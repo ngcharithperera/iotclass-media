@@ -1,0 +1,105 @@
+{
+ "slug": "tracing-wearable-update-readiness-and-rollback",
+ "hook": "Should your wearable update when its battery is low?",
+ "beats": [
+  {
+   "text": "A wireless update sends new device software, but the wearable's energy is low.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "over-the-air update"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "wifi",
+      "label": "Wireless update"
+     },
+     {
+      "icon": "device",
+      "label": "Wearable"
+     },
+     {
+      "icon": "battery",
+      "label": "Low battery"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Low energy stops the download, leaving power for essential tasks on the device.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "download"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Low battery"
+     },
+     {
+      "icon": "cross",
+      "label": "Download waits"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If the device doesn't confirm it started in time, it returns to the previous software.",
+   "cites": [
+    7
+   ],
+   "key_terms": [
+    "rolls back"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Time runs out"
+     },
+     {
+      "icon": "device",
+      "label": "Previous software"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check power before updating, and leave room to return to the previous software.",
+  "cites": [
+   2,
+   7
+  ],
+  "key_terms": [
+   "Low energy",
+   "rolls back"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/device-power-budgets.html"
+ },
+ "meta": {
+  "title": "Wearable Updates: Power and Recovery",
+  "description": "See why a wearable may wait to update when energy is low, and how it can return to previous software if startup is not confirmed in time.",
+  "tags": [
+   "wearables",
+   "updates",
+   "battery",
+   "recovery",
+   "connected devices"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, relatable question about a common battery concern, though it is not especially surprising.",
+ "batch": 1
+}

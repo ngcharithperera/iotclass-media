@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,750
+The trackers report nearby positions. Inspect which observations support each report before combining their uncertainties.
+
+2
+00:00:07,750 --> 00:00:16,750
+Assume both reports are unbiased estimates of the same position, time and coordinate frame, with independent errors. Each contributes precision 1 / 0.4² = 6.25 per square metre.
+
+3
+00:00:16,750 --> 00:00:25,200
+Under these assumptions, the fused position is 10.3 m and its standard deviation is about 0.28 m.
+
+4
+00:00:25,200 --> 00:00:34,200
+Now both reports used the same anchor observation. Following the source tags reveals evidence that would enter the calculation twice.
+
+5
+00:00:34,200 --> 00:00:43,200
+The 0.28 m result assumes independent errors. A shared observation can make that uncertainty too small if it induces positive error correlation. The common source alone leaves the correlation and corrected uncertainty unknown.
+
+6
+00:00:43,200 --> 00:00:52,200
+When independence is unknown, the design can keep the larger input uncertainty, flag the common source, or route the result for review before actuation.

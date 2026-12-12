@@ -1,0 +1,56 @@
+{
+ "id": "tracing-wearable-update-readiness-and-rollback",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Tracing Wearable Update Readiness and Rollback",
+ "description": "An over-the-air update sends firmware wirelessly. Energy is low and storage is ready. Decide whether the wearable should start before you step forward. Low energy blocks the update before download. Deferring leaves power for essential local work and gives the user a way to continue. In this run the storage check blocks the update. The app gives the user a storage action and support records the reason. Both checks pass. The wearable has energy for confirmation, health and recovery, and the slot design keeps room for the package, candidate and fallback. The candidate has started. Boot confirmation and the health check are pending. Once the device confirms boot and health and reports the result, the app can show that the update is complete. The device rolls back when confirmation expires. The app can confirm recovery only after a fresh report verifies the restored build.\n\nRead the chapter: https://iotclass.org/ux-connected-products/device-power-budgets.html\nInteractive animation: https://iotclass.org/animations/tracing-wearable-update-readiness-and-rollback.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/device-power-budgets.html",
+ "animation_link": "https://iotclass.org/animations/tracing-wearable-update-readiness-and-rollback.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "tracing-wearable-update-readiness-and-rollback-16x9-thumb.png",
+ "source_ref": "MD-11288",
+ "platforms": {
+  "youtube": {
+   "file": "tracing-wearable-update-readiness-and-rollback-16x9.mp4",
+   "captions": "tracing-wearable-update-readiness-and-rollback-16x9.srt",
+   "title": "Tracing Wearable Update Readiness and Rollback",
+   "description": "An over-the-air update sends firmware wirelessly. Energy is low and storage is ready. Decide whether the wearable should start before you step forward. Low energy blocks the update before download. Deferring leaves power for essential local work and gives the user a way to continue. In this run the storage check blocks the update. The app gives the user a storage action and support records the reason. Both checks pass. The wearable has energy for confirmation, health and recovery, and the slot design keeps room for the package, candidate and fallback. The candidate has started. Boot confirmation and the health check are pending. Once the device confirms boot and health and reports the result, the app can show that the update is complete. The device rolls back when confirmation expires. The app can confirm recovery only after a fresh report verifies the restored build.\n\nRead the chapter: https://iotclass.org/ux-connected-products/device-power-budgets.html\nInteractive animation: https://iotclass.org/animations/tracing-wearable-update-readiness-and-rollback.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "tracing-wearable-update-readiness-and-rollback-9x16.mp4",
+   "captions": "tracing-wearable-update-readiness-and-rollback-9x16.srt",
+   "title": "Tracing Wearable Update Readiness and Rollback #Shorts",
+   "description": "An over-the-air update sends firmware wirelessly. Energy is low and storage is ready. Decide whether the wearable should start before you step forward. Low energy blocks the update before download. Deferring leaves power for essential local work and gives the user a way to continue. In this run the storage check blocks the update. The app gives the user a storage action and support records the reason. Both checks pass. The wearable has energy for confirmation, health and recovery, and the slot design keeps room for the package, candidate and fallback. The candidate has started. Boot confirmation and the health check are pending. Once the device confirms boot and health and reports the result, the app can show that the update is complete. The device rolls back when confirmation expires. The app can confirm recovery only after a fresh report verifies the restored build.\n\nRead the chapter: https://iotclass.org/ux-connected-products/device-power-budgets.html\nInteractive animation: https://iotclass.org/animations/tracing-wearable-update-readiness-and-rollback.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "tracing-wearable-update-readiness-and-rollback-9x16.mp4",
+   "caption": "Tracing Wearable Update Readiness and Rollback #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/device-power-budgets.html"
+  },
+  "instagram_reels": {
+   "file": "tracing-wearable-update-readiness-and-rollback-9x16.mp4",
+   "caption": "Tracing Wearable Update Readiness and Rollback\n\nAn over-the-air update sends firmware wirelessly. Energy is low and storage is ready. Decide whether the wearable should start before you step forward. Low energy blocks the update before download. Deferring leaves power for essential local work and gives the user a way to continue. In this run the storage check blocks the update. The app gives the user a storage action and support records the reason. Both checks pass. The wearable has energy for confirmation, health and recovery, and the slot design keeps room for the package, candidate and fallback. The candidate has started. Boot confirmation and the health check are pending. Once the device confirms boot and health and reports the result, the app can show that the update is complete. The device rolls back when confirmation expires. The app can confirm recovery only after a fresh report verifies the restored build.\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/device-power-budgets.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

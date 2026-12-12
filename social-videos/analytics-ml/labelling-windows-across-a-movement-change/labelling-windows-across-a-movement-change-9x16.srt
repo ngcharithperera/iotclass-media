@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:07,750
+The phone records 500 samples per axis at 50 Hz, grouped into five two-second windows.
+
+2
+00:00:07,750 --> 00:00:15,150
+The bus starts moving halfway through window three, so this window contains both states.
+
+3
+00:00:15,150 --> 00:00:22,900
+The windows wholly before the change are stationary. Those wholly after the change are vehicle.
+
+4
+00:00:22,900 --> 00:00:31,900
+Mark the mixed window as a transition or exclude it under a written rule. The recorded samples stay in place.
+
+5
+00:00:31,900 --> 00:00:38,600
+Labelling the whole segment vehicle assigns the later state to earlier stillness.

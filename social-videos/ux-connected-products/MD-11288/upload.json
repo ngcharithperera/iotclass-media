@@ -1,0 +1,25 @@
+{
+ "id": "MD-11288",
+ "slug": "tracing-wearable-update-readiness-and-rollback",
+ "title": "Wearable Updates: Power and Recovery",
+ "description": "See why a wearable may wait to update when energy is low, and how it can return to previous software if startup is not confirmed in time.\n\nFull lesson: https://iotclass.org/ux-connected-products/device-power-budgets.html",
+ "tags": [
+  "wearables",
+  "updates",
+  "battery",
+  "recovery",
+  "connected devices"
+ ],
+ "chapter_link": "https://iotclass.org/ux-connected-products/device-power-budgets.html",
+ "playlist": "IoT Class: Ux Connected Products",
+ "language": "en",
+ "files": {
+  "landscape": "tracing-wearable-update-readiness-and-rollback-16x9.mp4",
+  "9x16": "tracing-wearable-update-readiness-and-rollback-9x16.mp4",
+  "captions": "tracing-wearable-update-readiness-and-rollback.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1
+}

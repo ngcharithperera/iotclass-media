@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,100
+Start a firmware log at the update and use the next update as the cycle boundary.
+
+2
+00:00:08,100 --> 00:00:16,200
+Log startup and warm-up when they recur, and mark when firmware can first use the reading.
+
+3
+00:00:16,200 --> 00:00:24,300
+Use current for the whole board in each interval, including loads that remain powered during sleep.
+
+4
+00:00:24,300 --> 00:00:32,750
+Multiply each mean current by its duration, add the contributions, then divide by the whole cycle time.
+
+5
+00:00:32,750 --> 00:00:41,750
+Check peak current separately on the board. A short burst can brown out the rail even when average current is low.
+
+6
+00:00:41,750 --> 00:00:50,200
+Use the estimate to plan measurements. Check the board and battery assumptions before making a battery-life claim.

@@ -1,0 +1,26 @@
+{
+ "id": "MD-11279",
+ "slug": "trace-room-readings-to-a-count-only-message",
+ "title": "From Room Readings to a Count-Only Message",
+ "description": "See how a room sensor keeps readings local, derives and checks a room count, then discards the raw readings before sending only the count.\n\nFull lesson: https://iotclass.org/privacy-compliance/privacy-by-design-implementation.html",
+ "tags": [
+  "privacy",
+  "sensors",
+  "data-minimization",
+  "room-count",
+  "local-processing",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/privacy-compliance/privacy-by-design-implementation.html",
+ "playlist": "IoT Class: Privacy Compliance",
+ "language": "en",
+ "files": {
+  "landscape": "trace-room-readings-to-a-count-only-message-16x9.mp4",
+  "9x16": "trace-room-readings-to-a-count-only-message-9x16.mp4",
+  "captions": "trace-room-readings-to-a-count-only-message.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "priya",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "predict-forwarding-after-dsdv-link-break",
+ "frames": [
+  {
+   "heading": "Can D still forward after the relay breaks?",
+   "caption": "D’s route to G is already in the table. The application probe travels from D through F and E to G.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Can D still forward after the relay breaks?",
+   "caption": "F detects the break and advertises G as unreachable. D has yet to receive the update, so its table still points to F.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Can D still forward after the relay breaks?",
+   "caption": "D sends the packet to F using the old entry. F has already marked G unreachable, so the packet gets no farther.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Can D still forward after the relay breaks?",
+   "caption": "D receives the newer update. Its infinite metric marks G unreachable, so D stops forwarding packets for G to F.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Can D still forward after the relay breaks?",
+   "caption": "The earlier probe left D and failed at F. This probe cannot leave D for G. Forwarding can resume when D accepts a valid replacement route.",
+   "start": 36,
+   "end": 45
+  }
+ ],
+ "title": "Can D still forward after the relay breaks?"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "MD-11236",
+ "slug": "retest-audio-evidence-after-a-housing-change",
+ "title": "Retest audio after a housing change",
+ "description": "A new microphone housing can change the sound reaching an audio model. Keep old labelled examples, check device capture, and review hard cases after the change.\n\nFull lesson: https://iotclass.org/analytics-ml/modeling-audio-features.html",
+ "tags": [
+  "audio",
+  "iot",
+  "microphone",
+  "testing",
+  "labels",
+  "devices"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-audio-features.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "retest-audio-evidence-after-a-housing-change-16x9.mp4",
+  "9x16": "retest-audio-evidence-after-a-housing-change-9x16.mp4",
+  "captions": "retest-audio-evidence-after-a-housing-change.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 3,
+ "batch": 2
+}

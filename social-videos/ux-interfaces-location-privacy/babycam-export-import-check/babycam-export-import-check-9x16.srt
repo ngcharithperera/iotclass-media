@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,100
+Start with what the receiving app must do and what the person is entitled to move.
+
+2
+00:00:08,100 --> 00:00:16,550
+Check scope before export. Art. 20 portability covers eligible records. Derived sleep insights can be offered separately.
+
+3
+00:00:16,550 --> 00:00:25,550
+The first package has a local capture time. The recipient needs the source offset to determine the recording instant.
+
+4
+00:00:25,550 --> 00:00:32,600
+Check the clip and Celsius preference separately. The recording instant is still unresolved.
+
+5
+00:00:32,600 --> 00:00:40,000
+The source offset tells the receiver how to interpret the same local clock reading.
+
+6
+00:00:40,000 --> 00:00:49,000
+Compare the decoded UTC instant with the source reference, then check the clip and Celsius preference in each trial.

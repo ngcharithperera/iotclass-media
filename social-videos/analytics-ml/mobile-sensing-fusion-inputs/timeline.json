@@ -1,0 +1,42 @@
+{
+ "slug": "mobile-sensing-fusion-inputs",
+ "frames": [
+  {
+   "heading": "What Reaches the Mobile-Sensing Fusion Service",
+   "caption": "Use the same sensors and a central fusion stage in both designs. Inspect what evidence reaches that stage.",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "What Reaches the Mobile-Sensing Fusion Service",
+   "caption": "One design trains on a combined feature vector. The other trains a learner on each sensor’s features independently.",
+   "start": 8.8,
+   "end": 17.6
+  },
+  {
+   "heading": "What Reaches the Mobile-Sensing Fusion Service",
+   "caption": "During inference the shared learner receives the combined vector. The central ensemble receives decisions from the individual detectors.",
+   "start": 17.6,
+   "end": 26.400000000000002
+  },
+  {
+   "heading": "What Reaches the Mobile-Sensing Fusion Service",
+   "caption": "The shared learner’s expected input now has a gap. The ensemble can use the remaining decisions if its rule handles an unavailable detector.",
+   "start": 26.400000000000002,
+   "end": 35.400000000000006
+  },
+  {
+   "heading": "What Reaches the Mobile-Sensing Fusion Service",
+   "caption": "A changed sensor can affect the shared model’s input. A separate learner can be handled locally if its output still meets the ensemble’s contract.",
+   "start": 35.400000000000006,
+   "end": 44.400000000000006
+  },
+  {
+   "heading": "What Reaches the Mobile-Sensing Fusion Service",
+   "caption": "Record what the design combines, which interactions it can learn, and how the system makes a failed or drifted sensor visible.",
+   "start": 44.400000000000006,
+   "end": 53.400000000000006
+  }
+ ],
+ "title": "What Reaches the Mobile-Sensing Fusion Service"
+}

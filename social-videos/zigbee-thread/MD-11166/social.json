@@ -1,0 +1,115 @@
+{
+ "slug": "zigbee-frame-counter-restart-check",
+ "hook": "Why would a receiver remember a sender's last number?",
+ "beats": [
+  {
+   "text": "The receiver remembers the last message number it accepted from the sender.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "counter"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Sender"
+     },
+     {
+      "icon": "packet",
+      "label": "Last number"
+     },
+     {
+      "icon": "device",
+      "label": "Receiver"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A higher number is accepted and remembered; an equal or lower number is rejected.",
+   "cites": [
+    2,
+    3
+   ],
+   "key_terms": [
+    "counter check"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Higher number"
+     },
+     {
+      "icon": "check",
+      "label": "Accepted"
+     },
+     {
+      "icon": "document",
+      "label": "Remembered"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "After a reset, the sender's number can return to zero, so valid messages may be rejected.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "reset",
+    "counter"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Reset"
+     },
+     {
+      "icon": "packet",
+      "label": "Zero"
+     },
+     {
+      "icon": "cross",
+      "label": "Rejected"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "After a reset, check the remembered numbers and test the behavior again.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "counter state"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/zigbee-thread/zigbee-security.html"
+ },
+ "meta": {
+  "title": "Why Zigbee Messages Can Fail After a Reset",
+  "description": "See how remembered message numbers can cause a receiver to reject valid messages after a sender resets.",
+  "tags": [
+   "zigbee",
+   "security",
+   "counter",
+   "reset",
+   "devices",
+   "replay"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question is clear and creates curiosity about why a receiver tracks a sender's numbers.",
+ "batch": 1
+}

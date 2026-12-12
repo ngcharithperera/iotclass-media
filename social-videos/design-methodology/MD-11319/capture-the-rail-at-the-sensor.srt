@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Are you checking power where the sensor actually receives it?
+
+2
+00:00:04,500 --> 00:00:12,300
+Measure the electrical push (voltage) where power enters the sensor, then compare with its allowed limits.
+
+3
+00:00:12,300 --> 00:00:19,500
+Sending data can briefly lower the electrical push (voltage) below the sensor's allowed limits.
+
+4
+00:00:19,500 --> 00:00:26,700
+After a power dip, check that the sensor starts again and gives valid readings.
+
+5
+00:00:26,700 --> 00:00:33,300
+Check power at the sensor and test its readings after power dips.
+
+6
+00:00:33,300 --> 00:00:37,300
+Read the full lesson on iotclass.org

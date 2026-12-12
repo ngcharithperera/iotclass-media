@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What happens when sensors share Wi-Fi?
+
+2
+00:00:04,500 --> 00:00:10,800
+Sensors sharing Wi-Fi can wake together, all ready to send reports.
+
+3
+00:00:10,800 --> 00:00:17,700
+When sensors compete to send, one may stay awake waiting or trying again.
+
+4
+00:00:17,700 --> 00:00:25,800
+A sensor and Wi-Fi access point can agree on wake times; spreading them can ease the load.
+
+5
+00:00:25,800 --> 00:00:31,800
+Spreading wake times can reduce crowding when sensors share Wi-Fi.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

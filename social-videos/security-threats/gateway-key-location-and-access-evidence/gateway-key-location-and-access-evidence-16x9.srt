@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,450
+The reviewer checks where the shipped gateway keeps its key and who can read or export it.
+
+2
+00:00:08,450 --> 00:00:17,250
+The location is documented. What can you record about the full claim with the access evidence still missing?
+
+3
+00:00:17,250 --> 00:00:26,250
+The added record distinguishes use of a protected operation from raw read or export. Predict the scope of the new decision.
+
+4
+00:00:26,250 --> 00:00:35,250
+Gateway Cedar supports a finding for the tested identities. Gateway Ash documents where an unprotected raw key is stored.
+
+5
+00:00:35,250 --> 00:00:43,000
+Record the documented storage gap separately from remaining physical-access risk and any unevaluated identity permissions.

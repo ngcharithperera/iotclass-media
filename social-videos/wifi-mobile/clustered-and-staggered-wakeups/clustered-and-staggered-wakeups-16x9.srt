@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,750
+Each sensor has a report to send, and the sensors share the same Wi-Fi channel.
+
+2
+00:00:07,750 --> 00:00:16,750
+If sensors happen to wake together with reports ready, they can all need the channel around the same time.
+
+3
+00:00:16,750 --> 00:00:24,150
+Competing for the channel can keep a sensor awake while it waits or retries.
+
+4
+00:00:24,150 --> 00:00:33,150
+With Target Wake Time (TWT), a capable station and access point agree when the station should wake and how long the service period lasts.
+
+5
+00:00:33,150 --> 00:00:42,150
+Staggering can spread the load, and a sensor may sleep between service periods when its reporting and command requirements allow.
+
+6
+00:00:42,150 --> 00:00:51,150
+Measure the negotiated and observed behavior in the intended network, including what the client does when the requested schedule is unavailable.

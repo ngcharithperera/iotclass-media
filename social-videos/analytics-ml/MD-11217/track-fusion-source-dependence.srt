@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Two nearby positions: should you combine them?
+
+2
+00:00:04,500 --> 00:00:11,400
+Two devices give nearby positions. Check what observations support each before combining them.
+
+3
+00:00:11,400 --> 00:00:18,300
+Both positions may use the same observation, so it could be counted twice.
+
+4
+00:00:18,300 --> 00:00:25,200
+Shared evidence can make the combined position seem more certain than it is.
+
+5
+00:00:25,200 --> 00:00:31,800
+Check for shared evidence before trusting how certain a combined position seems.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

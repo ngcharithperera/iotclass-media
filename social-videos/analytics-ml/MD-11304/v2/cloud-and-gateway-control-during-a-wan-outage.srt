@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+The temperature is above the limit. Who decides what happens?
+
+2
+00:00:04,500 --> 00:00:10,500
+The temperature is 7.8 °C, above the 5 °C limit.
+
+3
+00:00:10,500 --> 00:00:16,500
+A remote computer (cloud) can decide while the connection works.
+
+4
+00:00:16,500 --> 00:00:23,700
+A nearby controller can decide even when the connection to the remote computer fails.
+
+5
+00:00:23,700 --> 00:00:30,000
+Keeping decisions nearby lets control continue when the outside connection fails.
+
+6
+00:00:30,000 --> 00:00:34,000
+Read the full lesson on iotclass.org

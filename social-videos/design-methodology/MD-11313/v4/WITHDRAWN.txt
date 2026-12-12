@@ -1,0 +1,1 @@
+WITHDRAWN (do not post): label overflows its tile at 16:9 after 3 label re-specs (see wip-r9-social-2 CHANGES.tsv). MANIFEST-v3/v4 wrongly listed it as shippable; MANIFEST-v4.1.tsv corrects this.

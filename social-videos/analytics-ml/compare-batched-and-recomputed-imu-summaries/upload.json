@@ -1,0 +1,56 @@
+{
+ "id": "compare-batched-and-recomputed-imu-summaries",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Compare Batched and Recomputed IMU Summaries",
+ "description": "Each one-second summary holds nine values in 18 bytes. Watch what happens to those values when we send less often. Ten seconds of summaries make a 180-byte bundle. The example’s airtime assumption gives a 6% duty cycle. A minute’s bundle is too large for the example’s single frame. It still contains the same stream of summary values. Recomputing across the full minute produces one 18-byte summary from the raw samples. Fewer values now leave the device. A longer window saves airtime in this estimate. Check that the summary still preserves the motion evidence and verify the deployed radio budget.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-control-paths.html\nInteractive animation: https://iotclass.org/animations/compare-batched-and-recomputed-imu-summaries.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html",
+ "animation_link": "https://iotclass.org/animations/compare-batched-and-recomputed-imu-summaries.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "compare-batched-and-recomputed-imu-summaries-16x9-thumb.png",
+ "source_ref": "MD-11305",
+ "platforms": {
+  "youtube": {
+   "file": "compare-batched-and-recomputed-imu-summaries-16x9.mp4",
+   "captions": "compare-batched-and-recomputed-imu-summaries-16x9.srt",
+   "title": "Compare Batched and Recomputed IMU Summaries",
+   "description": "Each one-second summary holds nine values in 18 bytes. Watch what happens to those values when we send less often. Ten seconds of summaries make a 180-byte bundle. The example’s airtime assumption gives a 6% duty cycle. A minute’s bundle is too large for the example’s single frame. It still contains the same stream of summary values. Recomputing across the full minute produces one 18-byte summary from the raw samples. Fewer values now leave the device. A longer window saves airtime in this estimate. Check that the summary still preserves the motion evidence and verify the deployed radio budget.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-control-paths.html\nInteractive animation: https://iotclass.org/animations/compare-batched-and-recomputed-imu-summaries.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "compare-batched-and-recomputed-imu-summaries-9x16.mp4",
+   "captions": "compare-batched-and-recomputed-imu-summaries-9x16.srt",
+   "title": "Compare Batched and Recomputed IMU Summaries #Shorts",
+   "description": "Each one-second summary holds nine values in 18 bytes. Watch what happens to those values when we send less often. Ten seconds of summaries make a 180-byte bundle. The example’s airtime assumption gives a 6% duty cycle. A minute’s bundle is too large for the example’s single frame. It still contains the same stream of summary values. Recomputing across the full minute produces one 18-byte summary from the raw samples. Fewer values now leave the device. A longer window saves airtime in this estimate. Check that the summary still preserves the motion evidence and verify the deployed radio budget.\n\nRead the chapter: https://iotclass.org/analytics-ml/edge-acq-control-paths.html\nInteractive animation: https://iotclass.org/animations/compare-batched-and-recomputed-imu-summaries.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "compare-batched-and-recomputed-imu-summaries-9x16.mp4",
+   "caption": "Compare Batched and Recomputed IMU Summaries #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+  },
+  "instagram_reels": {
+   "file": "compare-batched-and-recomputed-imu-summaries-9x16.mp4",
+   "caption": "Compare Batched and Recomputed IMU Summaries\n\nEach one-second summary holds nine values in 18 bytes. Watch what happens to those values when we send less often. Ten seconds of summaries make a 180-byte bundle. The example’s airtime assumption gives a 6% duty cycle. A minute’s bundle is too large for the example’s single frame. It still contains the same stream of summary values. Recomputing across the full minute produces one 18-byte summary from the raw samples. Fewer values now leave the device. A longer window saves airtime in this estimate. Check that the summary still preserves the motion evidence and verify the deployed radio budget.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

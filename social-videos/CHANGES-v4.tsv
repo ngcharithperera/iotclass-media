@@ -1,0 +1,12 @@
+slug	id	module	change	detail
+checking-whether-sensor-data-are-too-old-for-fusion	MD-11215	analytics-ml	NEW PASS (was: not shipped)	novice clean 3/3, hook scores [4, 4, 4], video judge pass
+compare-batched-and-recomputed-imu-summaries	MD-11305	analytics-ml	NEW PASS (was: withdrawn)	novice clean 2/3, hook scores [4, 4, 4], video judge pass
+distinguish-link-relay-site-independence	MD-11411	emerging-paradigms	NEW PASS (was: withdrawn)	novice clean 3/3, hook scores [4, 4, 4], video judge pass
+labelling-windows-across-a-movement-change	MD-11242	analytics-ml	NEW PASS (was: not shipped)	novice clean 3/3, hook scores [4, 4, 4], video judge pass
+locate-a-radio-burst-brownout	MD-11287	ux-connected-products	NEW PASS (was: withdrawn)	novice clean 3/3, hook scores [4, 4, 4], video judge pass
+locating-missing-zigbee-monitoring-reports	MD-11164	zigbee-thread	NEW PASS (was: not shipped)	novice clean 3/3, hook scores [4, 4, 4], video judge pass
+retest-audio-evidence-after-a-housing-change	MD-11236	analytics-ml	NEW PASS (was: withdrawn)	novice clean 3/3, hook scores [4, 3, 3], video judge pass
+review-device-transfer-or-retirement-evidence	MD-11339	ux-connected-products	NEW PASS (was: withdrawn)	novice clean 2/3, hook scores [4, 4, 4], video judge pass
+scoping-a-mixed-building-sensor-rollout	MD-11365	wifi-mobile	NEW PASS (was: not shipped)	novice clean 2/3, hook scores [4, 4, 4], video judge pass
+sign-in-and-report-permission-review	MD-11257	cloud-computing	NEW PASS (was: withdrawn)	novice clean 3/3, hook scores [4, 4, 4], video judge pass
+trace-a-motor-vibration-reading-to-the-radio-payload	MD-11230	analytics-ml	NEW PASS (was: withdrawn)	novice clean 2/3, hook scores [3, 3, 3], video judge pass

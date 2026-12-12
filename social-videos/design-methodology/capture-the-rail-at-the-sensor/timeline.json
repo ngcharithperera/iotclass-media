@@ -1,0 +1,42 @@
+{
+ "slug": "capture-the-rail-at-the-sensor",
+ "frames": [
+  {
+   "heading": "Capture the Rail at the Sensor",
+   "caption": "Measure at the sensor supply pin. Start by comparing the full expected rail range, including regulator tolerance, with the recommended operating range.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Capture the Rail at the Sensor",
+   "caption": "Capture the boot ramp and peak. Check the transient against the applicable stress limits, check the startup requirements and verify when readings can begin.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Capture the Rail at the Sensor",
+   "caption": "Capture the rail going into and out of sleep. Check the lowest point and the supply limits that apply in each state.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Capture the Rail at the Sensor",
+   "caption": "A short transmit dip can take the sensor outside its specified operating range even when the voltage before and after the burst is close to nominal.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Capture the Rail at the Sensor",
+   "caption": "After a low-voltage interruption, check the recovery and startup conditions and verify that firmware resumes valid sensor readings.",
+   "start": 36,
+   "end": 44.8
+  },
+  {
+   "heading": "Capture the Rail at the Sensor",
+   "caption": "Keep the supply claim open until the board captures meet the actual part limits and the recovery check confirms valid readings.",
+   "start": 44.8,
+   "end": 53.8
+  }
+ ],
+ "title": "Capture the Rail at the Sensor"
+}

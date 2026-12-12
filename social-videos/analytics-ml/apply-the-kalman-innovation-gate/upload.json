@@ -1,0 +1,56 @@
+{
+ "id": "apply-the-kalman-innovation-gate",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Apply the Kalman Innovation Gate",
+ "description": "The filter estimates position along a line. The sensor measures that same position directly, so the predicted reading is the predicted position. The innovation is the gap between the reading and what the filter expected the sensor to report. Squaring the gap and dividing by its expected variance lets the gate judge the disagreement in light of the uncertainty. This example quarantines the reading and publishes the prediction with its variance and a degraded status. Both attempts publish the same position and variance. The records show whether a reading failed the gate or never arrived.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-kalman-filter.html\nInteractive animation: https://iotclass.org/animations/apply-the-kalman-innovation-gate.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/data-fusion-kalman-filter.html",
+ "animation_link": "https://iotclass.org/animations/apply-the-kalman-innovation-gate.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "apply-the-kalman-innovation-gate-16x9-thumb.png",
+ "source_ref": "MD-11303",
+ "platforms": {
+  "youtube": {
+   "file": "apply-the-kalman-innovation-gate-16x9.mp4",
+   "captions": "apply-the-kalman-innovation-gate-16x9.srt",
+   "title": "Apply the Kalman Innovation Gate",
+   "description": "The filter estimates position along a line. The sensor measures that same position directly, so the predicted reading is the predicted position. The innovation is the gap between the reading and what the filter expected the sensor to report. Squaring the gap and dividing by its expected variance lets the gate judge the disagreement in light of the uncertainty. This example quarantines the reading and publishes the prediction with its variance and a degraded status. Both attempts publish the same position and variance. The records show whether a reading failed the gate or never arrived.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-kalman-filter.html\nInteractive animation: https://iotclass.org/animations/apply-the-kalman-innovation-gate.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "apply-the-kalman-innovation-gate-9x16.mp4",
+   "captions": "apply-the-kalman-innovation-gate-9x16.srt",
+   "title": "Apply the Kalman Innovation Gate #Shorts",
+   "description": "The filter estimates position along a line. The sensor measures that same position directly, so the predicted reading is the predicted position. The innovation is the gap between the reading and what the filter expected the sensor to report. Squaring the gap and dividing by its expected variance lets the gate judge the disagreement in light of the uncertainty. This example quarantines the reading and publishes the prediction with its variance and a degraded status. Both attempts publish the same position and variance. The records show whether a reading failed the gate or never arrived.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-kalman-filter.html\nInteractive animation: https://iotclass.org/animations/apply-the-kalman-innovation-gate.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "apply-the-kalman-innovation-gate-9x16.mp4",
+   "caption": "Apply the Kalman Innovation Gate #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/data-fusion-kalman-filter.html"
+  },
+  "instagram_reels": {
+   "file": "apply-the-kalman-innovation-gate-9x16.mp4",
+   "caption": "Apply the Kalman Innovation Gate\n\nThe filter estimates position along a line. The sensor measures that same position directly, so the predicted reading is the predicted position. The innovation is the gap between the reading and what the filter expected the sensor to report. Squaring the gap and dividing by its expected variance lets the gate judge the disagreement in light of the uncertainty. This example quarantines the reading and publishes the prediction with its variance and a degraded status. Both attempts publish the same position and variance. The records show whether a reading failed the gate or never arrived.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/data-fusion-kalman-filter.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

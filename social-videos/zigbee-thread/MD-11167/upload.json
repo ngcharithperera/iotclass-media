@@ -1,0 +1,26 @@
+{
+ "id": "MD-11167",
+ "slug": "zigbee-analyzer-and-gateway-review",
+ "title": "Room Sensor Missing Reports? Compare the Same Time Period",
+ "description": "Review a room sensor that reports only sometimes. Compare repeated attempts to send with missing reports during the same time period, then choose who will test again and check conditions in the room.\n\nFull lesson: https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html",
+ "tags": [
+  "zigbee",
+  "sensors",
+  "diagnostics",
+  "messages",
+  "evidence",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-sim-network-analyzer.html",
+ "playlist": "IoT Class: Zigbee Thread",
+ "language": "en",
+ "files": {
+  "landscape": "zigbee-analyzer-and-gateway-review-16x9.mp4",
+  "9x16": "zigbee-analyzer-and-gateway-review-9x16.mp4",
+  "captions": "zigbee-analyzer-and-gateway-review.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1
+}

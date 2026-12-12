@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:08,100
+Both replays start with the lamp off. The resident will say the same words in each.
+
+2
+00:00:08,100 --> 00:00:14,800
+The assistant has heard a possible light-on request. The resident pauses mid-utterance.
+
+3
+00:00:14,800 --> 00:00:23,250
+The short cutoff sends the command during the pause. The longer wait leaves time for more speech.
+
+4
+00:00:23,250 --> 00:00:30,650
+The correction arrives after the early send, while the other assistant is still listening.
+
+5
+00:00:30,650 --> 00:00:39,650
+The early lamp reports that it turned on. In the other replay, the correction stops the request before it reaches the lamp.
+
+6
+00:00:39,650 --> 00:00:48,650
+The resident can ask to undo the early action. The lamp’s last confirmed state is still on while the assistant requests the reversal.
+
+7
+00:00:48,650 --> 00:00:57,650
+Both lamps end up off. Read the traces to see which lamp turned on first and which request was stopped before sending.

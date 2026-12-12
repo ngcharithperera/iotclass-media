@@ -1,0 +1,27 @@
+{
+ "id": "MD-11365",
+ "slug": "scoping-a-mixed-building-sensor-rollout",
+ "title": "Can Building Sensors Share the Laptops' Wi-Fi?",
+ "description": "Check battery use, test sensors where they will sit, and limit approval to the exact setup that passed. A different case needs another test.\n\nFull lesson: https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html",
+ "tags": [
+  "iot",
+  "wifi",
+  "sensors",
+  "buildings",
+  "batteries",
+  "testing"
+ ],
+ "chapter_link": "https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html",
+ "playlist": "IoT Class: Wifi Mobile",
+ "language": "en",
+ "files": {
+  "landscape": "scoping-a-mixed-building-sensor-rollout-16x9.mp4",
+  "9x16": "scoping-a-mixed-building-sensor-rollout-9x16.mp4",
+  "captions": "scoping-a-mixed-building-sensor-rollout.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v4"
+}

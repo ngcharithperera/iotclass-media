@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,800
+Goodnight has been accepted. The preview shows the intended actions, and the outcome column is waiting for evidence.
+
+2
+00:00:08,800 --> 00:00:16,900
+The hub has sent the lock command. It still needs evidence of the resulting lock state.
+
+3
+00:00:16,900 --> 00:00:25,700
+The other actions have their own outcome evidence. What can the hub report while lock confirmation is pending?
+
+4
+00:00:25,700 --> 00:00:33,800
+The reporting deadline has passed without lock confirmation. Check the door before relying on the scene.
+
+5
+00:00:33,800 --> 00:00:42,800
+Support can trace the lock command and see that this run has no report confirming the door’s physical state.

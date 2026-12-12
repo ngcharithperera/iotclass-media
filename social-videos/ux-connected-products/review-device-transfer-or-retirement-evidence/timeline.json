@@ -1,0 +1,48 @@
+{
+ "slug": "review-device-transfer-or-retirement-evidence",
+ "frames": [
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "This shared device shows local status and accepts commands from authorized users. Its telemetry and command authority are separate.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "The incoming account can connect while checks on prior access and data remain open. Hold the transfer until those checks have evidence.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "Check that the previous tenant is unlinked, credentials have been rotated, and a command from the previous tenant is denied.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "Verify what reset exposes and review the findings across the device, gateway, app and cloud. Only authorized asset administrators can access the retained audit record.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "Verify the new tenant and site, command authority and the restricted transfer history.",
+   "start": 36,
+   "end": 43.05
+  },
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "Check the local and remote authority decisions separately while the unit can still attempt to reconnect. Verify the wipe before recycling.",
+   "start": 43.05,
+   "end": 52.05
+  },
+  {
+   "heading": "Review Device Transfer or Retirement Evidence",
+   "caption": "Close the asset record for retirement. Reopen the review whenever a recorded change condition is met.",
+   "start": 52.05,
+   "end": 60.15
+  }
+ ],
+ "title": "Review Device Transfer or Retirement Evidence"
+}
