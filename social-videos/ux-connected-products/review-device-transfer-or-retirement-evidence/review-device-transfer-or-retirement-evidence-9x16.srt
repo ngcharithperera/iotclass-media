@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:09,000
+This shared device shows local status and accepts commands from authorized users. Its telemetry and command authority are separate.
+
+2
+00:00:09,000 --> 00:00:18,000
+The incoming account can connect while checks on prior access and data remain open. Hold the transfer until those checks have evidence.
+
+3
+00:00:18,000 --> 00:00:27,000
+Check that the previous tenant is unlinked, credentials have been rotated, and a command from the previous tenant is denied.
+
+4
+00:00:27,000 --> 00:00:36,000
+Verify what reset exposes and review the findings across the device, gateway, app and cloud. Only authorized asset administrators can access the retained audit record.
+
+5
+00:00:36,000 --> 00:00:43,050
+Verify the new tenant and site, command authority and the restricted transfer history.
+
+6
+00:00:43,050 --> 00:00:52,050
+Check the local and remote authority decisions separately while the unit can still attempt to reconnect. Verify the wipe before recycling.
+
+7
+00:00:52,050 --> 00:01:00,150
+Close the asset record for retirement. Reopen the review whenever a recorded change condition is met.

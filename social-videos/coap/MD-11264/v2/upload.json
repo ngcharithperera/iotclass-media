@@ -1,0 +1,26 @@
+{
+ "id": "MD-11264",
+ "slug": "coap-confirmable-final-ack-wait",
+ "title": "The Last Send and the Wait for a Receipt",
+ "description": "See why a sender keeps waiting for a receipt after sending a message for the last time.\n\nFull lesson: https://iotclass.org/coap/coap-message-types.html",
+ "tags": [
+  "coap",
+  "messages",
+  "receipts",
+  "retries",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/coap/coap-message-types.html",
+ "playlist": "IoT Class: Coap",
+ "language": "en",
+ "files": {
+  "landscape": "coap-confirmable-final-ack-wait-16x9.mp4",
+  "9x16": "coap-confirmable-final-ack-wait-9x16.mp4",
+  "captions": "coap-confirmable-final-ack-wait.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bex",
+ "hook_score": 3,
+ "batch": 2,
+ "version": "v2"
+}

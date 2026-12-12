@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Passed on a charger. Ready for real use?
+
+2
+00:00:04,500 --> 00:00:11,700
+A charger test passed. Check the sealed device using its actual power source too.
+
+3
+00:00:11,700 --> 00:00:18,600
+Low power delays the update until the supply can support the whole attempt.
+
+4
+00:00:18,600 --> 00:00:25,500
+Even with enough energy, wait until important device use ends before checking again.
+
+5
+00:00:25,500 --> 00:00:31,800
+Check the update's result on the power the device actually uses.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

@@ -1,0 +1,56 @@
+{
+ "id": "capture-the-rail-at-the-sensor",
+ "module": "design-methodology",
+ "language": "en",
+ "title": "Capture the Rail at the Sensor",
+ "description": "Measure at the sensor supply pin. Start by comparing the full expected rail range, including regulator tolerance, with the recommended operating range. Capture the boot ramp and peak. Check the transient against the applicable stress limits, check the startup requirements and verify when readings can begin. Capture the rail going into and out of sleep. Check the lowest point and the supply limits that apply in each state. A short transmit dip can take the sensor outside its specified operating range even when the voltage before and after the burst is close to nominal. After a low-voltage interruption, check the recovery and startup conditions and verify that firmware resumes valid sensor readings. Keep the supply claim open until the board captures meet the actual part limits and the recovery check confirms valid readings.\n\nRead the chapter: https://iotclass.org/design-methodology/spec-sheet-fundamentals.html\nInteractive animation: https://iotclass.org/animations/capture-the-rail-at-the-sensor.html",
+ "chapter_link": "https://iotclass.org/design-methodology/spec-sheet-fundamentals.html",
+ "animation_link": "https://iotclass.org/animations/capture-the-rail-at-the-sensor.html",
+ "playlist": "IoT Class: design-methodology",
+ "thumbnail": "capture-the-rail-at-the-sensor-16x9-thumb.png",
+ "source_ref": "MD-11319",
+ "platforms": {
+  "youtube": {
+   "file": "capture-the-rail-at-the-sensor-16x9.mp4",
+   "captions": "capture-the-rail-at-the-sensor-16x9.srt",
+   "title": "Capture the Rail at the Sensor",
+   "description": "Measure at the sensor supply pin. Start by comparing the full expected rail range, including regulator tolerance, with the recommended operating range. Capture the boot ramp and peak. Check the transient against the applicable stress limits, check the startup requirements and verify when readings can begin. Capture the rail going into and out of sleep. Check the lowest point and the supply limits that apply in each state. A short transmit dip can take the sensor outside its specified operating range even when the voltage before and after the burst is close to nominal. After a low-voltage interruption, check the recovery and startup conditions and verify that firmware resumes valid sensor readings. Keep the supply claim open until the board captures meet the actual part limits and the recovery check confirms valid readings.\n\nRead the chapter: https://iotclass.org/design-methodology/spec-sheet-fundamentals.html\nInteractive animation: https://iotclass.org/animations/capture-the-rail-at-the-sensor.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology"
+   ],
+   "playlist": "IoT Class: design-methodology",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "capture-the-rail-at-the-sensor-9x16.mp4",
+   "captions": "capture-the-rail-at-the-sensor-9x16.srt",
+   "title": "Capture the Rail at the Sensor #Shorts",
+   "description": "Measure at the sensor supply pin. Start by comparing the full expected rail range, including regulator tolerance, with the recommended operating range. Capture the boot ramp and peak. Check the transient against the applicable stress limits, check the startup requirements and verify when readings can begin. Capture the rail going into and out of sleep. Check the lowest point and the supply limits that apply in each state. A short transmit dip can take the sensor outside its specified operating range even when the voltage before and after the burst is close to nominal. After a low-voltage interruption, check the recovery and startup conditions and verify that firmware resumes valid sensor readings. Keep the supply claim open until the board captures meet the actual part limits and the recovery check confirms valid readings.\n\nRead the chapter: https://iotclass.org/design-methodology/spec-sheet-fundamentals.html\nInteractive animation: https://iotclass.org/animations/capture-the-rail-at-the-sensor.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "capture-the-rail-at-the-sensor-9x16.mp4",
+   "caption": "Capture the Rail at the Sensor #IoT #InternetOfThings #IoTClass #DesignMethodology https://iotclass.org/design-methodology/spec-sheet-fundamentals.html"
+  },
+  "instagram_reels": {
+   "file": "capture-the-rail-at-the-sensor-9x16.mp4",
+   "caption": "Capture the Rail at the Sensor\n\nMeasure at the sensor supply pin. Start by comparing the full expected rail range, including regulator tolerance, with the recommended operating range. Capture the boot ramp and peak. Check the transient against the applicable stress limits, check the startup requirements and verify when readings can begin. Capture the rail going into and out of sleep. Check the lowest point and the supply limits that apply in each state. A short transmit dip can take the sensor outside its specified operating range even when the voltage before and after the burst is close to nominal. After a low-voltage interruption, check the recovery and startup conditions and verify that firmware resumes valid sensor readings. Keep the supply claim open until the board captures meet the actual part limits and the recovery check confirms valid readings.\n\n#IoT #InternetOfThings #IoTClass #DesignMethodology\nChapter link: https://iotclass.org/design-methodology/spec-sheet-fundamentals.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

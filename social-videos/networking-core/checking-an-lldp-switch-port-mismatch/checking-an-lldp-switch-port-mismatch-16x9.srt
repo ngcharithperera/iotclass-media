@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:07,750
+The cable map records the switch and port where the gateway is expected to connect.
+
+2
+00:00:07,750 --> 00:00:15,500
+The gateway can read the switch identity and sending port from the switch's LLDP advertisement.
+
+3
+00:00:15,500 --> 00:00:22,900
+The cable has moved. Read a fresh advertisement to check where it now ends.
+
+4
+00:00:22,900 --> 00:00:31,350
+The switch identity still matches the plan. The advertised port shows where the gateway is now connected.
+
+5
+00:00:31,350 --> 00:00:40,350
+LLDP identifies the neighboring switch port. Check application health separately by testing whether the gateway's data reaches the application.

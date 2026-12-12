@@ -1,0 +1,112 @@
+{
+ "slug": "locate-a-radio-burst-brownout",
+ "hook": "Can a daily power estimate miss a sudden shutdown?",
+ "beats": [
+  {
+   "text": "A daily estimate shows charge use; a voltage trace shows if the device can keep running.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "supply-voltage trace"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Daily use"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Voltage trace"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "With a full power source, the device stays running during a burst of radio activity.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "radio",
+    "current"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Full source"
+     },
+     {
+      "icon": "wifi",
+      "label": "Radio burst"
+     },
+     {
+      "icon": "check",
+      "label": "Keeps running"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "In this test, a near-empty source dips too low during the burst, resetting the device before sending finishes.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "brownout threshold",
+    "transmission"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Nearly empty"
+     },
+     {
+      "icon": "wifi",
+      "label": "Radio burst"
+     },
+     {
+      "icon": "cross",
+      "label": "Sending interrupted"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Test whether a nearly empty power source can keep the device running during short bursts.",
+  "cites": [
+   3,
+   5
+  ],
+  "key_terms": [
+   "peak test",
+   "bursts"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/device-power-budgets.html"
+ },
+ "meta": {
+  "title": "When a Radio Burst Resets a Device",
+  "description": "See why a device can reset during a radio burst when its power source is nearly empty, even when a daily estimate looks useful.",
+  "tags": [
+   "power",
+   "battery",
+   "radio",
+   "devices",
+   "brownout",
+   "testing"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "A sudden shutdown is easy to picture, and the question raises a clear puzzle, though it is not especially surprising.",
+ "batch": 1
+}

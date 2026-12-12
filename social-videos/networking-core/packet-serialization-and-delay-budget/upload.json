@@ -1,0 +1,56 @@
+{
+ "id": "packet-serialization-and-delay-budget",
+ "module": "networking-core",
+ "language": "en",
+ "title": "Packet Serialization and the Delay Budget",
+ "description": "Count all the bits placed on the link, including any header bits. At 100 Mbps, putting the complete packet onto the link takes 8 µs. The faster link saves 7.2 µs of serialization for the same packet. The 100 m cable keeps the same propagation time when the link rate changes. Queueing is the largest component in this loaded-path example. A faster link may relieve queues. Measure the dominant delay and test the remedy under load.\n\nRead the chapter: https://iotclass.org/networking-core/network-lab-calculations-experiments.html\nInteractive animation: https://iotclass.org/animations/packet-serialization-and-delay-budget.html",
+ "chapter_link": "https://iotclass.org/networking-core/network-lab-calculations-experiments.html",
+ "animation_link": "https://iotclass.org/animations/packet-serialization-and-delay-budget.html",
+ "playlist": "IoT Class: networking-core",
+ "thumbnail": "packet-serialization-and-delay-budget-16x9-thumb.png",
+ "source_ref": "MD-11114",
+ "platforms": {
+  "youtube": {
+   "file": "packet-serialization-and-delay-budget-16x9.mp4",
+   "captions": "packet-serialization-and-delay-budget-16x9.srt",
+   "title": "Packet Serialization and the Delay Budget",
+   "description": "Count all the bits placed on the link, including any header bits. At 100 Mbps, putting the complete packet onto the link takes 8 µs. The faster link saves 7.2 µs of serialization for the same packet. The 100 m cable keeps the same propagation time when the link rate changes. Queueing is the largest component in this loaded-path example. A faster link may relieve queues. Measure the dominant delay and test the remedy under load.\n\nRead the chapter: https://iotclass.org/networking-core/network-lab-calculations-experiments.html\nInteractive animation: https://iotclass.org/animations/packet-serialization-and-delay-budget.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore"
+   ],
+   "playlist": "IoT Class: networking-core",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "packet-serialization-and-delay-budget-9x16.mp4",
+   "captions": "packet-serialization-and-delay-budget-9x16.srt",
+   "title": "Packet Serialization and the Delay Budget #Shorts",
+   "description": "Count all the bits placed on the link, including any header bits. At 100 Mbps, putting the complete packet onto the link takes 8 µs. The faster link saves 7.2 µs of serialization for the same packet. The 100 m cable keeps the same propagation time when the link rate changes. Queueing is the largest component in this loaded-path example. A faster link may relieve queues. Measure the dominant delay and test the remedy under load.\n\nRead the chapter: https://iotclass.org/networking-core/network-lab-calculations-experiments.html\nInteractive animation: https://iotclass.org/animations/packet-serialization-and-delay-budget.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "packet-serialization-and-delay-budget-9x16.mp4",
+   "caption": "Packet Serialization and the Delay Budget #IoT #InternetOfThings #IoTClass #NetworkingCore https://iotclass.org/networking-core/network-lab-calculations-experiments.html"
+  },
+  "instagram_reels": {
+   "file": "packet-serialization-and-delay-budget-9x16.mp4",
+   "caption": "Packet Serialization and the Delay Budget\n\nCount all the bits placed on the link, including any header bits. At 100 Mbps, putting the complete packet onto the link takes 8 µs. The faster link saves 7.2 µs of serialization for the same packet. The 100 m cable keeps the same propagation time when the link rate changes. Queueing is the largest component in this loaded-path example. A faster link may relieve queues. Measure the dominant delay and test the remedy under load.\n\n#IoT #InternetOfThings #IoTClass #NetworkingCore\nChapter link: https://iotclass.org/networking-core/network-lab-calculations-experiments.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

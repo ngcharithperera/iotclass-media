@@ -1,0 +1,56 @@
+{
+ "id": "trace-tested-sample-to-supplied-lot",
+ "module": "security-threats",
+ "language": "en",
+ "title": "Trace a tested chip to its supplied lot",
+ "description": "A receiving test passed. Which supplied parts can the report tell us about? The hand-off record documents the claimed supplier and delivery. The controlled bill of materials independently identifies the approved part. The model matches. What record would show whether Sample Cedar came from Lot Ash? The receiving sampling record traces Sample Cedar to Lot Ash. The pass still applies only to the sampled chip in the reported test. The hash match supports the firmware image check. The receiving sampling record traces the chip to its lot. Document the claimed source, the receiving link, and the test scope separately. A pass can leave a trigger unexercised or an effect unobserved.\n\nRead the chapter: https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html\nInteractive animation: https://iotclass.org/animations/trace-tested-sample-to-supplied-lot.html",
+ "chapter_link": "https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html",
+ "animation_link": "https://iotclass.org/animations/trace-tested-sample-to-supplied-lot.html",
+ "playlist": "IoT Class: security-threats",
+ "thumbnail": "trace-tested-sample-to-supplied-lot-16x9-thumb.png",
+ "source_ref": "MD-11436",
+ "platforms": {
+  "youtube": {
+   "file": "trace-tested-sample-to-supplied-lot-16x9.mp4",
+   "captions": "trace-tested-sample-to-supplied-lot-16x9.srt",
+   "title": "Trace a tested chip to its supplied lot",
+   "description": "A receiving test passed. Which supplied parts can the report tell us about? The hand-off record documents the claimed supplier and delivery. The controlled bill of materials independently identifies the approved part. The model matches. What record would show whether Sample Cedar came from Lot Ash? The receiving sampling record traces Sample Cedar to Lot Ash. The pass still applies only to the sampled chip in the reported test. The hash match supports the firmware image check. The receiving sampling record traces the chip to its lot. Document the claimed source, the receiving link, and the test scope separately. A pass can leave a trigger unexercised or an effect unobserved.\n\nRead the chapter: https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html\nInteractive animation: https://iotclass.org/animations/trace-tested-sample-to-supplied-lot.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats"
+   ],
+   "playlist": "IoT Class: security-threats",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "trace-tested-sample-to-supplied-lot-9x16.mp4",
+   "captions": "trace-tested-sample-to-supplied-lot-9x16.srt",
+   "title": "Trace a tested chip to its supplied lot #Shorts",
+   "description": "A receiving test passed. Which supplied parts can the report tell us about? The hand-off record documents the claimed supplier and delivery. The controlled bill of materials independently identifies the approved part. The model matches. What record would show whether Sample Cedar came from Lot Ash? The receiving sampling record traces Sample Cedar to Lot Ash. The pass still applies only to the sampled chip in the reported test. The hash match supports the firmware image check. The receiving sampling record traces the chip to its lot. Document the claimed source, the receiving link, and the test scope separately. A pass can leave a trigger unexercised or an effect unobserved.\n\nRead the chapter: https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html\nInteractive animation: https://iotclass.org/animations/trace-tested-sample-to-supplied-lot.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "trace-tested-sample-to-supplied-lot-9x16.mp4",
+   "caption": "Trace a tested chip to its supplied lot #IoT #InternetOfThings #IoTClass #SecurityThreats https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html"
+  },
+  "instagram_reels": {
+   "file": "trace-tested-sample-to-supplied-lot-9x16.mp4",
+   "caption": "Trace a tested chip to its supplied lot\n\nA receiving test passed. Which supplied parts can the report tell us about? The hand-off record documents the claimed supplier and delivery. The controlled bill of materials independently identifies the approved part. The model matches. What record would show whether Sample Cedar came from Lot Ash? The receiving sampling record traces Sample Cedar to Lot Ash. The pass still applies only to the sampled chip in the reported test. The hash match supports the firmware image check. The receiving sampling record traces the chip to its lot. Document the claimed source, the receiving link, and the test scope separately. A pass can leave a trigger unexercised or an effect unobserved.\n\n#IoT #InternetOfThings #IoTClass #SecurityThreats\nChapter link: https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

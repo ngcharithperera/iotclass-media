@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Different links, same relay: can both routes still fail?
+
+2
+00:00:04,500 --> 00:00:11,700
+Different links can still use the same relay, a device that passes messages along.
+
+3
+00:00:11,700 --> 00:00:18,600
+If that relay fails, both routes stop, even when they use different links.
+
+4
+00:00:18,600 --> 00:00:25,200
+Separate relays help, but a shared dependency can still stop both routes.
+
+5
+00:00:25,200 --> 00:00:32,100
+A backup helps only if it avoids failures that can stop both routes.
+
+6
+00:00:32,100 --> 00:00:36,100
+Read the full lesson on iotclass.org

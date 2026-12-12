@@ -1,0 +1,56 @@
+{
+ "id": "repeated-psg-validation-for-sleep-trends",
+ "module": "apps-connected-health",
+ "language": "en",
+ "title": "Repeated PSG Validation for Sleep Trends",
+ "description": "The laboratory study compares epoch labels against PSG for one night per participant. The match rate answers a nightly classification question. Define the output first. Here it is the change in total sleep time from the preceding week, calculated separately from band and repeated PSG measurements. Compare the paired changes across people and conditions. Report bias, limits of agreement and uncertainty, and look for discrepancies that recur for particular people, stages or conditions. The same estimated change can lead to different decisions. If plausible changes fall on both sides of the threshold, this evidence leaves the intended action unresolved. The single-night evidence supports a bounded report on nightly estimates under the tested conditions. Weekly trends require repeated PSG validation.\n\nRead the chapter: https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html\nInteractive animation: https://iotclass.org/animations/repeated-psg-validation-for-sleep-trends.html",
+ "chapter_link": "https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html",
+ "animation_link": "https://iotclass.org/animations/repeated-psg-validation-for-sleep-trends.html",
+ "playlist": "IoT Class: apps-connected-health",
+ "thumbnail": "repeated-psg-validation-for-sleep-trends-16x9-thumb.png",
+ "source_ref": "MD-11244",
+ "platforms": {
+  "youtube": {
+   "file": "repeated-psg-validation-for-sleep-trends-16x9.mp4",
+   "captions": "repeated-psg-validation-for-sleep-trends-16x9.srt",
+   "title": "Repeated PSG Validation for Sleep Trends",
+   "description": "The laboratory study compares epoch labels against PSG for one night per participant. The match rate answers a nightly classification question. Define the output first. Here it is the change in total sleep time from the preceding week, calculated separately from band and repeated PSG measurements. Compare the paired changes across people and conditions. Report bias, limits of agreement and uncertainty, and look for discrepancies that recur for particular people, stages or conditions. The same estimated change can lead to different decisions. If plausible changes fall on both sides of the threshold, this evidence leaves the intended action unresolved. The single-night evidence supports a bounded report on nightly estimates under the tested conditions. Weekly trends require repeated PSG validation.\n\nRead the chapter: https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html\nInteractive animation: https://iotclass.org/animations/repeated-psg-validation-for-sleep-trends.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AppsConnectedHealth"
+   ],
+   "playlist": "IoT Class: apps-connected-health",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "repeated-psg-validation-for-sleep-trends-9x16.mp4",
+   "captions": "repeated-psg-validation-for-sleep-trends-9x16.srt",
+   "title": "Repeated PSG Validation for Sleep Trends #Shorts",
+   "description": "The laboratory study compares epoch labels against PSG for one night per participant. The match rate answers a nightly classification question. Define the output first. Here it is the change in total sleep time from the preceding week, calculated separately from band and repeated PSG measurements. Compare the paired changes across people and conditions. Report bias, limits of agreement and uncertainty, and look for discrepancies that recur for particular people, stages or conditions. The same estimated change can lead to different decisions. If plausible changes fall on both sides of the threshold, this evidence leaves the intended action unresolved. The single-night evidence supports a bounded report on nightly estimates under the tested conditions. Weekly trends require repeated PSG validation.\n\nRead the chapter: https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html\nInteractive animation: https://iotclass.org/animations/repeated-psg-validation-for-sleep-trends.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AppsConnectedHealth",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "repeated-psg-validation-for-sleep-trends-9x16.mp4",
+   "caption": "Repeated PSG Validation for Sleep Trends #IoT #InternetOfThings #IoTClass #AppsConnectedHealth https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html"
+  },
+  "instagram_reels": {
+   "file": "repeated-psg-validation-for-sleep-trends-9x16.mp4",
+   "caption": "Repeated PSG Validation for Sleep Trends\n\nThe laboratory study compares epoch labels against PSG for one night per participant. The match rate answers a nightly classification question. Define the output first. Here it is the change in total sleep time from the preceding week, calculated separately from band and repeated PSG measurements. Compare the paired changes across people and conditions. Report bias, limits of agreement and uncertainty, and look for discrepancies that recur for particular people, stages or conditions. The same estimated change can lead to different decisions. If plausible changes fall on both sides of the threshold, this evidence leaves the intended action unresolved. The single-night evidence supports a bounded report on nightly estimates under the tested conditions. Weekly trends require repeated PSG validation.\n\n#IoT #InternetOfThings #IoTClass #AppsConnectedHealth\nChapter link: https://iotclass.org/apps-connected-health/application-domains-wearables-validation-design.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

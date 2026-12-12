@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,800
+Both designs require a role check and approval before a configuration change can proceed. Who controls those decisions?
+
+2
+00:00:08,800 --> 00:00:16,900
+Trace who can change each rule. In the shared design, the same account administers both controls.
+
+3
+00:00:16,900 --> 00:00:25,900
+This test request has a permitted role and lacks approval. Both designs deny the change under their starting policies.
+
+4
+00:00:25,900 --> 00:00:34,900
+Losing trust in the same account puts both shared rules in doubt. In the separate design, the approval rule is outside that account’s authority.
+
+5
+00:00:34,900 --> 00:00:43,900
+Under the tested policy states, the missing approval matters only where the approval requirement is still enforced. The separate gate denies the change.
+
+6
+00:00:43,900 --> 00:00:52,900
+Use policy ownership, audit records, and test results to support the claim. Then check whether another dependency could still affect both controls.

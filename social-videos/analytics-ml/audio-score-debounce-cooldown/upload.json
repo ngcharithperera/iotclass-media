@@ -1,0 +1,56 @@
+{
+ "id": "audio-score-debounce-cooldown",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Following Audio Debounce and Cooldown",
+ "description": "The dots show when decision scores are available. The event rule checks them in time order. An above-threshold score starts the check. A score at or below the line resets it. At the next qualifying decision score after the duration elapses, the device reports and starts cooldown. Cooldown suppresses a repeat report even when the scores could otherwise pass debounce. Cooldown expires with the score below threshold. A fresh run starts debounce, confirms another report and starts another cooldown.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-audio-features.html\nInteractive animation: https://iotclass.org/animations/audio-score-debounce-cooldown.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-audio-features.html",
+ "animation_link": "https://iotclass.org/animations/audio-score-debounce-cooldown.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "audio-score-debounce-cooldown-16x9-thumb.png",
+ "source_ref": "MD-11237",
+ "platforms": {
+  "youtube": {
+   "file": "audio-score-debounce-cooldown-16x9.mp4",
+   "captions": "audio-score-debounce-cooldown-16x9.srt",
+   "title": "Following Audio Debounce and Cooldown",
+   "description": "The dots show when decision scores are available. The event rule checks them in time order. An above-threshold score starts the check. A score at or below the line resets it. At the next qualifying decision score after the duration elapses, the device reports and starts cooldown. Cooldown suppresses a repeat report even when the scores could otherwise pass debounce. Cooldown expires with the score below threshold. A fresh run starts debounce, confirms another report and starts another cooldown.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-audio-features.html\nInteractive animation: https://iotclass.org/animations/audio-score-debounce-cooldown.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "audio-score-debounce-cooldown-9x16.mp4",
+   "captions": "audio-score-debounce-cooldown-9x16.srt",
+   "title": "Following Audio Debounce and Cooldown #Shorts",
+   "description": "The dots show when decision scores are available. The event rule checks them in time order. An above-threshold score starts the check. A score at or below the line resets it. At the next qualifying decision score after the duration elapses, the device reports and starts cooldown. Cooldown suppresses a repeat report even when the scores could otherwise pass debounce. Cooldown expires with the score below threshold. A fresh run starts debounce, confirms another report and starts another cooldown.\n\nRead the chapter: https://iotclass.org/analytics-ml/modeling-audio-features.html\nInteractive animation: https://iotclass.org/animations/audio-score-debounce-cooldown.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "audio-score-debounce-cooldown-9x16.mp4",
+   "caption": "Following Audio Debounce and Cooldown #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/modeling-audio-features.html"
+  },
+  "instagram_reels": {
+   "file": "audio-score-debounce-cooldown-9x16.mp4",
+   "caption": "Following Audio Debounce and Cooldown\n\nThe dots show when decision scores are available. The event rule checks them in time order. An above-threshold score starts the check. A score at or below the line resets it. At the next qualifying decision score after the duration elapses, the device reports and starts cooldown. Cooldown suppresses a repeat report even when the scores could otherwise pass debounce. Cooldown expires with the score below threshold. A fresh run starts debounce, confirms another report and starts another cooldown.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/modeling-audio-features.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

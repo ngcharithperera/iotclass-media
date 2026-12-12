@@ -1,0 +1,26 @@
+{
+ "id": "MD-11308",
+ "slug": "missed-reporting-and-stale-status",
+ "title": "When Reports Stop, What Should the Screen Show?",
+ "description": "Follow a screen from an up-to-date report to two missing reports. Decide what it should show if the next report is missing too.\n\nFull lesson: https://iotclass.org/design-methodology/design-thinking-empathize-define.html",
+ "tags": [
+  "iot",
+  "sensors",
+  "design",
+  "status",
+  "reporting",
+  "beginners"
+ ],
+ "chapter_link": "https://iotclass.org/design-methodology/design-thinking-empathize-define.html",
+ "playlist": "IoT Class: Design Methodology",
+ "language": "en",
+ "files": {
+  "landscape": "missed-reporting-and-stale-status-16x9.mp4",
+  "9x16": "missed-reporting-and-stale-status-9x16.mp4",
+  "captions": "missed-reporting-and-stale-status.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+Multiply sensors by readings per second per sensor and bytes per reading. Direct raw transport carries 3,840 bytes each second.
+
+2
+00:00:09,000 --> 00:00:18,000
+Each window spans 10 seconds of raw readings. A new window starts every 5 seconds, so some of the same readings belong to both windows.
+
+3
+00:00:18,000 --> 00:00:27,000
+Feature extraction and metadata produce about 4,800 bytes per summary. The raw readings remain in the gateway buffer for replay.
+
+4
+00:00:27,000 --> 00:00:36,000
+Divide by the 5-second stride because that is how often a summary is sent. Comparing rates in bytes per second gives about 75% lower transport demand.
+
+5
+00:00:36,000 --> 00:00:45,000
+The traffic calculation covers payload and the stated metadata. While the raw window is retained, the operator can replay it with the original timestamps, schema and versions.

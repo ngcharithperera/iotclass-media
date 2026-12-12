@@ -1,0 +1,56 @@
+{
+ "id": "locating-a-shopper-by-subtracting-beacon-range-equations",
+ "module": "ux-interfaces-location-privacy",
+ "language": "en",
+ "title": "Locating a Shopper by Subtracting Beacon Range Equations",
+ "description": "The beacon coordinates are known. The shopper’s coordinates are the unknowns. Every point on A’s circle is 5 m from A and fits its ideal range. B narrows the possibilities to the crossings. Subtracting A’s equation from B’s gives their shared x-coordinate. Subtracting A’s equation from C’s gives the y-coordinate. The resulting point lies on all three circles. Check the answer independently. Each beacon is 5 m from the marked point. Use one consistent set of ranges for the plot and equations. Here every radius is recomputed from the displayed approximate RSSI. Equation subtraction gives an estimate inside all three circles. The equal squared residuals and the differing radial gaps describe different mismatches. Validate at known site points before reporting a room or confidence bound.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-indoor-ble.html\nInteractive animation: https://iotclass.org/animations/locating-a-shopper-by-subtracting-beacon-range-equations.html",
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/location-awareness-indoor-ble.html",
+ "animation_link": "https://iotclass.org/animations/locating-a-shopper-by-subtracting-beacon-range-equations.html",
+ "playlist": "IoT Class: ux-interfaces-location-privacy",
+ "thumbnail": "locating-a-shopper-by-subtracting-beacon-range-equations-16x9-thumb.png",
+ "source_ref": "MD-11141",
+ "platforms": {
+  "youtube": {
+   "file": "locating-a-shopper-by-subtracting-beacon-range-equations-16x9.mp4",
+   "captions": "locating-a-shopper-by-subtracting-beacon-range-equations-16x9.srt",
+   "title": "Locating a Shopper by Subtracting Beacon Range Equations",
+   "description": "The beacon coordinates are known. The shopper’s coordinates are the unknowns. Every point on A’s circle is 5 m from A and fits its ideal range. B narrows the possibilities to the crossings. Subtracting A’s equation from B’s gives their shared x-coordinate. Subtracting A’s equation from C’s gives the y-coordinate. The resulting point lies on all three circles. Check the answer independently. Each beacon is 5 m from the marked point. Use one consistent set of ranges for the plot and equations. Here every radius is recomputed from the displayed approximate RSSI. Equation subtraction gives an estimate inside all three circles. The equal squared residuals and the differing radial gaps describe different mismatches. Validate at known site points before reporting a room or confidence bound.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-indoor-ble.html\nInteractive animation: https://iotclass.org/animations/locating-a-shopper-by-subtracting-beacon-range-equations.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy"
+   ],
+   "playlist": "IoT Class: ux-interfaces-location-privacy",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "locating-a-shopper-by-subtracting-beacon-range-equations-9x16.mp4",
+   "captions": "locating-a-shopper-by-subtracting-beacon-range-equations-9x16.srt",
+   "title": "Locating a Shopper by Subtracting Beacon Range Equations #Shorts",
+   "description": "The beacon coordinates are known. The shopper’s coordinates are the unknowns. Every point on A’s circle is 5 m from A and fits its ideal range. B narrows the possibilities to the crossings. Subtracting A’s equation from B’s gives their shared x-coordinate. Subtracting A’s equation from C’s gives the y-coordinate. The resulting point lies on all three circles. Check the answer independently. Each beacon is 5 m from the marked point. Use one consistent set of ranges for the plot and equations. Here every radius is recomputed from the displayed approximate RSSI. Equation subtraction gives an estimate inside all three circles. The equal squared residuals and the differing radial gaps describe different mismatches. Validate at known site points before reporting a room or confidence bound.\n\nRead the chapter: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-indoor-ble.html\nInteractive animation: https://iotclass.org/animations/locating-a-shopper-by-subtracting-beacon-range-equations.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxInterfacesLocationPrivacy",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "locating-a-shopper-by-subtracting-beacon-range-equations-9x16.mp4",
+   "caption": "Locating a Shopper by Subtracting Beacon Range Equations #IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy https://iotclass.org/ux-interfaces-location-privacy/location-awareness-indoor-ble.html"
+  },
+  "instagram_reels": {
+   "file": "locating-a-shopper-by-subtracting-beacon-range-equations-9x16.mp4",
+   "caption": "Locating a Shopper by Subtracting Beacon Range Equations\n\nThe beacon coordinates are known. The shopper’s coordinates are the unknowns. Every point on A’s circle is 5 m from A and fits its ideal range. B narrows the possibilities to the crossings. Subtracting A’s equation from B’s gives their shared x-coordinate. Subtracting A’s equation from C’s gives the y-coordinate. The resulting point lies on all three circles. Check the answer independently. Each beacon is 5 m from the marked point. Use one consistent set of ranges for the plot and equations. Here every radius is recomputed from the displayed approximate RSSI. Equation subtraction gives an estimate inside all three circles. The equal squared residuals and the differing radial gaps describe different mismatches. Validate at known site points before reporting a room or confidence bound.\n\n#IoT #InternetOfThings #IoTClass #UxInterfacesLocationPrivacy\nChapter link: https://iotclass.org/ux-interfaces-location-privacy/location-awareness-indoor-ble.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

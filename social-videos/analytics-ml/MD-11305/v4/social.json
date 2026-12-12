@@ -1,0 +1,118 @@
+{
+ "slug": "compare-batched-and-recomputed-imu-summaries",
+ "hook": "Does sending less often mean sending fewer values?",
+ "beats": [
+  {
+   "text": "Each second, the device keeps nine numbers describing motion.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "values"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Each second"
+     },
+     {
+      "icon": "device",
+      "label": "Motion"
+     },
+     {
+      "icon": "document",
+      "label": "Nine numbers"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Sending a minute's numbers together still sends all the same numbers.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "bundle"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Many numbers"
+     },
+     {
+      "icon": "packet",
+      "label": "Packed together"
+     },
+     {
+      "icon": "document",
+      "label": "Same numbers"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Instead, describe the whole minute with just nine numbers, so fewer numbers leave the device.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "raw samples"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Minute of motion"
+     },
+     {
+      "icon": "device",
+      "label": "Find nine numbers"
+     },
+     {
+      "icon": "packet",
+      "label": "Send nine"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Send fewer numbers, but check they still show the motion you need to understand.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "motion evidence"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-control-paths.html"
+ },
+ "meta": {
+  "title": "Sending Less Often: Are You Really Sending Less Data?",
+  "description": "Packing motion numbers together keeps the same amount of data. Describing a whole minute with nine numbers sends fewer values, but those numbers must still show the motion that matters.",
+  "tags": [
+   "iot",
+   "sensors",
+   "motion",
+   "data",
+   "edgecomputing",
+   "learning"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 2
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "distinguish-stopped-pump-flow-from-missing-telemetry",
+ "hook": "Is the pump running, or has its reading stopped arriving?",
+ "beats": [
+  {
+   "text": "A fresh flow reading shows the pump is running.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "flow measurement"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Flow reading"
+     },
+     {
+      "icon": "check",
+      "label": "Running"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A fresh zero flow reading shows the pump has stopped.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "zero reading"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Zero flow"
+     },
+     {
+      "icon": "cross",
+      "label": "Stopped"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A zero reading from a while ago cannot tell us whether flow is stopped now.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "flow"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Earlier zero"
+     },
+     {
+      "icon": "warning",
+      "label": "Flow unknown"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check whether the source is reporting before deciding what the pump is doing.",
+  "cites": [
+   1,
+   2,
+   4,
+   5
+  ],
+  "key_terms": [
+   "source is reporting"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/visualization/data-visualization-realtime.html"
+ },
+ "meta": {
+  "title": "Stopped Pump or Missing Readings?",
+  "description": "Learn why a zero flow reading from a while ago cannot tell you whether a pump is stopped now.",
+  "tags": [
+   "pump",
+   "flow",
+   "readings",
+   "monitoring",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, relevant question that creates curiosity about how to tell the two situations apart.",
+ "batch": 1
+}

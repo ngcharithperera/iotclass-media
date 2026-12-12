@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,450
+Start at the trigger. The alarm test requires confirmed receipt on the staff side by two seconds.
+
+2
+00:00:08,450 --> 00:00:17,450
+Check how the gateway gets power, connects onward, reports failure and can be serviced. Keep the fire door closed for both runs.
+
+3
+00:00:17,450 --> 00:00:25,550
+Send routine traffic and an urgent alarm together. Check each staff receipt against its own deadline.
+
+4
+00:00:25,550 --> 00:00:32,950
+Repeat the same traffic with the gateway off. Check staff evidence for each message.
+
+5
+00:00:32,950 --> 00:00:41,950
+The staff receipt view confirms the room report by its deadline. The alarm lacks confirmed staff-side receipt by its deadline, and a separate status panel shows uncertainty.

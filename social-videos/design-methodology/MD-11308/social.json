@@ -1,0 +1,106 @@
+{
+ "slug": "missed-reporting-and-stale-status",
+ "hook": "The screen says \u201cCurrent.\u201d What happens when reports stop?",
+ "beats": [
+  {
+   "text": "A report arrives, and the screen shows \u201cCurrent\u201d: its information is up to date.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "Current"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Report arrives"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Up to date"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "One expected report is missing, but it is too soon to label the information old.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "stale-status threshold"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Report missing"
+     },
+     {
+      "icon": "clock",
+      "label": "Still waiting"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Two reports are missing. What should the screen show if the next one is missing too?",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "status"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Two reports missing"
+     },
+     {
+      "icon": "clock",
+      "label": "Another missed?"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Show what?"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Decide when missing reports should make the screen warn that information is old.",
+  "cites": [
+   2,
+   3
+  ],
+  "key_terms": [
+   "stale-status threshold",
+   "status"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/design-methodology/design-thinking-empathize-define.html"
+ },
+ "meta": {
+  "title": "When Reports Stop, What Should the Screen Show?",
+  "description": "Follow a screen from an up-to-date report to two missing reports. Decide what it should show if the next report is missing too.",
+  "tags": [
+   "iot",
+   "sensors",
+   "design",
+   "status",
+   "reporting",
+   "beginners"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The contrast between a reassuring \u201cCurrent\u201d label and reports stopping raises a clear, relevant question that invites a swipe.",
+ "batch": 1
+}

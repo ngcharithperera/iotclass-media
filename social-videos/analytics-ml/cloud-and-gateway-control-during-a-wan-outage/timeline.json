@@ -1,0 +1,42 @@
+{
+ "slug": "cloud-and-gateway-control-during-a-wan-outage",
+ "frames": [
+  {
+   "heading": "Cloud and Gateway Control During a WAN Outage",
+   "caption": "The cold-store sensor reports 7.8 °C. Both designs must decide what to do about the same 5 °C limit.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Cloud and Gateway Control During a WAN Outage",
+   "caption": "With the WAN up, the cloud rule can compare the reading with the limit and return a compressor command.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Cloud and Gateway Control During a WAN Outage",
+   "caption": "The gateway can make the same threshold decision locally and send evidence separately for cloud analytics.",
+   "start": 18,
+   "end": 26.1
+  },
+  {
+   "heading": "Cloud and Gateway Control During a WAN Outage",
+   "caption": "During the outage, the next reading is still 7.8 °C, above the 5 °C limit. Which lane can deliver a compressor decision for this reading?",
+   "start": 26.1,
+   "end": 35.1
+  },
+  {
+   "heading": "Cloud and Gateway Control During a WAN Outage",
+   "caption": "The WAN outage blocks the cloud path. That design needs a safe fallback for this reading. The gateway issues a local decision and can buffer its evidence.",
+   "start": 35.1,
+   "end": 44.1
+  },
+  {
+   "heading": "Cloud and Gateway Control During a WAN Outage",
+   "caption": "When the WAN returns, replay delivers the buffered evidence. The compressor decision already happened locally.",
+   "start": 44.1,
+   "end": 51.85
+  }
+ ],
+ "title": "Cloud and Gateway Control During a WAN Outage"
+}

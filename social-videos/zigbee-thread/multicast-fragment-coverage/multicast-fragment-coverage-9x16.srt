@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,100
+Multicast sends the same datagram toward multiple receivers. Each receiver has to rebuild its own copy.
+
+2
+00:00:08,100 --> 00:00:16,200
+Receiver A accepts the start. In this fixture the start is lost on Receiver B’s path.
+
+3
+00:00:16,200 --> 00:00:25,200
+The later fragment reaches Receiver B, which can start a bounded reassembly context even though the start is missing. Each receiver now lacks a different range.
+
+4
+00:00:25,200 --> 00:00:32,250
+Each receiver is missing a required range. Neither passes a datagram to IPv6.
+
+5
+00:00:32,250 --> 00:00:41,250
+Receiver A’s wait started earlier, so its partial state expires first. Receiver B is still waiting for the start.
+
+6
+00:00:41,250 --> 00:00:49,350
+Receiver B’s partial state also expires. Approve multicast only within the tested payload and recovery boundary.

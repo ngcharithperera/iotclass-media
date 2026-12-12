@@ -1,0 +1,27 @@
+{
+ "id": "MD-11257",
+ "slug": "sign-in-and-report-permission-review",
+ "title": "Signing In and Reading a Report: Two Different Checks",
+ "description": "See how signing in checks who you are, permissions allow a report read, and a fresh check confirms access was removed.\n\nFull lesson: https://iotclass.org/cloud-computing/cloud-security-fundamentals.html",
+ "tags": [
+  "security",
+  "signin",
+  "permissions",
+  "identity",
+  "cloud",
+  "access"
+ ],
+ "chapter_link": "https://iotclass.org/cloud-computing/cloud-security-fundamentals.html",
+ "playlist": "IoT Class: Cloud Computing",
+ "language": "en",
+ "files": {
+  "landscape": "sign-in-and-report-permission-review-16x9.mp4",
+  "9x16": "sign-in-and-report-permission-review-9x16.mp4",
+  "captions": "sign-in-and-report-permission-review.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "cloud-clara",
+ "hook_score": 3,
+ "batch": 2,
+ "version": "v2"
+}

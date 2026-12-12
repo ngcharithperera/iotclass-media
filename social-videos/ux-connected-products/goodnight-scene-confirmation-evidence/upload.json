@@ -1,0 +1,56 @@
+{
+ "id": "goodnight-scene-confirmation-evidence",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Goodnight Scene Confirmation Evidence",
+ "description": "Goodnight has been accepted. The preview shows the intended actions, and the outcome column is waiting for evidence. The hub has sent the lock command. It still needs evidence of the resulting lock state. The other actions have their own outcome evidence. What can the hub report while lock confirmation is pending? The reporting deadline has passed without lock confirmation. Check the door before relying on the scene. Support can trace the lock command and see that this run has no report confirming the door’s physical state.\n\nRead the chapter: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html\nInteractive animation: https://iotclass.org/animations/goodnight-scene-confirmation-evidence.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/semantic-mapping-risks.html",
+ "animation_link": "https://iotclass.org/animations/goodnight-scene-confirmation-evidence.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "goodnight-scene-confirmation-evidence-16x9-thumb.png",
+ "source_ref": "MD-11294",
+ "platforms": {
+  "youtube": {
+   "file": "goodnight-scene-confirmation-evidence-16x9.mp4",
+   "captions": "goodnight-scene-confirmation-evidence-16x9.srt",
+   "title": "Goodnight Scene Confirmation Evidence",
+   "description": "Goodnight has been accepted. The preview shows the intended actions, and the outcome column is waiting for evidence. The hub has sent the lock command. It still needs evidence of the resulting lock state. The other actions have their own outcome evidence. What can the hub report while lock confirmation is pending? The reporting deadline has passed without lock confirmation. Check the door before relying on the scene. Support can trace the lock command and see that this run has no report confirming the door’s physical state.\n\nRead the chapter: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html\nInteractive animation: https://iotclass.org/animations/goodnight-scene-confirmation-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "goodnight-scene-confirmation-evidence-9x16.mp4",
+   "captions": "goodnight-scene-confirmation-evidence-9x16.srt",
+   "title": "Goodnight Scene Confirmation Evidence #Shorts",
+   "description": "Goodnight has been accepted. The preview shows the intended actions, and the outcome column is waiting for evidence. The hub has sent the lock command. It still needs evidence of the resulting lock state. The other actions have their own outcome evidence. What can the hub report while lock confirmation is pending? The reporting deadline has passed without lock confirmation. Check the door before relying on the scene. Support can trace the lock command and see that this run has no report confirming the door’s physical state.\n\nRead the chapter: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html\nInteractive animation: https://iotclass.org/animations/goodnight-scene-confirmation-evidence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "goodnight-scene-confirmation-evidence-9x16.mp4",
+   "caption": "Goodnight Scene Confirmation Evidence #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/semantic-mapping-risks.html"
+  },
+  "instagram_reels": {
+   "file": "goodnight-scene-confirmation-evidence-9x16.mp4",
+   "caption": "Goodnight Scene Confirmation Evidence\n\nGoodnight has been accepted. The preview shows the intended actions, and the outcome column is waiting for evidence. The hub has sent the lock command. It still needs evidence of the resulting lock state. The other actions have their own outcome evidence. What can the hub report while lock confirmation is pending? The reporting deadline has passed without lock confirmation. Check the door before relying on the scene. Support can trace the lock command and see that this run has no report confirming the door’s physical state.\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "repeated-psg-validation-for-sleep-trends",
+ "frames": [
+  {
+   "heading": "Inspect the single-night comparison",
+   "caption": "The laboratory study compares epoch labels against PSG for one night per participant. The match rate answers a nightly classification question.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Pair nights in adjacent weeks",
+   "caption": "Define the output first. Here it is the change in total sleep time from the preceding week, calculated separately from band and repeated PSG measurements.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Compare paired changes across participants",
+   "caption": "Compare the paired changes across people and conditions. Report bias, limits of agreement and uncertainty, and look for discrepancies that recur for particular people, stages or conditions.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Compare predictive intervals at the same estimate",
+   "caption": "The same estimated change can lead to different decisions. If plausible changes fall on both sides of the threshold, this evidence leaves the intended action unresolved.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Scope the claim to the evidence",
+   "caption": "The single-night evidence supports a bounded report on nightly estimates under the tested conditions. Weekly trends require repeated PSG validation.",
+   "start": 36,
+   "end": 45
+  }
+ ],
+ "title": "Repeated PSG Validation for Sleep Trends"
+}

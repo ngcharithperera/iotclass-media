@@ -1,0 +1,56 @@
+{
+ "id": "locate-a-radio-burst-brownout",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Locate a Radio Burst Brownout",
+ "description": "The daily budget estimates charge use across the planned workload. The supply-voltage trace shows whether the board can stay running at each moment. The radio draws a burst of current. The device rail stays above its brownout threshold with the full source. Predict what changes as the source nears empty. At the same scheduled burst, the near-empty source sags below the brownout threshold in this run. The device resets before transmission completes. Which observation fails the peak test? The monitored rail dipped below the threshold long enough for the device to reset during the transmission. Repeat the peak test under the stated source conditions. Capture brief bursts and long quiet periods, and test simultaneous loads when the device allows them.\n\nRead the chapter: https://iotclass.org/ux-connected-products/device-power-budgets.html\nInteractive animation: https://iotclass.org/animations/locate-a-radio-burst-brownout.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/device-power-budgets.html",
+ "animation_link": "https://iotclass.org/animations/locate-a-radio-burst-brownout.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "locate-a-radio-burst-brownout-16x9-thumb.png",
+ "source_ref": "MD-11287",
+ "platforms": {
+  "youtube": {
+   "file": "locate-a-radio-burst-brownout-16x9.mp4",
+   "captions": "locate-a-radio-burst-brownout-16x9.srt",
+   "title": "Locate a Radio Burst Brownout",
+   "description": "The daily budget estimates charge use across the planned workload. The supply-voltage trace shows whether the board can stay running at each moment. The radio draws a burst of current. The device rail stays above its brownout threshold with the full source. Predict what changes as the source nears empty. At the same scheduled burst, the near-empty source sags below the brownout threshold in this run. The device resets before transmission completes. Which observation fails the peak test? The monitored rail dipped below the threshold long enough for the device to reset during the transmission. Repeat the peak test under the stated source conditions. Capture brief bursts and long quiet periods, and test simultaneous loads when the device allows them.\n\nRead the chapter: https://iotclass.org/ux-connected-products/device-power-budgets.html\nInteractive animation: https://iotclass.org/animations/locate-a-radio-burst-brownout.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "locate-a-radio-burst-brownout-9x16.mp4",
+   "captions": "locate-a-radio-burst-brownout-9x16.srt",
+   "title": "Locate a Radio Burst Brownout #Shorts",
+   "description": "The daily budget estimates charge use across the planned workload. The supply-voltage trace shows whether the board can stay running at each moment. The radio draws a burst of current. The device rail stays above its brownout threshold with the full source. Predict what changes as the source nears empty. At the same scheduled burst, the near-empty source sags below the brownout threshold in this run. The device resets before transmission completes. Which observation fails the peak test? The monitored rail dipped below the threshold long enough for the device to reset during the transmission. Repeat the peak test under the stated source conditions. Capture brief bursts and long quiet periods, and test simultaneous loads when the device allows them.\n\nRead the chapter: https://iotclass.org/ux-connected-products/device-power-budgets.html\nInteractive animation: https://iotclass.org/animations/locate-a-radio-burst-brownout.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "locate-a-radio-burst-brownout-9x16.mp4",
+   "caption": "Locate a Radio Burst Brownout #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/device-power-budgets.html"
+  },
+  "instagram_reels": {
+   "file": "locate-a-radio-burst-brownout-9x16.mp4",
+   "caption": "Locate a Radio Burst Brownout\n\nThe daily budget estimates charge use across the planned workload. The supply-voltage trace shows whether the board can stay running at each moment. The radio draws a burst of current. The device rail stays above its brownout threshold with the full source. Predict what changes as the source nears empty. At the same scheduled burst, the near-empty source sags below the brownout threshold in this run. The device resets before transmission completes. Which observation fails the peak test? The monitored rail dipped below the threshold long enough for the device to reset during the transmission. Repeat the peak test under the stated source conditions. Capture brief bursts and long quiet periods, and test simultaneous loads when the device allows them.\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/device-power-budgets.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

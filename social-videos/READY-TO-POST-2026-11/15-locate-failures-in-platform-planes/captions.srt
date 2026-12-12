@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Why can someone read building data but not change it?
+
+2
+00:00:04,500 --> 00:00:11,400
+A worker can read building data, but their permissions block a setting change.
+
+3
+00:00:11,400 --> 00:00:18,300
+A command can be blocked when the device's status is out of date.
+
+4
+00:00:18,300 --> 00:00:25,200
+Disabling a worker's account stops their access, while the device connection keeps reporting.
+
+5
+00:00:25,200 --> 00:00:31,200
+Find where the failure happened and check what still works.
+
+6
+00:00:31,200 --> 00:00:35,200
+Read the full lesson on iotclass.org

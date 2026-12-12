@@ -1,0 +1,42 @@
+{
+ "slug": "tpl5110-verified-commit-and-forced-off",
+ "frames": [
+  {
+   "heading": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "caption": "With the load disconnected, account for the timer, switch leakage and any intentionally retained domain.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "caption": "DRV low powers the load. The MCU starts from reset and rebuilds the state it needs without retained RAM.",
+   "start": 7.75,
+   "end": 16.75
+  },
+  {
+   "heading": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "caption": "Keep DONE low until required work survives switched-rail removal and outputs are safe. Bound retries and record failed delivery.",
+   "start": 16.75,
+   "end": 25.75
+  },
+  {
+   "heading": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "caption": "A clean DONE rising edge causes normal power removal. A hang produces no DONE edge.",
+   "start": 25.75,
+   "end": 33.5
+  },
+  {
+   "heading": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "caption": "In repeating timer mode, missing DONE leads to forced-off. DRV goes high before the load rail falls, about 50 ms before the next scheduled wake.",
+   "start": 33.5,
+   "end": 42.5
+  },
+  {
+   "heading": "TPL5110 Wake, Verified Commit and Power Cutoff",
+   "caption": "Allow time for legitimate cold boot, sensing and retries. When the application requires an earlier safe response, design and verify an independent watchdog action. Record wake-to-DONE and wake-to-forced-off in the fault test.",
+   "start": 42.5,
+   "end": 51.5
+  }
+ ],
+ "title": "TPL5110 Wake, Verified Commit and Power Cutoff"
+}

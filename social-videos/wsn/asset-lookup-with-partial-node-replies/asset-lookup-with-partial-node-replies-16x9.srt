@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,450
+At an earlier time, the North node saw the tool in this zone and saved the observation.
+
+2
+00:00:08,450 --> 00:00:16,550
+The gateway asks the fixed nodes in the selected zone for stored evidence about the tag.
+
+3
+00:00:16,550 --> 00:00:25,550
+The North node replies now with an earlier sighting. The reply time tells us when the gateway received the message.
+
+4
+00:00:25,550 --> 00:00:34,550
+The sighting tells us where the tool was seen earlier. The missing reply leaves part of the zone unchecked, so its present position is unknown.
+
+5
+00:00:34,550 --> 00:00:43,550
+The North node replied without a stored match. The South node did not reply, so we still cannot say whether the tool is in the zone.

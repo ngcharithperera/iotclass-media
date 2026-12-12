@@ -1,0 +1,56 @@
+{
+ "id": "mobile-sensing-fusion-inputs",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "What Reaches the Mobile-Sensing Fusion Service",
+ "description": "Use the same sensors and a central fusion stage in both designs. Inspect what evidence reaches that stage. One design trains on a combined feature vector. The other trains a learner on each sensor’s features independently. During inference the shared learner receives the combined vector. The central ensemble receives decisions from the individual detectors. The shared learner’s expected input now has a gap. The ensemble can use the remaining decisions if its rule handles an unavailable detector. A changed sensor can affect the shared model’s input. A separate learner can be handled locally if its output still meets the ensemble’s contract. Record what the design combines, which interactions it can learn, and how the system makes a failed or drifted sensor visible.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-architectures.html\nInteractive animation: https://iotclass.org/animations/mobile-sensing-fusion-inputs.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/data-fusion-architectures.html",
+ "animation_link": "https://iotclass.org/animations/mobile-sensing-fusion-inputs.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "mobile-sensing-fusion-inputs-16x9-thumb.png",
+ "source_ref": "MD-11218",
+ "platforms": {
+  "youtube": {
+   "file": "mobile-sensing-fusion-inputs-16x9.mp4",
+   "captions": "mobile-sensing-fusion-inputs-16x9.srt",
+   "title": "What Reaches the Mobile-Sensing Fusion Service",
+   "description": "Use the same sensors and a central fusion stage in both designs. Inspect what evidence reaches that stage. One design trains on a combined feature vector. The other trains a learner on each sensor’s features independently. During inference the shared learner receives the combined vector. The central ensemble receives decisions from the individual detectors. The shared learner’s expected input now has a gap. The ensemble can use the remaining decisions if its rule handles an unavailable detector. A changed sensor can affect the shared model’s input. A separate learner can be handled locally if its output still meets the ensemble’s contract. Record what the design combines, which interactions it can learn, and how the system makes a failed or drifted sensor visible.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-architectures.html\nInteractive animation: https://iotclass.org/animations/mobile-sensing-fusion-inputs.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "mobile-sensing-fusion-inputs-9x16.mp4",
+   "captions": "mobile-sensing-fusion-inputs-9x16.srt",
+   "title": "What Reaches the Mobile-Sensing Fusion Service #Shorts",
+   "description": "Use the same sensors and a central fusion stage in both designs. Inspect what evidence reaches that stage. One design trains on a combined feature vector. The other trains a learner on each sensor’s features independently. During inference the shared learner receives the combined vector. The central ensemble receives decisions from the individual detectors. The shared learner’s expected input now has a gap. The ensemble can use the remaining decisions if its rule handles an unavailable detector. A changed sensor can affect the shared model’s input. A separate learner can be handled locally if its output still meets the ensemble’s contract. Record what the design combines, which interactions it can learn, and how the system makes a failed or drifted sensor visible.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-architectures.html\nInteractive animation: https://iotclass.org/animations/mobile-sensing-fusion-inputs.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "mobile-sensing-fusion-inputs-9x16.mp4",
+   "caption": "What Reaches the Mobile-Sensing Fusion Service #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/data-fusion-architectures.html"
+  },
+  "instagram_reels": {
+   "file": "mobile-sensing-fusion-inputs-9x16.mp4",
+   "caption": "What Reaches the Mobile-Sensing Fusion Service\n\nUse the same sensors and a central fusion stage in both designs. Inspect what evidence reaches that stage. One design trains on a combined feature vector. The other trains a learner on each sensor’s features independently. During inference the shared learner receives the combined vector. The central ensemble receives decisions from the individual detectors. The shared learner’s expected input now has a gap. The ensemble can use the remaining decisions if its rule handles an unavailable detector. A changed sensor can affect the shared model’s input. A separate learner can be handled locally if its output still meets the ensemble’s contract. Record what the design combines, which interactions it can learn, and how the system makes a failed or drifted sensor visible.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/data-fusion-architectures.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

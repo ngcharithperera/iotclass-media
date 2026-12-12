@@ -1,0 +1,36 @@
+{
+ "slug": "reading-thread-locators-after-a-topology-change",
+ "frames": [
+  {
+   "heading": "The sensor’s routing position",
+   "caption": "The Routing Locator is a mesh-local IPv6 address. Its RLOC16 field describes where the device sits in the mesh.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "The parent supplies the Router ID",
+   "caption": "The sensor uses its parent’s Router ID and a Child ID assigned by that parent. Routing uses the Router ID to choose the next hop.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Parent switch complete",
+   "caption": "The new parent gives the sensor a new routing position and a new RLOC16. Its ML-EID stays the same.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "A separate device becomes a Router",
+   "caption": "A promoted REED gets its own Router ID, and its router locator has Child ID zero.",
+   "start": 27,
+   "end": 35.1
+  },
+  {
+   "heading": "Compare addresses and verify role evidence",
+   "caption": "Use ML-EID for stable mesh-local addressing. Check the observed parent or forwarding path when updating the role record.",
+   "start": 35.1,
+   "end": 43.900000000000006
+  }
+ ],
+ "title": "Reading Thread Locators After a Topology Change"
+}

@@ -1,0 +1,106 @@
+{
+ "slug": "verifying-sensor-rotation-handoffs-and-coverage-gaps",
+ "hook": "Why keep two sensors watching the same spot?",
+ "beats": [
+  {
+   "text": "This spot needs two sensors watching it through separate routes.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "sensing paths"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Route one"
+     },
+     {
+      "icon": "sensor",
+      "label": "Route two"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Check that replacement sensors watch the required area before letting the working sensors sleep.",
+   "cites": [
+    2,
+    3,
+    4
+   ],
+   "key_terms": [
+    "coverage requirement"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "New parts"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Check spot"
+     },
+     {
+      "icon": "sensor",
+      "label": "Old parts"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The app can still show an old report after sensors stop watching.",
+   "cites": [
+    6
+   ],
+   "key_terms": [
+    "last report"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Stops"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Old report"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Keep the first sensors awake until the replacements pass the area check.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "live set"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html"
+ },
+ "meta": {
+  "title": "Check Sensors Before Switching Who Watches",
+  "description": "Before working sensors sleep, check their replacements can watch the required area. An old report in an app can hide a gap in monitoring.",
+  "tags": [
+   "sensors",
+   "iot",
+   "monitoring",
+   "coverage",
+   "rotation",
+   "wireless"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question is clear and makes me curious about why two sensors are needed.",
+ "batch": 1
+}

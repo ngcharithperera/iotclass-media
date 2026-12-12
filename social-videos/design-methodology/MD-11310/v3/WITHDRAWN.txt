@@ -1,0 +1,3 @@
+WITHDRAWN (do not post): novice judge clean on 1 of 3 runs (needs >=2).
+Blocking words seen: takeaway:assumption
+See MANIFEST-v3.tsv at the social-videos root.

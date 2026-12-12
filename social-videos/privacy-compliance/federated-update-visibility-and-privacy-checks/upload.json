@@ -1,0 +1,56 @@
+{
+ "id": "federated-update-visibility-and-privacy-checks",
+ "module": "privacy-compliance",
+ "language": "en",
+ "title": "Federated Update Visibility and Privacy Checks",
+ "description": "The server sends the current shared model to participating devices. Each device learns from its own records and produces a model update that may reveal information about them. Clipping limits how large an update can be. The clipped update can still reveal information. With direct collection, the server can inspect each device’s update. With a suitable secure aggregation protocol, the server can receive the sum without seeing individual updates. Test what can leak, watch for malicious updates and changing data patterns, and keep the previous model available for rollback.\n\nRead the chapter: https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html\nInteractive animation: https://iotclass.org/animations/federated-update-visibility-and-privacy-checks.html",
+ "chapter_link": "https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html",
+ "animation_link": "https://iotclass.org/animations/federated-update-visibility-and-privacy-checks.html",
+ "playlist": "IoT Class: privacy-compliance",
+ "thumbnail": "federated-update-visibility-and-privacy-checks-16x9-thumb.png",
+ "source_ref": "MD-11274",
+ "platforms": {
+  "youtube": {
+   "file": "federated-update-visibility-and-privacy-checks-16x9.mp4",
+   "captions": "federated-update-visibility-and-privacy-checks-16x9.srt",
+   "title": "Federated Update Visibility and Privacy Checks",
+   "description": "The server sends the current shared model to participating devices. Each device learns from its own records and produces a model update that may reveal information about them. Clipping limits how large an update can be. The clipped update can still reveal information. With direct collection, the server can inspect each device’s update. With a suitable secure aggregation protocol, the server can receive the sum without seeing individual updates. Test what can leak, watch for malicious updates and changing data patterns, and keep the previous model available for rollback.\n\nRead the chapter: https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html\nInteractive animation: https://iotclass.org/animations/federated-update-visibility-and-privacy-checks.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "PrivacyCompliance"
+   ],
+   "playlist": "IoT Class: privacy-compliance",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "federated-update-visibility-and-privacy-checks-9x16.mp4",
+   "captions": "federated-update-visibility-and-privacy-checks-9x16.srt",
+   "title": "Federated Update Visibility and Privacy Checks #Shorts",
+   "description": "The server sends the current shared model to participating devices. Each device learns from its own records and produces a model update that may reveal information about them. Clipping limits how large an update can be. The clipped update can still reveal information. With direct collection, the server can inspect each device’s update. With a suitable secure aggregation protocol, the server can receive the sum without seeing individual updates. Test what can leak, watch for malicious updates and changing data patterns, and keep the previous model available for rollback.\n\nRead the chapter: https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html\nInteractive animation: https://iotclass.org/animations/federated-update-visibility-and-privacy-checks.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "PrivacyCompliance",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "federated-update-visibility-and-privacy-checks-9x16.mp4",
+   "caption": "Federated Update Visibility and Privacy Checks #IoT #InternetOfThings #IoTClass #PrivacyCompliance https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html"
+  },
+  "instagram_reels": {
+   "file": "federated-update-visibility-and-privacy-checks-9x16.mp4",
+   "caption": "Federated Update Visibility and Privacy Checks\n\nThe server sends the current shared model to participating devices. Each device learns from its own records and produces a model update that may reveal information about them. Clipping limits how large an update can be. The clipped update can still reveal information. With direct collection, the server can inspect each device’s update. With a suitable secure aggregation protocol, the server can receive the sum without seeing individual updates. Test what can leak, watch for malicious updates and changing data patterns, and keep the previous model available for rollback.\n\n#IoT #InternetOfThings #IoTClass #PrivacyCompliance\nChapter link: https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

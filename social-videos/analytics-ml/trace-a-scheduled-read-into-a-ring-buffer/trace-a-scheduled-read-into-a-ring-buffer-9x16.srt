@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+Separate sampling and forwarding schedules The sample schedule determines when the device takes a reading. The forwarding schedule determines when it sends data.
+
+2
+00:00:09,000 --> 00:00:17,800
+Read on the timer interrupt A hardware timer interrupt triggers the read while the upload is still pending.
+
+3
+00:00:17,800 --> 00:00:26,800
+Complete a configured DMA transfer When the peripheral supports DMA and it is configured, the reading can move directly to memory while the processor does other work.
+
+4
+00:00:26,800 --> 00:00:35,800
+Predict the full-buffer overwrite The buffer is full and the write marker has wrapped around. Which reading will the next sample overwrite?
+
+5
+00:00:35,800 --> 00:00:44,800
+Commit the next reading The new reading overwrites the oldest. Local sampling continues, and the buffer now holds a newer window.
+
+6
+00:00:44,800 --> 00:00:53,800
+Read the retained window When forwarding is due, the rolling buffer can supply only readings it still holds. Preserve any trace needed for review before it is overwritten.

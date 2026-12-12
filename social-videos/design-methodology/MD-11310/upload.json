@@ -1,0 +1,26 @@
+{
+ "id": "MD-11310",
+ "slug": "testing-cold-room-design-assumptions",
+ "title": "Testing Cold-Room Design Assumptions",
+ "description": "Each cold-room design belief needs its own test. Compare who receives warnings and can act, then decide who will help when something goes wrong before people use the system.\n\nFull lesson: https://iotclass.org/design-methodology/design-thinking-introduction.html",
+ "tags": [
+  "iot",
+  "design",
+  "testing",
+  "coldroom",
+  "alerts",
+  "support"
+ ],
+ "chapter_link": "https://iotclass.org/design-methodology/design-thinking-introduction.html",
+ "playlist": "IoT Class: Design Methodology",
+ "language": "en",
+ "files": {
+  "landscape": "testing-cold-room-design-assumptions-16x9.mp4",
+  "9x16": "testing-cold-room-design-assumptions-9x16.mp4",
+  "captions": "testing-cold-room-design-assumptions.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "bina",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,56 @@
+{
+ "id": "diagnose-and-repair-a-duplicate-address",
+ "module": "networking-core",
+ "language": "en",
+ "title": "Diagnose and Repair a Duplicate Address",
+ "description": "The gateway has observed Sensor A’s interface at 192.168.10.45. The IP stays the same across these observations. Which part of the mapping changes? The lease table records assignments. The switch’s MAC table helps locate each interface. Sensor B has a lease record for .67, but its active static setting makes it claim .45. Correct the competing claim, then compare later cache observations to confirm that .45 remains stable.\n\nRead the chapter: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html\nInteractive animation: https://iotclass.org/animations/diagnose-and-repair-a-duplicate-address.html",
+ "chapter_link": "https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html",
+ "animation_link": "https://iotclass.org/animations/diagnose-and-repair-a-duplicate-address.html",
+ "playlist": "IoT Class: networking-core",
+ "thumbnail": "diagnose-and-repair-a-duplicate-address-16x9-thumb.png",
+ "source_ref": "MD-11116",
+ "platforms": {
+  "youtube": {
+   "file": "diagnose-and-repair-a-duplicate-address-16x9.mp4",
+   "captions": "diagnose-and-repair-a-duplicate-address-16x9.srt",
+   "title": "Diagnose and Repair a Duplicate Address",
+   "description": "The gateway has observed Sensor A’s interface at 192.168.10.45. The IP stays the same across these observations. Which part of the mapping changes? The lease table records assignments. The switch’s MAC table helps locate each interface. Sensor B has a lease record for .67, but its active static setting makes it claim .45. Correct the competing claim, then compare later cache observations to confirm that .45 remains stable.\n\nRead the chapter: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html\nInteractive animation: https://iotclass.org/animations/diagnose-and-repair-a-duplicate-address.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore"
+   ],
+   "playlist": "IoT Class: networking-core",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "diagnose-and-repair-a-duplicate-address-9x16.mp4",
+   "captions": "diagnose-and-repair-a-duplicate-address-9x16.srt",
+   "title": "Diagnose and Repair a Duplicate Address #Shorts",
+   "description": "The gateway has observed Sensor A’s interface at 192.168.10.45. The IP stays the same across these observations. Which part of the mapping changes? The lease table records assignments. The switch’s MAC table helps locate each interface. Sensor B has a lease record for .67, but its active static setting makes it claim .45. Correct the competing claim, then compare later cache observations to confirm that .45 remains stable.\n\nRead the chapter: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html\nInteractive animation: https://iotclass.org/animations/diagnose-and-repair-a-duplicate-address.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "diagnose-and-repair-a-duplicate-address-9x16.mp4",
+   "caption": "Diagnose and Repair a Duplicate Address #IoT #InternetOfThings #IoTClass #NetworkingCore https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html"
+  },
+  "instagram_reels": {
+   "file": "diagnose-and-repair-a-duplicate-address-9x16.mp4",
+   "caption": "Diagnose and Repair a Duplicate Address\n\nThe gateway has observed Sensor A’s interface at 192.168.10.45. The IP stays the same across these observations. Which part of the mapping changes? The lease table records assignments. The switch’s MAC table helps locate each interface. Sensor B has a lease record for .67, but its active static setting makes it claim .45. Correct the competing claim, then compare later cache observations to confirm that .45 remains stable.\n\n#IoT #InternetOfThings #IoTClass #NetworkingCore\nChapter link: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

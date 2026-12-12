@@ -1,0 +1,42 @@
+{
+ "slug": "track-fusion-source-dependence",
+ "frames": [
+  {
+   "heading": "Combining Tracks With Shared or Independent Evidence",
+   "caption": "The trackers report nearby positions. Inspect which observations support each report before combining their uncertainties.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Combining Tracks With Shared or Independent Evidence",
+   "caption": "Assume both reports are unbiased estimates of the same position, time and coordinate frame, with independent errors. Each contributes precision 1 / 0.4² = 6.25 per square metre.",
+   "start": 7.75,
+   "end": 16.75
+  },
+  {
+   "heading": "Combining Tracks With Shared or Independent Evidence",
+   "caption": "Under these assumptions, the fused position is 10.3 m and its standard deviation is about 0.28 m.",
+   "start": 16.75,
+   "end": 25.2
+  },
+  {
+   "heading": "Combining Tracks With Shared or Independent Evidence",
+   "caption": "Now both reports used the same anchor observation. Following the source tags reveals evidence that would enter the calculation twice.",
+   "start": 25.2,
+   "end": 34.2
+  },
+  {
+   "heading": "Combining Tracks With Shared or Independent Evidence",
+   "caption": "The 0.28 m result assumes independent errors. A shared observation can make that uncertainty too small if it induces positive error correlation. The common source alone leaves the correlation and corrected uncertainty unknown.",
+   "start": 34.2,
+   "end": 43.2
+  },
+  {
+   "heading": "Combining Tracks With Shared or Independent Evidence",
+   "caption": "When independence is unknown, the design can keep the larger input uncertainty, flag the common source, or route the result for review before actuation.",
+   "start": 43.2,
+   "end": 52.2
+  }
+ ],
+ "title": "Combining Tracks With Shared or Independent Evidence"
+}

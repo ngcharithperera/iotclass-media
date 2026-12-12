@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:09,000
+D’s route to G is already in the table. The application probe travels from D through F and E to G.
+
+2
+00:00:09,000 --> 00:00:18,000
+F detects the break and advertises G as unreachable. D has yet to receive the update, so its table still points to F.
+
+3
+00:00:18,000 --> 00:00:27,000
+D sends the packet to F using the old entry. F has already marked G unreachable, so the packet gets no farther.
+
+4
+00:00:27,000 --> 00:00:36,000
+D receives the newer update. Its infinite metric marks G unreachable, so D stops forwarding packets for G to F.
+
+5
+00:00:36,000 --> 00:00:45,000
+The earlier probe left D and failed at F. This probe cannot leave D for G. Forwarding can resume when D accepts a valid replacement route.

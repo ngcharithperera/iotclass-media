@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Two apps, one lamp: who decides which room it belongs in?
+
+2
+00:00:04,500 --> 00:00:10,800
+Both apps start with the lamp assigned to the same room.
+
+3
+00:00:10,800 --> 00:00:18,900
+While a Hallway move waits to arrive, a change made nearby puts the lamp in Living Room.
+
+4
+00:00:18,900 --> 00:00:27,300
+The delayed change uses an older room choice, so it is rejected. The lamp stays in Living Room.
+
+5
+00:00:27,300 --> 00:00:33,600
+Check the lamp's current room before asking to move it again.
+
+6
+00:00:33,600 --> 00:00:37,600
+Read the full lesson on iotclass.org

@@ -1,0 +1,496 @@
+{
+ "slug": "zigbee-coordinator-replacement-evidence",
+ "title": "Zigbee Coordinator Replacement Evidence",
+ "method": "social-card-v2",
+ "guide": "remi",
+ "16x9": {
+  "seconds": 35.2,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Does passing messages mean every part of your network works?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      450,
+      1848,
+      772
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      331,
+      632,
+      891
+     ],
+     "capFont": 88,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "One device passes messages along; another decides which new devices can connect.",
+    "start": 4.5,
+    "end": 11.1,
+    "hold": 6.6,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Messages may keep moving after the device that controls new connections is lost.",
+    "start": 11.1,
+    "end": 18,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Write down which devices you tested and what still needs checking before claiming the system works.",
+    "start": 18,
+    "end": 25.8,
+    "hold": 7.8,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      1048,
+      267,
+      1848,
+      559
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      122,
+      992,
+      1024
+     ],
+     "capFont": 60,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Only claim success for the parts you tested.",
+    "start": 25.8,
+    "end": 31.200000000000003,
+    "hold": 5.4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      522,
+      1848,
+      688
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 31.200000000000003,
+    "end": 35.2,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      72,
+      48,
+      1848,
+      98
+     ],
+     "cap": [
+      688,
+      470,
+      1848,
+      552
+     ],
+     "brand": [
+      72,
+      48,
+      319,
+      98
+     ],
+     "stage": [
+      72,
+      293,
+      632,
+      853
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ },
+ "9x16": {
+  "seconds": 35.2,
+  "frames": [
+   {
+    "heading": "hook",
+    "caption": "Does passing messages mean every part of your network works?",
+    "start": 0,
+    "end": 4.5,
+    "hold": 4.5,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      996,
+      1016,
+      1406
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      223,
+      860,
+      863
+     ],
+     "capFont": 84,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "One device passes messages along; another decides which new devices can connect.",
+    "start": 4.5,
+    "end": 11.1,
+    "hold": 6.6,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1092,
+      1016,
+      1446
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Messages may keep moving after the device that controls new connections is lost.",
+    "start": 11.1,
+    "end": 18,
+    "hold": 6.9,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1128,
+      1016,
+      1411
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "beat",
+    "caption": "Write down which devices you tested and what still needs checking before claiming the system works.",
+    "start": 18,
+    "end": 25.8,
+    "hold": 7.8,
+    "minFontCss": 42,
+    "minOutPx": 42,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      354,
+      1057,
+      1016,
+      1482
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      64,
+      142,
+      1016,
+      995
+     ],
+     "capFont": 58,
+     "topFont": 44,
+     "minFont": 42
+    }
+   },
+   {
+    "heading": "take",
+    "caption": "Only claim success for the parts you tested.",
+    "start": 25.8,
+    "end": 31.200000000000003,
+    "hold": 5.4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1110,
+      1016,
+      1276
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   },
+   {
+    "heading": "cta",
+    "caption": "Read the full lesson on iotclass.org",
+    "start": 31.200000000000003,
+    "end": 35.2,
+    "hold": 4,
+    "minFontCss": 44,
+    "minOutPx": 44,
+    "scale": 1,
+    "box": {
+     "clipped": false,
+     "top": [
+      64,
+      64,
+      1016,
+      114
+     ],
+     "cap": [
+      64,
+      1016,
+      1016,
+      1182
+     ],
+     "brand": [
+      64,
+      64,
+      311,
+      114
+     ],
+     "stage": [
+      220,
+      142,
+      860,
+      782
+     ],
+     "capFont": 68,
+     "topFont": 44,
+     "minFont": 44
+    }
+   }
+  ]
+ }
+}

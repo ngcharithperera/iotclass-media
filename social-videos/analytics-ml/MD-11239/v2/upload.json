@@ -1,0 +1,27 @@
+{
+ "id": "MD-11239",
+ "slug": "firmware-change-and-model-release-evidence",
+ "title": "Why Device Software Changes Need Fresh Tests",
+ "description": "Device software can change when readings happen while the prediction file stays unchanged. Keep the changed version under review until fresh test results are collected and evaluated.\n\nFull lesson: https://iotclass.org/analytics-ml/modeling-edge-deployment.html",
+ "tags": [
+  "iot",
+  "firmware",
+  "testing",
+  "machinelearning",
+  "devices",
+  "release"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/modeling-edge-deployment.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "firmware-change-and-model-release-evidence-16x9.mp4",
+  "9x16": "firmware-change-and-model-release-evidence-9x16.mp4",
+  "captions": "firmware-change-and-model-release-evidence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 3,
+ "batch": 2,
+ "version": "v2"
+}

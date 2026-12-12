@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,100
+When the charge report agrees with evidence of ample power, the device can keep sampling normally.
+
+2
+00:00:08,100 --> 00:00:16,550
+The battery evidence points to low power, but the high report may keep power saving from starting.
+
+3
+00:00:16,550 --> 00:00:25,550
+If the device keeps operating in normal mode as its battery runs low, it may shut down and stop sampling.
+
+4
+00:00:25,550 --> 00:00:34,350
+In a separate case, a false low report may slow sampling while the battery still has ample power.
+
+5
+00:00:34,350 --> 00:00:43,350
+Record the battery evidence and charge report, then compare the expected mode and sampling with what the device did.

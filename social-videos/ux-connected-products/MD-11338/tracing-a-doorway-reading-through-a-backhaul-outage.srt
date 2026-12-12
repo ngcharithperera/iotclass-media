@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can your phone show a door's past, not its present?
+
+2
+00:00:04,500 --> 00:00:12,000
+A door switch sends a reading to your phone, which shows the door was closed.
+
+3
+00:00:12,000 --> 00:00:19,500
+The door opens, but a broken connection leaves the phone showing the earlier closed reading.
+
+4
+00:00:19,500 --> 00:00:27,000
+The old reading is too old to tell you whether the door is open now.
+
+5
+00:00:27,000 --> 00:00:33,300
+An old door reading cannot tell you the door's current state.
+
+6
+00:00:33,300 --> 00:00:37,300
+Read the full lesson on iotclass.org

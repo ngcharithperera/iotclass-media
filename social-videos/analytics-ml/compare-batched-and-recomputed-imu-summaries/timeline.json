@@ -1,0 +1,36 @@
+{
+ "slug": "compare-batched-and-recomputed-imu-summaries",
+ "frames": [
+  {
+   "heading": "Compare Batched and Recomputed IMU Summaries",
+   "caption": "Each one-second summary holds nine values in 18 bytes. Watch what happens to those values when we send less often.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Compare Batched and Recomputed IMU Summaries",
+   "caption": "Ten seconds of summaries make a 180-byte bundle. The example’s airtime assumption gives a 6% duty cycle.",
+   "start": 9,
+   "end": 17.45
+  },
+  {
+   "heading": "Compare Batched and Recomputed IMU Summaries",
+   "caption": "A minute’s bundle is too large for the example’s single frame. It still contains the same stream of summary values.",
+   "start": 17.45,
+   "end": 26.45
+  },
+  {
+   "heading": "Compare Batched and Recomputed IMU Summaries",
+   "caption": "Recomputing across the full minute produces one 18-byte summary from the raw samples. Fewer values now leave the device.",
+   "start": 26.45,
+   "end": 35.45
+  },
+  {
+   "heading": "Compare Batched and Recomputed IMU Summaries",
+   "caption": "A longer window saves airtime in this estimate. Check that the summary still preserves the motion evidence and verify the deployed radio budget.",
+   "start": 35.45,
+   "end": 44.45
+  }
+ ],
+ "title": "Compare Batched and Recomputed IMU Summaries"
+}

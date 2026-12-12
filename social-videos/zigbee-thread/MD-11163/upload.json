@@ -1,0 +1,26 @@
+{
+ "id": "MD-11163",
+ "slug": "zigbee-coordinator-replacement-evidence",
+ "title": "Zigbee Replacement: Moving Messages Are Only Part of the Test",
+ "description": "Messages can keep moving even when the device controlling new connections is lost. Write down which devices you tested and what still needs checking before claiming a replacement worked.\n\nFull lesson: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html",
+ "tags": [
+  "zigbee",
+  "networks",
+  "recovery",
+  "testing",
+  "iot",
+  "devices"
+ ],
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html",
+ "playlist": "IoT Class: Zigbee Thread",
+ "language": "en",
+ "files": {
+  "landscape": "zigbee-coordinator-replacement-evidence-16x9.mp4",
+  "9x16": "zigbee-coordinator-replacement-evidence-9x16.mp4",
+  "captions": "zigbee-coordinator-replacement-evidence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1
+}

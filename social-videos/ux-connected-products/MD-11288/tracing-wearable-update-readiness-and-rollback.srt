@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Should your wearable update when its battery is low?
+
+2
+00:00:04,500 --> 00:00:11,400
+A wireless update sends new device software, but the wearable's energy is low.
+
+3
+00:00:11,400 --> 00:00:18,300
+Low energy stops the download, leaving power for essential tasks on the device.
+
+4
+00:00:18,300 --> 00:00:25,800
+If the device doesn't confirm it started in time, it returns to the previous software.
+
+5
+00:00:25,800 --> 00:00:32,700
+Check power before updating, and leave room to return to the previous software.
+
+6
+00:00:32,700 --> 00:00:36,700
+Read the full lesson on iotclass.org

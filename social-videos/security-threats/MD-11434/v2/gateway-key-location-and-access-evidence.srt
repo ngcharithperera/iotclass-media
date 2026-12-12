@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Who can read your device's secret key?
+
+2
+00:00:04,500 --> 00:00:12,000
+Check where the device keeps its secret key and who can read or copy it.
+
+3
+00:00:12,000 --> 00:00:18,600
+Knowing where the key is stored doesn't show who can read it.
+
+4
+00:00:18,600 --> 00:00:26,700
+Being allowed to use a key isn't the same as being able to read or copy it.
+
+5
+00:00:26,700 --> 00:00:33,900
+Write down what you still need to check before deciding the device is safe.
+
+6
+00:00:33,900 --> 00:00:37,900
+Read the full lesson on iotclass.org

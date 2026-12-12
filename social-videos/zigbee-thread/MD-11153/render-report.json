@@ -1,0 +1,21 @@
+{
+ "slug": "multicast-fragment-coverage",
+ "errors": [],
+ "clipping": [],
+ "guide": "remi",
+ "poses": {
+  "hook": "check",
+  "beat": "lecture",
+  "take": "lecture"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 36.099999999999994,
+  "minOutPx": 42
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 36.099999999999994,
+  "minOutPx": 42
+ }
+}

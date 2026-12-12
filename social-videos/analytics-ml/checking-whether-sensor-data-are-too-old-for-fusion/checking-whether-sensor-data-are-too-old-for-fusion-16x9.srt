@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,800
+At the fusion update, the tracked object is moving at 1.6 m/s. Its sensor readings were captured earlier.
+
+2
+00:00:08,800 --> 00:00:17,800
+The camera captured its reading 120 ms before the update. The lidar captured its reading 40 ms before the update. Measure age from capture time.
+
+3
+00:00:17,800 --> 00:00:26,800
+At 1.6 m/s, the object moves 0.192 m in the camera’s 0.120 s and 0.064 m in the lidar’s 0.040 s.
+
+4
+00:00:26,800 --> 00:00:35,800
+The camera’s 0.192 m exceeds the 0.10 m budget. The lidar’s 0.064 m passes the timing check and proceeds to the other checks.
+
+5
+00:00:35,800 --> 00:00:44,800
+Any retained camera evidence joins the lidar at the quality checks. Record each disposition, then check the minimum evidence before publishing confidence or applying the fallback.

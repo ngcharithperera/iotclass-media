@@ -1,0 +1,110 @@
+{
+ "slug": "track-fusion-source-dependence",
+ "hook": "Two nearby positions: should you combine them?",
+ "beats": [
+  {
+   "text": "Two devices give nearby positions. Check what observations support each before combining them.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "observations"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "First device"
+     },
+     {
+      "icon": "device",
+      "label": "Second device"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Check evidence"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Both positions may use the same observation, so it could be counted twice.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "anchor observation",
+    "source tags"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Same reading"
+     },
+     {
+      "icon": "document",
+      "label": "First position"
+     },
+     {
+      "icon": "document",
+      "label": "Second position"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Shared evidence can make the combined position seem more certain than it is.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "uncertainty",
+    "error correlation"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Shared reading"
+     },
+     {
+      "icon": "warning",
+      "label": "Too certain"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check for shared evidence before trusting how certain a combined position seems.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "shared observation"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/data-fusion-architectures.html"
+ },
+ "meta": {
+  "title": "When Position Estimates Share Evidence",
+  "description": "Learn why two nearby positions can share evidence and make a combined result seem too certain.",
+  "tags": [
+   "sensors",
+   "tracking",
+   "data fusion",
+   "shared evidence",
+   "uncertainty"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "The question is clear and relevant, but it feels more informative than surprising.",
+ "batch": 2
+}

@@ -1,0 +1,56 @@
+module	id	slug	batch	use_version	novice_clean_runs_of_3	box_path
+networking-core	MD-11123	checking-an-lldp-switch-port-mismatch	withdrawn	withdrawn	0	
+ux-interfaces-location-privacy	MD-11149	distinguishing-mqtt-packet-receipt-from-screen-state	1	v1	2	ux-interfaces-location-privacy/MD-11149/
+apps-connected-health	MD-11244	repeated-psg-validation-for-sleep-trends	1	v2	2	apps-connected-health/MD-11244/v2/
+cloud-computing	MD-11257	sign-in-and-report-permission-review	withdrawn	withdrawn	1	
+privacy-compliance	MD-11274	federated-update-visibility-and-privacy-checks	withdrawn	withdrawn	0	
+ux-connected-products	MD-11294	goodnight-scene-confirmation-evidence	1	v2	3	ux-connected-products/MD-11294/v2/
+analytics-ml	MD-11304	cloud-and-gateway-control-during-a-wan-outage	1	v2	2	analytics-ml/MD-11304/v2/
+design-methodology	MD-11308	missed-reporting-and-stale-status	1	v1	2	design-methodology/MD-11308/
+wifi-mobile	MD-11367	wi-fi-7-control-frame-duplication-on-a-robot-route	1	v1	3	wifi-mobile/MD-11367/
+wsn	MD-11386	asset-lookup-with-partial-node-replies	1	v1	3	wsn/MD-11386/
+security-threats	MD-11443	testing-independence-of-management-controls	withdrawn	withdrawn	0	
+visualization	MD-11150	distinguish-stopped-pump-flow-from-missing-telemetry	1	v2	2	visualization/MD-11150/v2/
+analytics-ml	MD-11225	trace-a-scheduled-read-into-a-ring-buffer	1	v1	3	analytics-ml/MD-11225/
+analytics-ml	MD-11230	trace-a-motor-vibration-reading-to-the-radio-payload	withdrawn	withdrawn	1	
+analytics-ml	MD-11236	retest-audio-evidence-after-a-housing-change	withdrawn	withdrawn	1	
+privacy-compliance	MD-11279	trace-room-readings-to-a-count-only-message	1	v2	2	privacy-compliance/MD-11279/v2/
+ux-connected-products	MD-11287	locate-a-radio-burst-brownout	withdrawn	withdrawn	1	
+ux-connected-products	MD-11291	compare-bench-and-field-update-readiness	1	v1	3	ux-connected-products/MD-11291/
+analytics-ml	MD-11305	compare-batched-and-recomputed-imu-summaries	withdrawn	withdrawn	1	
+design-methodology	MD-11313	trace-commissioning-load-on-shared-routers	withdrawn	v1	3	
+design-methodology	MD-11319	capture-the-rail-at-the-sensor	1	v2	3	design-methodology/MD-11319/v2/
+emerging-paradigms	MD-11407	predict-forwarding-after-dsdv-link-break	2	v1	3	emerging-paradigms/MD-11407/
+emerging-paradigms	MD-11411	distinguish-link-relay-site-independence	withdrawn	withdrawn	1	
+security-threats	MD-11436	trace-tested-sample-to-supplied-lot	1	v1	3	security-threats/MD-11436/
+wifi-mobile	MD-11453	test-fixed-cabinet-radio-and-service	1	v2	2	wifi-mobile/MD-11453/v2/
+wsn	MD-11464	trace-sleeping-node-command-outcomes	1	v1	3	wsn/MD-11464/
+networking-core	MD-11114	packet-serialization-and-delay-budget	1	v1	2	networking-core/MD-11114/
+zigbee-thread	MD-11158	thread-off-mesh-service-evidence	1	v2	2	zigbee-thread/MD-11158/v2/
+zigbee-thread	MD-11163	zigbee-coordinator-replacement-evidence	1	v1	2	zigbee-thread/MD-11163/
+zigbee-thread	MD-11167	zigbee-analyzer-and-gateway-review	1	v1	2	zigbee-thread/MD-11167/
+analytics-ml	MD-11227	tpl5110-verified-commit-and-forced-off	withdrawn	withdrawn	1	
+analytics-ml	MD-11239	firmware-change-and-model-release-evidence	withdrawn	withdrawn	0	
+apps-connected-health	MD-11249	nursery-alert-persistence-and-delivery	1	v1	3	apps-connected-health/MD-11249/
+coap	MD-11264	coap-confirmable-final-ack-wait	2	v2	3	coap/MD-11264/v2/
+coap	MD-11269	oscore-visibility-at-the-gateway	1	v1	3	coap/MD-11269/
+ux-connected-products	MD-11289	trace-room-availability-evidence	1	v2	3	ux-connected-products/MD-11289/v2/
+ux-connected-products	MD-11293	resolve-a-delayed-room-assignment	1	v1	3	ux-connected-products/MD-11293/
+design-methodology	MD-11321	estimate-current-from-a-firmware-cycle	2	v1	3	design-methodology/MD-11321/
+emerging-paradigms	MD-11325	locate-failures-in-platform-planes	1	v1	3	emerging-paradigms/MD-11325/
+ux-connected-products	MD-11339	review-device-transfer-or-retirement-evidence	withdrawn	withdrawn	0	
+wifi-mobile	MD-11376	clustered-and-staggered-wakeups	withdrawn	withdrawn	0	
+security-threats	MD-11434	gateway-key-location-and-access-evidence	1	v2	3	security-threats/MD-11434/v2/
+networking-core	MD-11117	reused-address-reading-attribution	withdrawn	withdrawn	1	
+ux-interfaces-location-privacy	MD-11132	hvac-warning-persistence	1	v1	2	ux-interfaces-location-privacy/MD-11132/
+ux-interfaces-location-privacy	MD-11138	spoken-lighting-correction	1	v2	3	ux-interfaces-location-privacy/MD-11138/v2/
+zigbee-thread	MD-11153	multicast-fragment-coverage	1	v1	2	zigbee-thread/MD-11153/
+zigbee-thread	MD-11166	zigbee-frame-counter-restart-check	1	v2	3	zigbee-thread/MD-11166/v2/
+analytics-ml	MD-11217	track-fusion-source-dependence	withdrawn	withdrawn	1	
+apps-connected-health	MD-11248	reviewing-resident-monitoring-changes	2	v1	3	apps-connected-health/MD-11248/
+ux-connected-products	MD-11288	tracing-wearable-update-readiness-and-rollback	1	v1	3	ux-connected-products/MD-11288/
+design-methodology	MD-11310	testing-cold-room-design-assumptions	withdrawn	withdrawn	1	
+ux-connected-products	MD-11338	tracing-a-doorway-reading-through-a-backhaul-outage	1	v2	3	ux-connected-products/MD-11338/v2/
+security-threats	MD-11445	reviewing-battery-report-and-power-mode-mismatches	2	v2	3	security-threats/MD-11445/v2/
+wifi-mobile	MD-11450	finding-the-first-failed-wifi-publish-stage	withdrawn	withdrawn	1	
+wsn	MD-11460	verifying-sensor-rotation-handoffs-and-coverage-gaps	1	v2	2	wsn/MD-11460/v2/

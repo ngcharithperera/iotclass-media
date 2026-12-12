@@ -1,0 +1,56 @@
+{
+ "id": "testing-cold-room-design-assumptions",
+ "module": "design-methodology",
+ "language": "en",
+ "title": "Testing Cold-Room Design Assumptions",
+ "description": "Each assumption needs its own test. Use the board to see what a result would justify. Compare who learns about the possible fault, who can act and who owns the response under each alert path. Predict the sensing-prototype decision and the release decision, then select Step. Credible placement guidance supports a sensing prototype. Release stays on hold until the team has a named support path.\n\nRead the chapter: https://iotclass.org/design-methodology/design-thinking-introduction.html\nInteractive animation: https://iotclass.org/animations/testing-cold-room-design-assumptions.html",
+ "chapter_link": "https://iotclass.org/design-methodology/design-thinking-introduction.html",
+ "animation_link": "https://iotclass.org/animations/testing-cold-room-design-assumptions.html",
+ "playlist": "IoT Class: design-methodology",
+ "thumbnail": "testing-cold-room-design-assumptions-16x9-thumb.png",
+ "source_ref": "MD-11310",
+ "platforms": {
+  "youtube": {
+   "file": "testing-cold-room-design-assumptions-16x9.mp4",
+   "captions": "testing-cold-room-design-assumptions-16x9.srt",
+   "title": "Testing Cold-Room Design Assumptions",
+   "description": "Each assumption needs its own test. Use the board to see what a result would justify. Compare who learns about the possible fault, who can act and who owns the response under each alert path. Predict the sensing-prototype decision and the release decision, then select Step. Credible placement guidance supports a sensing prototype. Release stays on hold until the team has a named support path.\n\nRead the chapter: https://iotclass.org/design-methodology/design-thinking-introduction.html\nInteractive animation: https://iotclass.org/animations/testing-cold-room-design-assumptions.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology"
+   ],
+   "playlist": "IoT Class: design-methodology",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "testing-cold-room-design-assumptions-9x16.mp4",
+   "captions": "testing-cold-room-design-assumptions-9x16.srt",
+   "title": "Testing Cold-Room Design Assumptions #Shorts",
+   "description": "Each assumption needs its own test. Use the board to see what a result would justify. Compare who learns about the possible fault, who can act and who owns the response under each alert path. Predict the sensing-prototype decision and the release decision, then select Step. Credible placement guidance supports a sensing prototype. Release stays on hold until the team has a named support path.\n\nRead the chapter: https://iotclass.org/design-methodology/design-thinking-introduction.html\nInteractive animation: https://iotclass.org/animations/testing-cold-room-design-assumptions.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "testing-cold-room-design-assumptions-9x16.mp4",
+   "caption": "Testing Cold-Room Design Assumptions #IoT #InternetOfThings #IoTClass #DesignMethodology https://iotclass.org/design-methodology/design-thinking-introduction.html"
+  },
+  "instagram_reels": {
+   "file": "testing-cold-room-design-assumptions-9x16.mp4",
+   "caption": "Testing Cold-Room Design Assumptions\n\nEach assumption needs its own test. Use the board to see what a result would justify. Compare who learns about the possible fault, who can act and who owns the response under each alert path. Predict the sensing-prototype decision and the release decision, then select Step. Credible placement guidance supports a sensing prototype. Release stays on hold until the team has a named support path.\n\n#IoT #InternetOfThings #IoTClass #DesignMethodology\nChapter link: https://iotclass.org/design-methodology/design-thinking-introduction.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

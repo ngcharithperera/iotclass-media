@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a device outside the network reach a service inside?
+
+2
+00:00:04,500 --> 00:00:12,000
+A test inside the network reaches the service, but only proves the inside path works.
+
+3
+00:00:12,000 --> 00:00:19,200
+The connecting router is on, but the outside device still needs its own test.
+
+4
+00:00:19,200 --> 00:00:27,000
+The outside device gets the expected reply; the router's matching log shows which path carried it.
+
+5
+00:00:27,000 --> 00:00:34,200
+A router status shows availability; only a matching service exchange proves the tested path.
+
+6
+00:00:34,200 --> 00:00:38,200
+Read the full lesson on iotclass.org

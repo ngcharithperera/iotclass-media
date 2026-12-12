@@ -1,0 +1,26 @@
+{
+ "id": "MD-11248",
+ "slug": "reviewing-resident-monitoring-changes",
+ "title": "Reviewing Resident Monitoring Changes",
+ "description": "See how a resident\u2019s usual routine helps a care team review changes, check possible causes, and keep prevention claims grounded.\n\nFull lesson: https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html",
+ "tags": [
+  "resident-care",
+  "monitoring",
+  "baseline",
+  "sensors",
+  "health",
+  "privacy"
+ ],
+ "chapter_link": "https://iotclass.org/apps-connected-health/iot-use-cases-elderly-monitoring-economics.html",
+ "playlist": "IoT Class: Apps Connected Health",
+ "language": "en",
+ "files": {
+  "landscape": "reviewing-resident-monitoring-changes-16x9.mp4",
+  "9x16": "reviewing-resident-monitoring-changes-9x16.mp4",
+  "captions": "reviewing-resident-monitoring-changes.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "ada",
+ "hook_score": 3,
+ "batch": 2
+}

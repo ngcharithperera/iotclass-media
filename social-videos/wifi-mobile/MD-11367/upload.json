@@ -1,0 +1,26 @@
+{
+ "id": "MD-11367",
+ "slug": "wi-fi-7-control-frame-duplication-on-a-robot-route",
+ "title": "Wi-Fi 7: Two Paths for a Robot's Instructions",
+ "description": "See how sending copies of a robot's instruction over two wireless paths can mask a delay, and why testing the real route matters.\n\nFull lesson: https://iotclass.org/wifi-mobile/wifi-6e-7.html",
+ "tags": [
+  "wi-fi",
+  "wi-fi 7",
+  "robotics",
+  "wireless",
+  "reliability",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/wifi-mobile/wifi-6e-7.html",
+ "playlist": "IoT Class: Wifi Mobile",
+ "language": "en",
+ "files": {
+  "landscape": "wi-fi-7-control-frame-duplication-on-a-robot-route-16x9.mp4",
+  "9x16": "wi-fi-7-control-frame-duplication-on-a-robot-route-9x16.mp4",
+  "captions": "wi-fi-7-control-frame-duplication-on-a-robot-route.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a sleeping device miss an instruction?
+
+2
+00:00:04,500 --> 00:00:12,000
+A sleeping device can miss an instruction, even if it regularly sends reports when awake.
+
+3
+00:00:12,000 --> 00:00:18,000
+A device can discard an instruction that arrives too late.
+
+4
+00:00:18,000 --> 00:00:26,100
+No reply doesn't prove failure: the device may have followed the instruction, but its reply got lost.
+
+5
+00:00:26,100 --> 00:00:32,400
+Silence alone cannot tell you whether a device followed an instruction.
+
+6
+00:00:32,400 --> 00:00:36,400
+Read the full lesson on iotclass.org

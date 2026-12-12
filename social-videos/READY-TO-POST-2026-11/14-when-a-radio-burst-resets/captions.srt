@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a daily power estimate miss a sudden reset?
+
+2
+00:00:04,500 --> 00:00:11,400
+A daily power estimate can miss a brief drop in the device's voltage.
+
+3
+00:00:11,400 --> 00:00:18,300
+A full power source keeps the device running during a short radio burst.
+
+4
+00:00:18,300 --> 00:00:26,100
+With a nearly empty source, voltage drops too low and the device resets before sending finishes.
+
+5
+00:00:26,100 --> 00:00:31,800
+Check brief power demands as well as daily use.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

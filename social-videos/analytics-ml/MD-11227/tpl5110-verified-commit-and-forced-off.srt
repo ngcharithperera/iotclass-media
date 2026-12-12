@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What still uses battery power when the device is off?
+
+2
+00:00:04,500 --> 00:00:11,700
+Even when the device is disconnected, its timer and switch can still draw power.
+
+3
+00:00:11,700 --> 00:00:18,300
+Before switching off, save needed work so it survives the power cut.
+
+4
+00:00:18,300 --> 00:00:25,500
+If the device never signals it is done, the repeating timer forces power off.
+
+5
+00:00:25,500 --> 00:00:33,000
+Save needed work before power goes off, and plan for a device that gets stuck.
+
+6
+00:00:33,000 --> 00:00:37,000
+Read the full lesson on iotclass.org

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What connects a motor decision to the tests behind it?
+
+2
+00:00:04,500 --> 00:00:12,300
+A written approval history (release record) links the motor decision to tested inputs and device measurements.
+
+3
+00:00:12,300 --> 00:00:19,800
+Device software (firmware) can change when readings happen, even when the prediction file stays unchanged.
+
+4
+00:00:19,800 --> 00:00:27,600
+Keep the changed version under review until new test results (retest evidence) are collected and evaluated.
+
+5
+00:00:27,600 --> 00:00:35,100
+After changing device software, collect and review fresh test results before approving the changed version.
+
+6
+00:00:35,100 --> 00:00:39,100
+Read the full lesson on iotclass.org

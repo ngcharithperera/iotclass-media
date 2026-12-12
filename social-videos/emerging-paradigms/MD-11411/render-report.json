@@ -1,0 +1,21 @@
+{
+ "slug": "distinguish-link-relay-site-independence",
+ "errors": [],
+ "clipping": [],
+ "guide": "bina",
+ "poses": {
+  "hook": "check",
+  "beat": "lecture",
+  "take": "lecture"
+ },
+ "16x9": {
+  "frames": 6,
+  "seconds": 36.1,
+  "minOutPx": 42
+ },
+ "9x16": {
+  "frames": 6,
+  "seconds": 36.1,
+  "minOutPx": 42
+ }
+}

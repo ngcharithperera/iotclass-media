@@ -1,0 +1,25 @@
+{
+ "id": "MD-11153",
+ "slug": "multicast-fragment-coverage",
+ "title": "When Multicast Receivers Miss Fragments",
+ "description": "See how different receivers can miss different pieces of one multicast message, and why each needs a complete copy before delivery.\n\nFull lesson: https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html",
+ "tags": [
+  "multicast",
+  "fragments",
+  "receivers",
+  "ipv6",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/zigbee-thread/6lowpan-fragmentation.html",
+ "playlist": "IoT Class: Zigbee Thread",
+ "language": "en",
+ "files": {
+  "landscape": "multicast-fragment-coverage-16x9.mp4",
+  "9x16": "multicast-fragment-coverage-9x16.mp4",
+  "captions": "multicast-fragment-coverage.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1
+}

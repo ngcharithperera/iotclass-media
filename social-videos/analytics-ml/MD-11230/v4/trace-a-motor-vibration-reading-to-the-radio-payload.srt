@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+How does a sensor keep up with a vibrating motor?
+
+2
+00:00:04,500 --> 00:00:10,200
+A motion sensor (IMU) takes 100 readings each second.
+
+3
+00:00:10,200 --> 00:00:17,400
+The device waits until it has a full second of readings, called a window.
+
+4
+00:00:17,400 --> 00:00:24,600
+Nine summary numbers go to an online computer instead of all the individual readings.
+
+5
+00:00:24,600 --> 00:00:31,800
+Sending a small summary instead of every reading cuts the amount of data sent.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

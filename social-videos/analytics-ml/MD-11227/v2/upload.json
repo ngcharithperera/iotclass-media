@@ -1,0 +1,27 @@
+{
+ "id": "MD-11227",
+ "slug": "tpl5110-verified-commit-and-forced-off",
+ "title": "How a timer powers a device off safely",
+ "description": "See why an off device can still use power, why work must survive shutdown, and how a timer handles a missing done signal.\n\nFull lesson: https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html",
+ "tags": [
+  "iot",
+  "battery",
+  "timer",
+  "power",
+  "devices",
+  "recovery"
+ ],
+ "chapter_link": "https://iotclass.org/analytics-ml/edge-acq-power-gateways-duty-cycle-functions.html",
+ "playlist": "IoT Class: Analytics Ml",
+ "language": "en",
+ "files": {
+  "landscape": "tpl5110-verified-commit-and-forced-off-16x9.mp4",
+  "9x16": "tpl5110-verified-commit-and-forced-off-9x16.mp4",
+  "captions": "tpl5110-verified-commit-and-forced-off.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

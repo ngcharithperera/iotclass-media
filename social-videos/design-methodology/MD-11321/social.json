@@ -1,0 +1,115 @@
+{
+ "slug": "estimate-current-from-a-firmware-cycle",
+ "hook": "What counts as one full firmware cycle?",
+ "beats": [
+  {
+   "text": "Mark one update, then the next update ends the cycle.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "firmware log",
+    "cycle boundary"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "first update"
+     },
+     {
+      "icon": "arrow-right"
+     },
+     {
+      "icon": "clock",
+      "label": "next update"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Include startup and warm-up each time they happen; note when the reading first becomes usable.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "startup",
+    "warm-up"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "chip",
+      "label": "start"
+     },
+     {
+      "icon": "clock",
+      "label": "warm-up"
+     },
+     {
+      "icon": "check",
+      "label": "usable"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Count the whole board\u2019s current, even for parts that stay powered during sleep.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "current",
+    "sleep"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "whole-board current"
+     },
+     {
+      "icon": "clock",
+      "label": "sleep"
+     },
+     {
+      "icon": "battery",
+      "label": "parts still powered"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Average current depends on every board state and how long it lasts.",
+  "cites": [
+   3,
+   4
+  ],
+  "key_terms": [
+   "average current",
+   "whole cycle time"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/design-methodology/spec-sheet-sensor-selection-requirements.html"
+ },
+ "meta": {
+  "title": "Estimate Current from a Firmware Cycle",
+  "description": "Mark a full firmware cycle, include startup and warm-up, and count current for the whole board, even during sleep.",
+  "tags": [
+   "firmware",
+   "current",
+   "power",
+   "battery",
+   "sensors"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "The question is clear and relevant, but it feels like a straightforward lesson title rather than a surprising hook.",
+ "batch": 2
+}

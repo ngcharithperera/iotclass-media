@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,800
+Use the same sensors and a central fusion stage in both designs. Inspect what evidence reaches that stage.
+
+2
+00:00:08,800 --> 00:00:17,600
+One design trains on a combined feature vector. The other trains a learner on each sensor’s features independently.
+
+3
+00:00:17,600 --> 00:00:26,400
+During inference the shared learner receives the combined vector. The central ensemble receives decisions from the individual detectors.
+
+4
+00:00:26,400 --> 00:00:35,400
+The shared learner’s expected input now has a gap. The ensemble can use the remaining decisions if its rule handles an unavailable detector.
+
+5
+00:00:35,400 --> 00:00:44,400
+A changed sensor can affect the shared model’s input. A separate learner can be handled locally if its output still meets the ensemble’s contract.
+
+6
+00:00:44,400 --> 00:00:53,400
+Record what the design combines, which interactions it can learn, and how the system makes a failed or drifted sensor visible.

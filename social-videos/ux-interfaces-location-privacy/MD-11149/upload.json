@@ -1,0 +1,25 @@
+{
+ "id": "MD-11149",
+ "slug": "distinguishing-mqtt-packet-receipt-from-screen-state",
+ "title": "Message Receipt Is Not Screen State",
+ "description": "An OFF update can reach a client before its screen changes. Learn why a receipt acknowledgment does not prove the screen shows the latest state.\n\nFull lesson: https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html",
+ "tags": [
+  "mqtt",
+  "iot",
+  "screens",
+  "messaging",
+  "state-sync"
+ ],
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html",
+ "playlist": "IoT Class: Ux Interfaces Location Privacy",
+ "language": "en",
+ "files": {
+  "landscape": "distinguishing-mqtt-packet-receipt-from-screen-state-16x9.mp4",
+  "9x16": "distinguishing-mqtt-packet-receipt-from-screen-state-9x16.mp4",
+  "captions": "distinguishing-mqtt-packet-receipt-from-screen-state.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1
+}

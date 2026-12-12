@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What changes when a microphone gets a new housing?
+
+2
+00:00:04,500 --> 00:00:11,400
+Keep labelled examples from the old setup as a reference for the retest.
+
+3
+00:00:11,400 --> 00:00:18,300
+A sealed housing can weaken high sounds before the sound features are made.
+
+4
+00:00:18,300 --> 00:00:25,200
+Check device capture and confidence first, then compare hard examples with their labels.
+
+5
+00:00:25,200 --> 00:00:31,800
+A changed housing needs a fresh check using examples with known labels.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

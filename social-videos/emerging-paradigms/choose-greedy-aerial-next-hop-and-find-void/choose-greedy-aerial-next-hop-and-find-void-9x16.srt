@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+A knows the destination’s position and has fresh positions for B and C, the neighbors it can currently use.
+
+2
+00:00:09,000 --> 00:00:17,100
+C looks closer in the plan view. With altitude included, B is closest to the destination.
+
+3
+00:00:17,100 --> 00:00:26,100
+Both neighbors would make progress from A. Greedy forwarding sends the packet to B, the closer of the two to the destination.
+
+4
+00:00:26,100 --> 00:00:35,100
+From B, both usable neighbors are farther from the destination than B is. Greedy forwarding has reached a local void.
+
+5
+00:00:35,100 --> 00:00:44,100
+In the planar example, follow the face boundary until reaching a node closer to the goal than the void entry, then resume greedy forwarding.
+
+6
+00:00:44,100 --> 00:00:53,100
+Log greedy progress and any recovery invocation. A persistent void calls for a validated alternative path or relay repositioning, while the destination’s reachability remains unresolved.

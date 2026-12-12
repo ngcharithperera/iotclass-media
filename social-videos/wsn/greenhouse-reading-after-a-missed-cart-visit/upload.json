@@ -1,0 +1,56 @@
+{
+ "id": "greenhouse-reading-after-a-missed-cart-visit",
+ "module": "wsn",
+ "language": "en",
+ "title": "Greenhouse Reading After a Missed Cart Visit",
+ "description": "The fixed sensor records the aisle and measurement time, then holds the reading for the cart’s planned morning visit. The missed visit leaves the reading at the sensor. Check the oldest undelivered reading and remaining buffer space, and flag the missing aisle before staff use the review. This branch uses a fixed gateway if available when mobile collection cannot meet the decision’s freshness requirement. Keep the aisle uncertain while usable evidence is pending. The next visit is a recovery opportunity if the sensor still holds the reading. If the visit is missed again, keep the aisle flagged and check the buffer. Confirm custody when the cart receives the reading. Gateway ingestion evidence is still pending. Confirm custody when the cart receives the reading, then record gateway upload separately. Keep the original measurement time visible. Recovery makes the reading available for history. It came too late for this review, and even an on-time upload needs a separate check of the measurement’s age.\n\nRead the chapter: https://iotclass.org/wsn/wsn-sm-fund-mobile.html\nInteractive animation: https://iotclass.org/animations/greenhouse-reading-after-a-missed-cart-visit.html",
+ "chapter_link": "https://iotclass.org/wsn/wsn-sm-fund-mobile.html",
+ "animation_link": "https://iotclass.org/animations/greenhouse-reading-after-a-missed-cart-visit.html",
+ "playlist": "IoT Class: wsn",
+ "thumbnail": "greenhouse-reading-after-a-missed-cart-visit-16x9-thumb.png",
+ "source_ref": "MD-11382",
+ "platforms": {
+  "youtube": {
+   "file": "greenhouse-reading-after-a-missed-cart-visit-16x9.mp4",
+   "captions": "greenhouse-reading-after-a-missed-cart-visit-16x9.srt",
+   "title": "Greenhouse Reading After a Missed Cart Visit",
+   "description": "The fixed sensor records the aisle and measurement time, then holds the reading for the cart’s planned morning visit. The missed visit leaves the reading at the sensor. Check the oldest undelivered reading and remaining buffer space, and flag the missing aisle before staff use the review. This branch uses a fixed gateway if available when mobile collection cannot meet the decision’s freshness requirement. Keep the aisle uncertain while usable evidence is pending. The next visit is a recovery opportunity if the sensor still holds the reading. If the visit is missed again, keep the aisle flagged and check the buffer. Confirm custody when the cart receives the reading. Gateway ingestion evidence is still pending. Confirm custody when the cart receives the reading, then record gateway upload separately. Keep the original measurement time visible. Recovery makes the reading available for history. It came too late for this review, and even an on-time upload needs a separate check of the measurement’s age.\n\nRead the chapter: https://iotclass.org/wsn/wsn-sm-fund-mobile.html\nInteractive animation: https://iotclass.org/animations/greenhouse-reading-after-a-missed-cart-visit.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn"
+   ],
+   "playlist": "IoT Class: wsn",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "greenhouse-reading-after-a-missed-cart-visit-9x16.mp4",
+   "captions": "greenhouse-reading-after-a-missed-cart-visit-9x16.srt",
+   "title": "Greenhouse Reading After a Missed Cart Visit #Shorts",
+   "description": "The fixed sensor records the aisle and measurement time, then holds the reading for the cart’s planned morning visit. The missed visit leaves the reading at the sensor. Check the oldest undelivered reading and remaining buffer space, and flag the missing aisle before staff use the review. This branch uses a fixed gateway if available when mobile collection cannot meet the decision’s freshness requirement. Keep the aisle uncertain while usable evidence is pending. The next visit is a recovery opportunity if the sensor still holds the reading. If the visit is missed again, keep the aisle flagged and check the buffer. Confirm custody when the cart receives the reading. Gateway ingestion evidence is still pending. Confirm custody when the cart receives the reading, then record gateway upload separately. Keep the original measurement time visible. Recovery makes the reading available for history. It came too late for this review, and even an on-time upload needs a separate check of the measurement’s age.\n\nRead the chapter: https://iotclass.org/wsn/wsn-sm-fund-mobile.html\nInteractive animation: https://iotclass.org/animations/greenhouse-reading-after-a-missed-cart-visit.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "greenhouse-reading-after-a-missed-cart-visit-9x16.mp4",
+   "caption": "Greenhouse Reading After a Missed Cart Visit #IoT #InternetOfThings #IoTClass #Wsn https://iotclass.org/wsn/wsn-sm-fund-mobile.html"
+  },
+  "instagram_reels": {
+   "file": "greenhouse-reading-after-a-missed-cart-visit-9x16.mp4",
+   "caption": "Greenhouse Reading After a Missed Cart Visit\n\nThe fixed sensor records the aisle and measurement time, then holds the reading for the cart’s planned morning visit. The missed visit leaves the reading at the sensor. Check the oldest undelivered reading and remaining buffer space, and flag the missing aisle before staff use the review. This branch uses a fixed gateway if available when mobile collection cannot meet the decision’s freshness requirement. Keep the aisle uncertain while usable evidence is pending. The next visit is a recovery opportunity if the sensor still holds the reading. If the visit is missed again, keep the aisle flagged and check the buffer. Confirm custody when the cart receives the reading. Gateway ingestion evidence is still pending. Confirm custody when the cart receives the reading, then record gateway upload separately. Keep the original measurement time visible. Recovery makes the reading available for history. It came too late for this review, and even an on-time upload needs a separate check of the measurement’s age.\n\n#IoT #InternetOfThings #IoTClass #Wsn\nChapter link: https://iotclass.org/wsn/wsn-sm-fund-mobile.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

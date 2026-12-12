@@ -1,0 +1,105 @@
+{
+ "slug": "trace-room-availability-evidence",
+ "hook": "When was that room's movement last measured?",
+ "beats": [
+  {
+   "text": "A movement detector (sensor) measures motion; the review starts with what it saw and when.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "sensor",
+    "motion"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Movement"
+     },
+     {
+      "icon": "clock",
+      "label": "Time seen"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "The screen (dashboard) still shows an earlier result while a newer room estimate waits to be passed along.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "dashboard"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "dashboard",
+      "label": "Earlier result"
+     },
+     {
+      "icon": "packet",
+      "label": "New estimate waiting"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "When the connection returns, an update can be too old to tell whether the room is available.",
+   "cites": [
+    6
+   ],
+   "key_terms": [
+    "update"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "wifi",
+      "label": "Connection returns"
+     },
+     {
+      "icon": "clock",
+      "label": "Old update"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Unknown"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check when the evidence was captured before trusting a room availability estimate.",
+  "cites": [
+   1
+  ],
+  "key_terms": [
+   "capture time"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/iot-design-models-evidence.html"
+ },
+ "meta": {
+  "title": "Can You Trust the Room Availability Display?",
+  "description": "Follow a room's motion reading to its display. See why the time of a reading matters and why an old update can leave room availability unknown.",
+  "tags": [
+   "iot",
+   "sensors",
+   "roomavailability",
+   "evidence",
+   "design",
+   "beginners"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, specific question that creates curiosity about whether the room information is current.",
+ "batch": 1
+}

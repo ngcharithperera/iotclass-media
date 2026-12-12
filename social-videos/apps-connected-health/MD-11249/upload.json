@@ -1,0 +1,26 @@
+{
+ "id": "MD-11249",
+ "slug": "nursery-alert-persistence-and-delivery",
+ "title": "Why a fictional nursery alert needs two clocks",
+ "description": "A fictional nursery example separates waiting for readings to stay low from measuring an alert's journey to a phone. Exactly ten seconds does not satisfy this example's strict rule.\n\nFull lesson: https://iotclass.org/apps-connected-health/nursery-safety-reliability.html",
+ "tags": [
+  "iot",
+  "nursery",
+  "sensors",
+  "alerts",
+  "timing",
+  "reliability"
+ ],
+ "chapter_link": "https://iotclass.org/apps-connected-health/nursery-safety-reliability.html",
+ "playlist": "IoT Class: Apps Connected Health",
+ "language": "en",
+ "files": {
+  "landscape": "nursery-alert-persistence-and-delivery-16x9.mp4",
+  "9x16": "nursery-alert-persistence-and-delivery-9x16.mp4",
+  "captions": "nursery-alert-persistence-and-delivery.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "ada",
+ "hook_score": 4,
+ "batch": 1
+}

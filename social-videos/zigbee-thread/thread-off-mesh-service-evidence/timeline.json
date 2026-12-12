@@ -1,0 +1,42 @@
+{
+ "slug": "thread-off-mesh-service-evidence",
+ "frames": [
+  {
+   "heading": "Thread Off-Mesh Service Evidence",
+   "caption": "The review asks whether the controller outside the mesh can reach a named service inside it.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Thread Off-Mesh Service Evidence",
+   "caption": "The mesh-local probe reaches the service. Its result supports reachability from inside the mesh.",
+   "start": 8.1,
+   "end": 15.5
+  },
+  {
+   "heading": "Thread Off-Mesh Service Evidence",
+   "caption": "The Border Router status says it is up. The controller still needs its own service evidence.",
+   "start": 15.5,
+   "end": 23.6
+  },
+  {
+   "heading": "Thread Off-Mesh Service Evidence",
+   "caption": "The controller resolves the intended service to Endpoint S. Its service response and forwarding evidence are still pending.",
+   "start": 23.6,
+   "end": 32.400000000000006
+  },
+  {
+   "heading": "Thread Off-Mesh Service Evidence",
+   "caption": "The controller gets the expected response from Endpoint S. The controller capture does not identify the forwarding router on its own.",
+   "start": 32.400000000000006,
+   "end": 41.400000000000006
+  },
+  {
+   "heading": "Thread Off-Mesh Service Evidence",
+   "caption": "The named Border Router’s forwarding record matches the controller exchange. Record off-mesh reachability for this service and path.",
+   "start": 41.400000000000006,
+   "end": 50.2
+  }
+ ],
+ "title": "Thread Off-Mesh Service Evidence"
+}

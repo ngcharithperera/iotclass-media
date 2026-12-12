@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+The server sends the current shared model to participating devices.
+
+2
+00:00:06,000 --> 00:00:14,800
+Each device learns from its own records and produces a model update that may reveal information about them.
+
+3
+00:00:14,800 --> 00:00:22,550
+Clipping limits how large an update can be. The clipped update can still reveal information.
+
+4
+00:00:22,550 --> 00:00:28,550
+With direct collection, the server can inspect each device’s update.
+
+5
+00:00:28,550 --> 00:00:36,650
+With a suitable secure aggregation protocol, the server can receive the sum without seeing individual updates.
+
+6
+00:00:36,650 --> 00:00:45,650
+Test what can leak, watch for malicious updates and changing data patterns, and keep the previous model available for rollback.

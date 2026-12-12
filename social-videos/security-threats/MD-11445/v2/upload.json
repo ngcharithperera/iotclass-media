@@ -1,0 +1,27 @@
+{
+ "id": "MD-11445",
+ "slug": "reviewing-battery-report-and-power-mode-mismatches",
+ "title": "When Battery Reports Don't Match Available Power",
+ "description": "False battery reports can stop power saving or slow measurements unnecessarily. Compare actual power, reported charge, and device behavior.\n\nFull lesson: https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html",
+ "tags": [
+  "battery",
+  "iot",
+  "power",
+  "sensors",
+  "security",
+  "measurements"
+ ],
+ "chapter_link": "https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html",
+ "playlist": "IoT Class: Security Threats",
+ "language": "en",
+ "files": {
+  "landscape": "reviewing-battery-report-and-power-mode-mismatches-16x9.mp4",
+  "9x16": "reviewing-battery-report-and-power-mode-mismatches-9x16.mp4",
+  "captions": "reviewing-battery-report-and-power-mode-mismatches.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "shelly",
+ "hook_score": 3,
+ "batch": 2,
+ "version": "v2"
+}

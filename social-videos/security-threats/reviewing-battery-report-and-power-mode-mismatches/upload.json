@@ -1,0 +1,56 @@
+{
+ "id": "reviewing-battery-report-and-power-mode-mismatches",
+ "module": "security-threats",
+ "language": "en",
+ "title": "Reviewing Battery-Report and Sampling Mismatches",
+ "description": "When the charge report agrees with evidence of ample power, the device can keep sampling normally. The battery evidence points to low power, but the high report may keep power saving from starting. If the device keeps operating in normal mode as its battery runs low, it may shut down and stop sampling. In a separate case, a false low report may slow sampling while the battery still has ample power. Record the battery evidence and charge report, then compare the expected mode and sampling with what the device did.\n\nRead the chapter: https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html\nInteractive animation: https://iotclass.org/animations/reviewing-battery-report-and-power-mode-mismatches.html",
+ "chapter_link": "https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html",
+ "animation_link": "https://iotclass.org/animations/reviewing-battery-report-and-power-mode-mismatches.html",
+ "playlist": "IoT Class: security-threats",
+ "thumbnail": "reviewing-battery-report-and-power-mode-mismatches-16x9-thumb.png",
+ "source_ref": "MD-11445",
+ "platforms": {
+  "youtube": {
+   "file": "reviewing-battery-report-and-power-mode-mismatches-16x9.mp4",
+   "captions": "reviewing-battery-report-and-power-mode-mismatches-16x9.srt",
+   "title": "Reviewing Battery-Report and Sampling Mismatches",
+   "description": "When the charge report agrees with evidence of ample power, the device can keep sampling normally. The battery evidence points to low power, but the high report may keep power saving from starting. If the device keeps operating in normal mode as its battery runs low, it may shut down and stop sampling. In a separate case, a false low report may slow sampling while the battery still has ample power. Record the battery evidence and charge report, then compare the expected mode and sampling with what the device did.\n\nRead the chapter: https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html\nInteractive animation: https://iotclass.org/animations/reviewing-battery-report-and-power-mode-mismatches.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats"
+   ],
+   "playlist": "IoT Class: security-threats",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "reviewing-battery-report-and-power-mode-mismatches-9x16.mp4",
+   "captions": "reviewing-battery-report-and-power-mode-mismatches-9x16.srt",
+   "title": "Reviewing Battery-Report and Sampling Mismatches #Shorts",
+   "description": "When the charge report agrees with evidence of ample power, the device can keep sampling normally. The battery evidence points to low power, but the high report may keep power saving from starting. If the device keeps operating in normal mode as its battery runs low, it may shut down and stop sampling. In a separate case, a false low report may slow sampling while the battery still has ample power. Record the battery evidence and charge report, then compare the expected mode and sampling with what the device did.\n\nRead the chapter: https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html\nInteractive animation: https://iotclass.org/animations/reviewing-battery-report-and-power-mode-mismatches.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "SecurityThreats",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "reviewing-battery-report-and-power-mode-mismatches-9x16.mp4",
+   "caption": "Reviewing Battery-Report and Sampling Mismatches #IoT #InternetOfThings #IoTClass #SecurityThreats https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html"
+  },
+  "instagram_reels": {
+   "file": "reviewing-battery-report-and-power-mode-mismatches-9x16.mp4",
+   "caption": "Reviewing Battery-Report and Sampling Mismatches\n\nWhen the charge report agrees with evidence of ample power, the device can keep sampling normally. The battery evidence points to low power, but the high report may keep power saving from starting. If the device keeps operating in normal mode as its battery runs low, it may shut down and stop sampling. In a separate case, a false low report may slow sampling while the battery still has ample power. Record the battery evidence and charge report, then compare the expected mode and sampling with what the device did.\n\n#IoT #InternetOfThings #IoTClass #SecurityThreats\nChapter link: https://iotclass.org/security-threats/threats-attack-scenarios-review-method.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

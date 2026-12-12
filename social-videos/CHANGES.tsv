@@ -1,0 +1,28 @@
+slug	id	module	change	detail
+checking-an-lldp-switch-port-mismatch	MD-11123	networking-core	beat labels re-specified (label overflowed its tile)	hook_score 4->4
+repeated-psg-validation-for-sleep-trends	MD-11244	apps-connected-health	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+sign-in-and-report-permission-review	MD-11257	cloud-computing	takeaway rewritten (overlap with a beat >=50%)	hook_score 3->3
+goodnight-scene-confirmation-evidence	MD-11294	ux-connected-products	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+cloud-and-gateway-control-during-a-wan-outage	MD-11304	analytics-ml	beat labels re-specified (label overflowed its tile)	hook_score 4->4
+testing-independence-of-management-controls	MD-11443	security-threats	WITHDRAW v1: do not post	new takeaway fails the novice gate after 4 rounds (v1 takeaway also repeated a beat)
+distinguish-stopped-pump-flow-from-missing-telemetry	MD-11150	visualization	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+trace-room-readings-to-a-count-only-message	MD-11279	privacy-compliance	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+trace-commissioning-load-on-shared-routers	MD-11313	design-methodology	WITHDRAW v1: do not post	a label overflows its tile at 16:9 after 3 label re-specs (v1 fails the new label gate)
+capture-the-rail-at-the-sensor	MD-11319	design-methodology	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+distinguish-link-relay-site-independence	MD-11411	emerging-paradigms	beat labels re-specified (label overflowed its tile)	hook_score 4->4
+test-fixed-cabinet-radio-and-service	MD-11453	wifi-mobile	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+thread-off-mesh-service-evidence	MD-11158	zigbee-thread	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+tpl5110-verified-commit-and-forced-off	MD-11227	analytics-ml	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+firmware-change-and-model-release-evidence	MD-11239	analytics-ml	beat labels re-specified (label overflowed its tile)	hook_score 3->3
+coap-confirmable-final-ack-wait	MD-11264	coap	takeaway rewritten (overlap with a beat >=50%)	hook_score 3->3
+trace-room-availability-evidence	MD-11289	ux-connected-products	takeaway rewritten (overlap with a beat >=50%); label padding fixed in renderer	hook_score 4->4
+review-device-transfer-or-retirement-evidence	MD-11339	ux-connected-products	takeaway rewritten (overlap with a beat >=50%); beat labels re-specified (label overflowed its tile)	hook_score 4->4
+gateway-key-location-and-access-evidence	MD-11434	security-threats	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+reused-address-reading-attribution	MD-11117	networking-core	label padding fixed in renderer	hook_score 4->4
+spoken-lighting-correction	MD-11138	ux-interfaces-location-privacy	label padding fixed in renderer	hook_score 4->4
+zigbee-frame-counter-restart-check	MD-11166	zigbee-thread	beat labels re-specified (label overflowed its tile)	hook_score 4->4
+track-fusion-source-dependence	MD-11217	analytics-ml	takeaway rewritten (overlap with a beat >=50%)	hook_score 3->4
+tracing-a-doorway-reading-through-a-backhaul-outage	MD-11338	ux-connected-products	takeaway rewritten (overlap with a beat >=50%); label padding fixed in renderer	hook_score 4->4
+reviewing-battery-report-and-power-mode-mismatches	MD-11445	security-threats	beat labels re-specified (label overflowed its tile)	hook_score 3->3
+finding-the-first-failed-wifi-publish-stage	MD-11450	wifi-mobile	takeaway rewritten (overlap with a beat >=50%)	hook_score 4->4
+verifying-sensor-rotation-handoffs-and-coverage-gaps	MD-11460	wsn	takeaway rewritten (overlap with a beat >=50%); beat labels re-specified (label overflowed its tile)	hook_score 4->4

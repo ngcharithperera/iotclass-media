@@ -1,0 +1,36 @@
+{
+ "slug": "locate-a-radio-burst-brownout",
+ "frames": [
+  {
+   "heading": "Locate a Radio Burst Brownout",
+   "caption": "The daily budget estimates charge use across the planned workload. The supply-voltage trace shows whether the board can stay running at each moment.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Locate a Radio Burst Brownout",
+   "caption": "The radio draws a burst of current. The device rail stays above its brownout threshold with the full source. Predict what changes as the source nears empty.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Locate a Radio Burst Brownout",
+   "caption": "At the same scheduled burst, the near-empty source sags below the brownout threshold in this run. The device resets before transmission completes.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Locate a Radio Burst Brownout",
+   "caption": "Which observation fails the peak test? The monitored rail dipped below the threshold long enough for the device to reset during the transmission.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Locate a Radio Burst Brownout",
+   "caption": "Repeat the peak test under the stated source conditions. Capture brief bursts and long quiet periods, and test simultaneous loads when the device allows them.",
+   "start": 36,
+   "end": 45
+  }
+ ],
+ "title": "Locate a Radio Burst Brownout"
+}

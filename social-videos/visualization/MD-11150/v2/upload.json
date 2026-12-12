@@ -1,0 +1,26 @@
+{
+ "id": "MD-11150",
+ "slug": "distinguish-stopped-pump-flow-from-missing-telemetry",
+ "title": "Stopped Pump or Missing Readings?",
+ "description": "Learn why a zero flow reading from a while ago cannot tell you whether a pump is stopped now.\n\nFull lesson: https://iotclass.org/visualization/data-visualization-realtime.html",
+ "tags": [
+  "pump",
+  "flow",
+  "readings",
+  "monitoring",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/visualization/data-visualization-realtime.html",
+ "playlist": "IoT Class: Visualization",
+ "language": "en",
+ "files": {
+  "landscape": "distinguish-stopped-pump-flow-from-missing-telemetry-16x9.mp4",
+  "9x16": "distinguish-stopped-pump-flow-from-missing-telemetry-9x16.mp4",
+  "captions": "distinguish-stopped-pump-flow-from-missing-telemetry.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "dora",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v2"
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "test-fixed-cabinet-radio-and-service",
+ "frames": [
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "Follow a small sensor report from the cabinet, through the access point, to the service that receives it.",
+   "start": 0,
+   "end": 8.8
+  },
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "Measure at the final sensor position with the fitted case and normal door positions. Repeat under busy office load.",
+   "start": 8.8,
+   "end": 17.8
+  },
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "Compare only supported bands and profiles. For a 2.4 GHz candidate, check the local plan. Devices on a shared channel may hear each other and wait, while devices on partly overlapping channels may fail to take turns.",
+   "start": 17.8,
+   "end": 26.8
+  },
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "Log what happens on the radio hop and at the service. Check retries, missing reports, delay, energy and whether the service reading is current.",
+   "start": 26.8,
+   "end": 35.8
+  },
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "In this test the local Wi-Fi signal is still visible while new reports stop reaching the outside service. Check the reading at the service itself.",
+   "start": 35.8,
+   "end": 44.8
+  },
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "Test restart and failed-join recovery, support reset and updates. Record return time, lost work and whether current reports reach the service again.",
+   "start": 44.8,
+   "end": 53.8
+  },
+  {
+   "heading": "Test the cabinet sensor at its installed site",
+   "caption": "Limit approval to the tested installation and service path. Record who monitors it and which changes trigger a retest.",
+   "start": 53.8,
+   "end": 62.8
+  }
+ ],
+ "title": "Test the cabinet sensor at its installed site"
+}

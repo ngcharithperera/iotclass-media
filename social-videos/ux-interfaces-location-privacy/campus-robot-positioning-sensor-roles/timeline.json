@@ -1,0 +1,48 @@
+{
+ "slug": "campus-robot-positioning-sensor-roles",
+ "frames": [
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "The robot’s intended sidewalk is 1.5 m wide.",
+   "start": 0,
+   "end": 5.3
+  },
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "A modeled 3 m starting error puts the GPS estimate on the wrong sidewalk while the actual robot holds its original position.",
+   "start": 5.3,
+   "end": 14.3
+  },
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "A modeled 3 m starting error produces the wrong sidewalk match. Following the resulting route takes the robot into the traffic lane.",
+   "start": 14.3,
+   "end": 23.3
+  },
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "The robot returns to its original position on the intended sidewalk for the sensor-fusion replay.",
+   "start": 23.3,
+   "end": 31.05
+  },
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "Standard GPS locates the robot in the campus area. Its 5–10 m accuracy cannot reliably identify the sidewalk.",
+   "start": 31.05,
+   "end": 39.85
+  },
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "Computer vision detects sidewalk edges so the robot can track its intended path.",
+   "start": 39.85,
+   "end": 46.9
+  },
+  {
+   "heading": "Campus Robot Positioning and Sensor Roles",
+   "caption": "GPS supplies campus context, vision tracks the sidewalk edges and lidar detects the person ahead. The display ends at detection.",
+   "start": 46.9,
+   "end": 55.9
+  }
+ ],
+ "title": "Campus Robot Positioning and Sensor Roles"
+}

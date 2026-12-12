@@ -1,0 +1,112 @@
+{
+ "slug": "retest-audio-evidence-after-a-housing-change",
+ "hook": "What should you compare after changing a microphone's case?",
+ "beats": [
+  {
+   "text": "Start with labelled examples from the existing setup for comparison.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "labelled cases"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Old setup"
+     },
+     {
+      "icon": "document",
+      "label": "Labelled examples"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A sealed case can make high-pitched sounds quieter before they reach the sound analysis.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "sealed housing",
+    "high frequencies"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Sealed case"
+     },
+     {
+      "icon": "sensor",
+      "label": "Quieter sound"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Test difficult examples against their labels to find mistakes with the changed setup.",
+   "cites": [
+    4
+   ],
+   "key_terms": [
+    "hard cases",
+    "labels"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Hard examples"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Compare labels"
+     },
+     {
+      "icon": "cross",
+      "label": "Find mistakes"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Retest sound detection when the microphone's case changes.",
+  "cites": [
+   2,
+   4
+  ],
+  "key_terms": [
+   "sealed housing",
+   "hard cases"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/modeling-audio-features.html"
+ },
+ "meta": {
+  "title": "Retest Audio After a Housing Change",
+  "description": "See why a microphone case change calls for another sound detection test.",
+  "tags": [
+   "audio",
+   "microphone",
+   "testing",
+   "sound",
+   "iot"
+  ]
+ },
+ "hook_score": 3,
+ "hook_scores_3_runs": [
+  4,
+  3,
+  3
+ ],
+ "batch": 2,
+ "novice_clean_runs_of_3": 3
+}

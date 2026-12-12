@@ -1,0 +1,117 @@
+{
+ "slug": "thread-off-mesh-service-evidence",
+ "hook": "Can a device outside the network reach a service inside?",
+ "beats": [
+  {
+   "text": "A test inside the network reaches the service, but only proves the inside path works.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "mesh-local probe",
+    "reachability"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Inside"
+     },
+     {
+      "icon": "server",
+      "label": "Service"
+     },
+     {
+      "icon": "check"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The connecting router is on, but the outside device still needs its own test.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "Border Router",
+    "controller"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "gateway",
+      "label": "Router on"
+     },
+     {
+      "icon": "device",
+      "label": "Outside device"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Test needed"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The outside device gets the expected reply; the router's matching log shows which path carried it.",
+   "cites": [
+    5,
+    6
+   ],
+   "key_terms": [
+    "controller",
+    "forwarding record"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Outside device"
+     },
+     {
+      "icon": "server",
+      "label": "Expected reply"
+     },
+     {
+      "icon": "gateway",
+      "label": "Path log"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A router status shows availability; only a matching service exchange proves the tested path.",
+  "cites": [
+   5,
+   6
+  ],
+  "key_terms": [
+   "off-mesh reachability",
+   "forwarding record"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/zigbee-thread/thread-introduction.html"
+ },
+ "meta": {
+  "title": "Can an outside device reach a Thread service?",
+  "description": "See why an inside test and a router's status are not enough to show that an outside device can reach a service.",
+  "tags": [
+   "thread",
+   "network",
+   "mesh",
+   "router",
+   "connectivity",
+   "evidence"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, practical question that makes me curious about whether the device can connect.",
+ "batch": 1
+}

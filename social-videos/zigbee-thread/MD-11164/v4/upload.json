@@ -1,0 +1,27 @@
+{
+ "id": "MD-11164",
+ "slug": "locating-missing-zigbee-monitoring-reports",
+ "title": "Where Do Missing Monitoring Reports Go?",
+ "description": "Compare reports during quiet and noisy machine operation. Follow the same report between devices and check whether it reaches the machine that needs it in time.\n\nFull lesson: https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html",
+ "tags": [
+  "zigbee",
+  "monitoring",
+  "iot",
+  "troubleshooting",
+  "industrial",
+  "reports"
+ ],
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html",
+ "playlist": "IoT Class: Zigbee Thread",
+ "language": "en",
+ "files": {
+  "landscape": "locating-missing-zigbee-monitoring-reports-16x9.mp4",
+  "9x16": "locating-missing-zigbee-monitoring-reports-9x16.mp4",
+  "captions": "locating-missing-zigbee-monitoring-reports.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "remi",
+ "hook_score": 4,
+ "batch": 1,
+ "version": "v4"
+}

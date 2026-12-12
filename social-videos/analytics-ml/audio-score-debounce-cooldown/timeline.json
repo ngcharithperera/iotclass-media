@@ -1,0 +1,36 @@
+{
+ "slug": "audio-score-debounce-cooldown",
+ "frames": [
+  {
+   "heading": "Following Audio Debounce and Cooldown",
+   "caption": "The dots show when decision scores are available. The event rule checks them in time order.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Following Audio Debounce and Cooldown",
+   "caption": "An above-threshold score starts the check. A score at or below the line resets it.",
+   "start": 8.1,
+   "end": 15.85
+  },
+  {
+   "heading": "Following Audio Debounce and Cooldown",
+   "caption": "At the next qualifying decision score after the duration elapses, the device reports and starts cooldown.",
+   "start": 15.85,
+   "end": 23.95
+  },
+  {
+   "heading": "Following Audio Debounce and Cooldown",
+   "caption": "Cooldown suppresses a repeat report even when the scores could otherwise pass debounce.",
+   "start": 23.95,
+   "end": 31
+  },
+  {
+   "heading": "Following Audio Debounce and Cooldown",
+   "caption": "Cooldown expires with the score below threshold. A fresh run starts debounce, confirms another report and starts another cooldown.",
+   "start": 31,
+   "end": 40
+  }
+ ],
+ "title": "Following Audio Debounce and Cooldown"
+}

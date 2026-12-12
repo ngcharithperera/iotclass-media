@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,400
+The remote app shows a recent closed reading and when the sensor took it.
+
+2
+00:00:07,400 --> 00:00:15,850
+The gateway receives the open reading over local radio while the link to the service is down.
+
+3
+00:00:15,850 --> 00:00:24,300
+The gateway stores the open sample. The support log shows receipt of that sample during the outage.
+
+4
+00:00:24,300 --> 00:00:33,300
+The last reported value is closed. It has aged past the freshness rule, so the app cannot establish the current state.
+
+5
+00:00:33,300 --> 00:00:41,750
+The open reading arrives after recovery. It is still stale because its age is measured from sampling.
+
+6
+00:00:41,750 --> 00:00:48,800
+Which record shows that one endpoint sample reached the gateway during the outage?

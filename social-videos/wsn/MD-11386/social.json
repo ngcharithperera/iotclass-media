@@ -1,0 +1,113 @@
+{
+ "slug": "asset-lookup-with-partial-node-replies",
+ "hook": "A tool was spotted earlier. Where is it now?",
+ "beats": [
+  {
+   "text": "A fixed device saw the tool earlier and saved what it saw.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "node",
+    "observation"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Fixed device"
+     },
+     {
+      "icon": "document",
+      "label": "Earlier sighting"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A central device asks fixed devices in the area what they saved.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "gateway",
+    "fixed nodes"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "gateway",
+      "label": "Central device"
+     },
+     {
+      "icon": "device",
+      "label": "Fixed devices"
+     },
+     {
+      "icon": "document",
+      "label": "Saved sightings"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "An earlier sighting and a missing reply leave the tool's current location unknown.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "sighting",
+    "missing reply"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Earlier sighting"
+     },
+     {
+      "icon": "warning",
+      "label": "Missing reply"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Location unknown"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A missing reply cannot tell us where the tool is now.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "missing reply"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wsn/wsn-tracking-formulations.html"
+ },
+ "meta": {
+  "title": "Finding a Tool When Some Devices Don't Reply",
+  "description": "An earlier sighting and missing replies can leave a tool's current location unknown.",
+  "tags": [
+   "tracking",
+   "sensors",
+   "devices",
+   "location",
+   "evidence",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It asks a clear, relatable question that creates curiosity about where the tool went.",
+ "batch": 1
+}

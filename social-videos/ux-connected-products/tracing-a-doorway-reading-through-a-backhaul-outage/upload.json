@@ -1,0 +1,56 @@
+{
+ "id": "tracing-a-doorway-reading-through-a-backhaul-outage",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Tracing a Doorway Reading Through a Backhaul Outage",
+ "description": "The remote app shows a recent closed reading and when the sensor took it. The gateway receives the open reading over local radio while the link to the service is down. The gateway stores the open sample. The support log shows receipt of that sample during the outage. The last reported value is closed. It has aged past the freshness rule, so the app cannot establish the current state. The open reading arrives after recovery. It is still stale because its age is measured from sampling. Which record shows that one endpoint sample reached the gateway during the outage?\n\nRead the chapter: https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html\nInteractive animation: https://iotclass.org/animations/tracing-a-doorway-reading-through-a-backhaul-outage.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html",
+ "animation_link": "https://iotclass.org/animations/tracing-a-doorway-reading-through-a-backhaul-outage.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "tracing-a-doorway-reading-through-a-backhaul-outage-16x9-thumb.png",
+ "source_ref": "MD-11338",
+ "platforms": {
+  "youtube": {
+   "file": "tracing-a-doorway-reading-through-a-backhaul-outage-16x9.mp4",
+   "captions": "tracing-a-doorway-reading-through-a-backhaul-outage-16x9.srt",
+   "title": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "description": "The remote app shows a recent closed reading and when the sensor took it. The gateway receives the open reading over local radio while the link to the service is down. The gateway stores the open sample. The support log shows receipt of that sample during the outage. The last reported value is closed. It has aged past the freshness rule, so the app cannot establish the current state. The open reading arrives after recovery. It is still stale because its age is measured from sampling. Which record shows that one endpoint sample reached the gateway during the outage?\n\nRead the chapter: https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html\nInteractive animation: https://iotclass.org/animations/tracing-a-doorway-reading-through-a-backhaul-outage.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "tracing-a-doorway-reading-through-a-backhaul-outage-9x16.mp4",
+   "captions": "tracing-a-doorway-reading-through-a-backhaul-outage-9x16.srt",
+   "title": "Tracing a Doorway Reading Through a Backhaul Outage #Shorts",
+   "description": "The remote app shows a recent closed reading and when the sensor took it. The gateway receives the open reading over local radio while the link to the service is down. The gateway stores the open sample. The support log shows receipt of that sample during the outage. The last reported value is closed. It has aged past the freshness rule, so the app cannot establish the current state. The open reading arrives after recovery. It is still stale because its age is measured from sampling. Which record shows that one endpoint sample reached the gateway during the outage?\n\nRead the chapter: https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html\nInteractive animation: https://iotclass.org/animations/tracing-a-doorway-reading-through-a-backhaul-outage.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "tracing-a-doorway-reading-through-a-backhaul-outage-9x16.mp4",
+   "caption": "Tracing a Doorway Reading Through a Backhaul Outage #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html"
+  },
+  "instagram_reels": {
+   "file": "tracing-a-doorway-reading-through-a-backhaul-outage-9x16.mp4",
+   "caption": "Tracing a Doorway Reading Through a Backhaul Outage\n\nThe remote app shows a recent closed reading and when the sensor took it. The gateway receives the open reading over local radio while the link to the service is down. The gateway stores the open sample. The support log shows receipt of that sample during the outage. The last reported value is closed. It has aged past the freshness rule, so the app cannot establish the current state. The open reading arrives after recovery. It is still stale because its age is measured from sampling. Which record shows that one endpoint sample reached the gateway during the outage?\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/connected-devices-fundamentals.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

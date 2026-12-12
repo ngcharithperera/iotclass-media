@@ -1,0 +1,42 @@
+{
+ "slug": "locate-failures-in-platform-planes",
+ "frames": [
+  {
+   "heading": "Locate Failures in Platform Planes",
+   "caption": "The gateway proves which device connected. The facilities operator can read building data, and the scoped policy denies their threshold change.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Locate Failures in Platform Planes",
+   "caption": "A requester can have command permission while the device status is stale. This policy blocks delivery. A platform can instead qualify the command under its declared policy.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Locate Failures in Platform Planes",
+   "caption": "Disabling the operator revokes their access. The separately authenticated gateway can keep reporting.",
+   "start": 18,
+   "end": 25.05
+  },
+  {
+   "heading": "Locate Failures in Platform Planes",
+   "caption": "Removing the mapping stops the app from discovering the service. The application plane still holds the historical observations.",
+   "start": 25.05,
+   "end": 33.85
+  },
+  {
+   "heading": "Locate Failures in Platform Planes",
+   "caption": "The authenticated report failed during the merge. Quarantine preserves the original payload and its provenance so the team can inspect the failure.",
+   "start": 33.85,
+   "end": 42.85
+  },
+  {
+   "heading": "Locate Failures in Platform Planes",
+   "caption": "Use the status record, account state, app mapping or quarantine record to find the failed handoff and explain what still works.",
+   "start": 42.85,
+   "end": 51.85
+  }
+ ],
+ "title": "Locate Failures in Platform Planes"
+}

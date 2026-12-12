@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Why does the room sensor report only sometimes?
+
+2
+00:00:04,500 --> 00:00:10,800
+Mark the time period when the room sensor reports only sometimes.
+
+3
+00:00:10,800 --> 00:00:16,500
+The message-checking tool (analyzer) shows repeated attempts to send.
+
+4
+00:00:16,500 --> 00:00:22,800
+Compare those attempts with missing reports in the same time period.
+
+5
+00:00:22,800 --> 00:00:30,000
+Choose who will test again and check room conditions before updating the written account.
+
+6
+00:00:30,000 --> 00:00:34,000
+Read the full lesson on iotclass.org

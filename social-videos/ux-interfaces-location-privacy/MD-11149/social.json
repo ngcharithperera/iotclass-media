@@ -1,0 +1,103 @@
+{
+ "slug": "distinguishing-mqtt-packet-receipt-from-screen-state",
+ "hook": "Can a screen say ON after the OFF message arrives?",
+ "beats": [
+  {
+   "text": "The device changes to OFF and sends the update.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "publishes"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "device"
+     },
+     {
+      "icon": "packet",
+      "label": "OFF update"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The broker stores OFF, while both screens still show the earlier report.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "retained"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "server",
+      "label": "stores OFF"
+     },
+     {
+      "icon": "dashboard",
+      "label": "old screen"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Both clients can acknowledge receipt before either screen finishes updating.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "acknowledge receipt"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "received"
+     },
+     {
+      "icon": "clock",
+      "label": "still waiting"
+     },
+     {
+      "icon": "dashboard",
+      "label": "old display"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A message receipt does not prove that a screen shows the new state.",
+  "cites": [
+   3
+  ],
+  "key_terms": [
+   "acknowledge receipt"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-interfaces-location-privacy/ux-design-accessibility-multidevice-sync.html"
+ },
+ "meta": {
+  "title": "Message Receipt Is Not Screen State",
+  "description": "An OFF update can reach a client before its screen changes. Learn why a receipt acknowledgment does not prove the screen shows the latest state.",
+  "tags": [
+   "mqtt",
+   "iot",
+   "screens",
+   "messaging",
+   "state-sync"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The surprising mismatch between an OFF message arriving and a screen still saying ON makes me curious.",
+ "batch": 1
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "choose-greedy-aerial-next-hop-and-find-void",
+ "frames": [
+  {
+   "heading": "Greedy forwarding and the aerial routing void",
+   "caption": "A knows the destination’s position and has fresh positions for B and C, the neighbors it can currently use.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Greedy forwarding and the aerial routing void",
+   "caption": "C looks closer in the plan view. With altitude included, B is closest to the destination.",
+   "start": 9,
+   "end": 17.1
+  },
+  {
+   "heading": "Greedy forwarding and the aerial routing void",
+   "caption": "Both neighbors would make progress from A. Greedy forwarding sends the packet to B, the closer of the two to the destination.",
+   "start": 17.1,
+   "end": 26.1
+  },
+  {
+   "heading": "Greedy forwarding and the aerial routing void",
+   "caption": "From B, both usable neighbors are farther from the destination than B is. Greedy forwarding has reached a local void.",
+   "start": 26.1,
+   "end": 35.1
+  },
+  {
+   "heading": "Greedy forwarding and the aerial routing void",
+   "caption": "In the planar example, follow the face boundary until reaching a node closer to the goal than the void entry, then resume greedy forwarding.",
+   "start": 35.1,
+   "end": 44.1
+  },
+  {
+   "heading": "Greedy forwarding and the aerial routing void",
+   "caption": "Log greedy progress and any recovery invocation. A persistent void calls for a validated alternative path or relay repositioning, while the destination’s reachability remains unresolved.",
+   "start": 44.1,
+   "end": 53.1
+  }
+ ],
+ "title": "Greedy forwarding and the aerial routing void"
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:07,400
+Both controllers start from the same room assignment. The hub keeps the definitive copy.
+
+2
+00:00:07,400 --> 00:00:16,400
+The cloud controller requests a move to Hallway using the original assignment. Its request is still waiting to reach the hub.
+
+3
+00:00:16,400 --> 00:00:24,500
+The hub accepts the local edit and assigns the lamp to Living Room in the app.
+
+4
+00:00:24,500 --> 00:00:32,250
+The delayed write carries an older version. The hub rejects it and keeps Living Room.
+
+5
+00:00:32,250 --> 00:00:41,050
+The cloud controller refreshes from the hub. The user can review the current assignment before requesting another move.

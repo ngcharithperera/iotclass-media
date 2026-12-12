@@ -1,0 +1,113 @@
+{
+ "slug": "checking-an-lldp-switch-port-mismatch",
+ "hook": "The switch matches. Is the gateway plugged into the planned port?",
+ "beats": [
+  {
+   "text": "Start with the cable map: it names the switch and port where the gateway should connect.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "cable map"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Cable map"
+     },
+     {
+      "icon": "server",
+      "label": "Switch"
+     },
+     {
+      "icon": "server",
+      "label": "Port"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The gateway reads the switch and sending port from its LLDP (neighbor details) advertisement.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "LLDP advertisement"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "gateway",
+      "label": "Gateway"
+     },
+     {
+      "icon": "packet",
+      "label": "Ad"
+     },
+     {
+      "icon": "server",
+      "label": "Switch / port"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "After a cable move, read fresh LLDP (neighbor details) and compare its port with the plan.",
+   "cites": [
+    3,
+    4
+   ],
+   "key_terms": [
+    "LLDP"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "gateway",
+      "label": "Moved cable"
+     },
+     {
+      "icon": "packet",
+      "label": "Fresh LLDP"
+     },
+     {
+      "icon": "document",
+      "label": "Port plan"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A matching switch does not prove the gateway uses the planned port; check the advertised port.",
+  "cites": [
+   4
+  ],
+  "key_terms": [
+   "advertised port"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/networking-core/wired-comm-fundamentals.html"
+ },
+ "meta": {
+  "title": "Check an LLDP switch-port mismatch",
+  "description": "Use the cable map and a fresh LLDP advertisement to check where a moved gateway cable ends. LLDP shows the neighboring switch port; test application data separately.",
+  "tags": [
+   "iot",
+   "networking",
+   "lldp",
+   "switch",
+   "ethernet",
+   "gateway"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It poses a clear, practical port-checking question that invites network learners to see whether their setup is correct.",
+ "batch": 1
+}

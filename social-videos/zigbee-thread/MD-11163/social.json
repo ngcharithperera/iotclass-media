@@ -1,0 +1,103 @@
+{
+ "slug": "zigbee-coordinator-replacement-evidence",
+ "hook": "Does passing messages mean every part of your network works?",
+ "beats": [
+  {
+   "text": "One device passes messages along; another decides which new devices can connect.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "router",
+    "Trust Center"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Pass messages"
+     },
+     {
+      "icon": "key",
+      "label": "Allow new connections"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Messages may keep moving after the device that controls new connections is lost.",
+   "cites": [
+    1,
+    2
+   ],
+   "key_terms": [
+    "coordinator",
+    "Trust Center"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "cross",
+      "label": "Connection controller lost"
+     },
+     {
+      "icon": "packet",
+      "label": "Messages still moving"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "Write down which devices you tested and what still needs checking before claiming the system works.",
+   "cites": [
+    5
+   ],
+   "key_terms": [
+    "deployment claim"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Tested devices"
+     },
+     {
+      "icon": "document",
+      "label": "What needs checking"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Only claim success for the parts you tested.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "tested devices"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/zigbee-thread/zigbee-industrial-deployment.html"
+ },
+ "meta": {
+  "title": "Zigbee Replacement: Moving Messages Are Only Part of the Test",
+  "description": "Messages can keep moving even when the device controlling new connections is lost. Write down which devices you tested and what still needs checking before claiming a replacement worked.",
+  "tags": [
+   "zigbee",
+   "networks",
+   "recovery",
+   "testing",
+   "iot",
+   "devices"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear question about whether one sign of activity proves the whole network is working.",
+ "batch": 1
+}

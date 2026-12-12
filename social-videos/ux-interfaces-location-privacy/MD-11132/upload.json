@@ -1,0 +1,26 @@
+{
+ "id": "MD-11132",
+ "slug": "hvac-warning-persistence",
+ "title": "When an HVAC Temperature Warning Appears",
+ "description": "See how a temperature warning timer starts, resets when the room cools, and warns only after the high reading lasts long enough.\n\nFull lesson: https://iotclass.org/ux-interfaces-location-privacy/interface-design-dashboards.html",
+ "tags": [
+  "hvac",
+  "temperature",
+  "warning",
+  "timers",
+  "sensors",
+  "iot"
+ ],
+ "chapter_link": "https://iotclass.org/ux-interfaces-location-privacy/interface-design-dashboards.html",
+ "playlist": "IoT Class: Ux Interfaces Location Privacy",
+ "language": "en",
+ "files": {
+  "landscape": "hvac-warning-persistence-16x9.mp4",
+  "9x16": "hvac-warning-persistence-9x16.mp4",
+  "captions": "hvac-warning-persistence.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1
+}

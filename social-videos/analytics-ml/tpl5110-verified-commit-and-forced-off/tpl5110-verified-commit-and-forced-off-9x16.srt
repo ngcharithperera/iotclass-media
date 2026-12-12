@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,750
+With the load disconnected, account for the timer, switch leakage and any intentionally retained domain.
+
+2
+00:00:07,750 --> 00:00:16,750
+DRV low powers the load. The MCU starts from reset and rebuilds the state it needs without retained RAM.
+
+3
+00:00:16,750 --> 00:00:25,750
+Keep DONE low until required work survives switched-rail removal and outputs are safe. Bound retries and record failed delivery.
+
+4
+00:00:25,750 --> 00:00:33,500
+A clean DONE rising edge causes normal power removal. A hang produces no DONE edge.
+
+5
+00:00:33,500 --> 00:00:42,500
+In repeating timer mode, missing DONE leads to forced-off. DRV goes high before the load rail falls, about 50 ms before the next scheduled wake.
+
+6
+00:00:42,500 --> 00:00:51,500
+Allow time for legitimate cold boot, sensing and retries. When the application requires an earlier safe response, design and verify an independent watchdog action. Record wake-to-DONE and wake-to-forced-off in the fault test.

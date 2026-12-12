@@ -1,0 +1,13 @@
+{
+ "slug": "audio-score-debounce-cooldown",
+ "errors": [],
+ "clipping": [],
+ "16x9": {
+  "frames": 5,
+  "seconds": 40
+ },
+ "9x16": {
+  "frames": 5,
+  "seconds": 40
+ }
+}

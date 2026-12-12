@@ -1,0 +1,42 @@
+{
+ "slug": "tracing-a-doorway-reading-through-a-backhaul-outage",
+ "frames": [
+  {
+   "heading": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "caption": "The remote app shows a recent closed reading and when the sensor took it.",
+   "start": 0,
+   "end": 7.3999999999999995
+  },
+  {
+   "heading": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "caption": "The gateway receives the open reading over local radio while the link to the service is down.",
+   "start": 7.3999999999999995,
+   "end": 15.849999999999998
+  },
+  {
+   "heading": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "caption": "The gateway stores the open sample. The support log shows receipt of that sample during the outage.",
+   "start": 15.849999999999998,
+   "end": 24.299999999999997
+  },
+  {
+   "heading": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "caption": "The last reported value is closed. It has aged past the freshness rule, so the app cannot establish the current state.",
+   "start": 24.299999999999997,
+   "end": 33.3
+  },
+  {
+   "heading": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "caption": "The open reading arrives after recovery. It is still stale because its age is measured from sampling.",
+   "start": 33.3,
+   "end": 41.75
+  },
+  {
+   "heading": "Tracing a Doorway Reading Through a Backhaul Outage",
+   "caption": "Which record shows that one endpoint sample reached the gateway during the outage?",
+   "start": 41.75,
+   "end": 48.8
+  }
+ ],
+ "title": "Tracing a Doorway Reading Through a Backhaul Outage"
+}

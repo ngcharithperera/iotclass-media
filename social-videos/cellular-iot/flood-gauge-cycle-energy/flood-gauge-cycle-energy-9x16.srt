@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+The gauge wakes every hour. Use the event log to identify what the whole device is doing between scheduled wakes.
+
+2
+00:00:09,000 --> 00:00:18,000
+Follow the reference cycle from boot to the receiver’s record, then check what the complete gauge draws after the upload.
+
+3
+00:00:18,000 --> 00:00:27,000
+Longer registration and bounded retries leave less time for sleep in this cycle. Both traces can still have similar sleep current.
+
+4
+00:00:27,000 --> 00:00:36,000
+In this comparison, longer radio activity replaces low-current sleep and raises the cycle total. Use measured voltage and current to find the actual energy.
+
+5
+00:00:36,000 --> 00:00:45,000
+Follow the PSM request through the network outcome, the modem state actually reached and the whole-board current measured in that state.
+
+6
+00:00:45,000 --> 00:00:54,000
+Use the log and trace together to check delivery, recovery without a technician, and the energy spent along the way.

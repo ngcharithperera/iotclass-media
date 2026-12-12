@@ -1,0 +1,115 @@
+{
+ "slug": "review-device-transfer-or-retirement-evidence",
+ "hook": "Can a working device still belong to someone else?",
+ "beats": [
+  {
+   "text": "A shared device can be active while the previous tenant still has permission to use it.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "authorization"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "person",
+      "label": "Previous tenant"
+     },
+     {
+      "icon": "key",
+      "label": "Permission"
+     },
+     {
+      "icon": "device",
+      "label": "Active device"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Hold the transfer until the old account is disconnected and the reset is checked.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "Unlinking",
+    "reset"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "warning",
+      "label": "On hold"
+     },
+     {
+      "icon": "person",
+      "label": "Old account disconnected"
+     },
+     {
+      "icon": "check",
+      "label": "Reset checked"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "For retirement, check that access is denied before wiping and recycling the device.",
+   "cites": [
+    6
+   ],
+   "key_terms": [
+    "verified wipe"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "lock",
+      "label": "Access denied"
+     },
+     {
+      "icon": "check",
+      "label": "Wipe checked"
+     },
+     {
+      "icon": "device",
+      "label": "Recycle device"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check who can use a device before transferring or retiring it.",
+  "cites": [
+   1,
+   2,
+   6
+  ],
+  "key_terms": [
+   "authorization"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/connected-devices-lifecycle-review.html"
+ },
+ "meta": {
+  "title": "Review Device Transfer or Retirement Evidence",
+  "description": "See why a working device needs access checks before transfer or retirement.",
+  "tags": [
+   "connected devices",
+   "device transfer",
+   "retirement",
+   "access",
+   "security",
+   "iot"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "The question raises a clear and slightly surprising concern about who owns a working device, which is likely to make people pause.",
+ "batch": 1
+}

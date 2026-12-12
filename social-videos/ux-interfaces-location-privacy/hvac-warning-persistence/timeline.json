@@ -1,0 +1,48 @@
+{
+ "slug": "hvac-warning-persistence",
+ "frames": [
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "The measured temperature band, the warning timer and the alert are separate.",
+   "start": 0,
+   "end": 6.699999999999999
+  },
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "Both readings enter the warning band at 27 °C. The persistence timer starts and the warning is pending.",
+   "start": 6.699999999999999,
+   "end": 15.5
+  },
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "Recovery before the delay resets the timer. A later warning-band excursion would start a fresh timer.",
+   "start": 15.5,
+   "end": 23.6
+  },
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "The sustained reading emits a warning as soon as it has stayed in the warning band for 2 minutes.",
+   "start": 23.6,
+   "end": 32.6
+  },
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "The delay applies to warnings in this example. A critical reading calls for immediate action.",
+   "start": 32.6,
+   "end": 40.35
+  },
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "Persistence checks time spent in violation. Hysteresis uses separate enter and exit thresholds to reduce repeated toggling near a boundary.",
+   "start": 40.35,
+   "end": 49.35
+  },
+  {
+   "heading": "Following a Persistent HVAC Warning",
+   "caption": "A delay cannot fix a misplaced threshold. If the validated comfort study supports operation at this temperature, revise the warning limit within the evidence and retain critical alerts.",
+   "start": 49.35,
+   "end": 58.35
+  }
+ ],
+ "title": "Following a Persistent HVAC Warning"
+}

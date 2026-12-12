@@ -1,0 +1,56 @@
+{
+ "id": "resolve-a-delayed-room-assignment",
+ "module": "ux-connected-products",
+ "language": "en",
+ "title": "Resolve a Delayed Room Assignment",
+ "description": "Both controllers start from the same room assignment. The hub keeps the definitive copy. The cloud controller requests a move to Hallway using the original assignment. Its request is still waiting to reach the hub. The hub accepts the local edit and assigns the lamp to Living Room in the app. The delayed write carries an older version. The hub rejects it and keeps Living Room. The cloud controller refreshes from the hub. The user can review the current assignment before requesting another move.\n\nRead the chapter: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html\nInteractive animation: https://iotclass.org/animations/resolve-a-delayed-room-assignment.html",
+ "chapter_link": "https://iotclass.org/ux-connected-products/semantic-mapping-risks.html",
+ "animation_link": "https://iotclass.org/animations/resolve-a-delayed-room-assignment.html",
+ "playlist": "IoT Class: ux-connected-products",
+ "thumbnail": "resolve-a-delayed-room-assignment-16x9-thumb.png",
+ "source_ref": "MD-11293",
+ "platforms": {
+  "youtube": {
+   "file": "resolve-a-delayed-room-assignment-16x9.mp4",
+   "captions": "resolve-a-delayed-room-assignment-16x9.srt",
+   "title": "Resolve a Delayed Room Assignment",
+   "description": "Both controllers start from the same room assignment. The hub keeps the definitive copy. The cloud controller requests a move to Hallway using the original assignment. Its request is still waiting to reach the hub. The hub accepts the local edit and assigns the lamp to Living Room in the app. The delayed write carries an older version. The hub rejects it and keeps Living Room. The cloud controller refreshes from the hub. The user can review the current assignment before requesting another move.\n\nRead the chapter: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html\nInteractive animation: https://iotclass.org/animations/resolve-a-delayed-room-assignment.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts"
+   ],
+   "playlist": "IoT Class: ux-connected-products",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "resolve-a-delayed-room-assignment-9x16.mp4",
+   "captions": "resolve-a-delayed-room-assignment-9x16.srt",
+   "title": "Resolve a Delayed Room Assignment #Shorts",
+   "description": "Both controllers start from the same room assignment. The hub keeps the definitive copy. The cloud controller requests a move to Hallway using the original assignment. Its request is still waiting to reach the hub. The hub accepts the local edit and assigns the lamp to Living Room in the app. The delayed write carries an older version. The hub rejects it and keeps Living Room. The cloud controller refreshes from the hub. The user can review the current assignment before requesting another move.\n\nRead the chapter: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html\nInteractive animation: https://iotclass.org/animations/resolve-a-delayed-room-assignment.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "UxConnectedProducts",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "resolve-a-delayed-room-assignment-9x16.mp4",
+   "caption": "Resolve a Delayed Room Assignment #IoT #InternetOfThings #IoTClass #UxConnectedProducts https://iotclass.org/ux-connected-products/semantic-mapping-risks.html"
+  },
+  "instagram_reels": {
+   "file": "resolve-a-delayed-room-assignment-9x16.mp4",
+   "caption": "Resolve a Delayed Room Assignment\n\nBoth controllers start from the same room assignment. The hub keeps the definitive copy. The cloud controller requests a move to Hallway using the original assignment. Its request is still waiting to reach the hub. The hub accepts the local edit and assigns the lamp to Living Room in the app. The delayed write carries an older version. The hub rejects it and keeps Living Room. The cloud controller refreshes from the hub. The user can review the current assignment before requesting another move.\n\n#IoT #InternetOfThings #IoTClass #UxConnectedProducts\nChapter link: https://iotclass.org/ux-connected-products/semantic-mapping-risks.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

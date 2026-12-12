@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+When was that room's movement last measured?
+
+2
+00:00:04,500 --> 00:00:12,000
+A movement detector (sensor) measures motion; the review starts with what it saw and when.
+
+3
+00:00:12,000 --> 00:00:20,400
+The screen (dashboard) still shows an earlier result while a newer room estimate waits to be passed along.
+
+4
+00:00:20,400 --> 00:00:28,500
+When the connection returns, an update can be too old to tell whether the room is available.
+
+5
+00:00:28,500 --> 00:00:35,400
+Show Unknown when the information cannot tell you whether the room is available.
+
+6
+00:00:35,400 --> 00:00:39,400
+Read the full lesson on iotclass.org

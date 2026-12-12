@@ -1,0 +1,117 @@
+{
+ "slug": "locate-a-radio-burst-brownout",
+ "hook": "Can a daily power estimate miss a sudden reset?",
+ "beats": [
+  {
+   "text": "A daily power estimate can miss a brief drop in the device's voltage.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "daily budget",
+    "supply-voltage trace"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Daily estimate"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Brief voltage drop"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "A full power source keeps the device running during a short radio burst.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "radio",
+    "brownout threshold"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Full source"
+     },
+     {
+      "icon": "wifi",
+      "label": "Radio burst"
+     },
+     {
+      "icon": "check",
+      "label": "Keeps running"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "With a nearly empty source, voltage drops too low and the device resets before sending finishes.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "brownout threshold",
+    "transmission"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "battery",
+      "label": "Nearly empty"
+     },
+     {
+      "icon": "dashboard",
+      "label": "Voltage too low"
+     },
+     {
+      "icon": "warning",
+      "label": "Resets before finish"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Check brief power demands as well as daily use.",
+  "cites": [
+   5
+  ],
+  "key_terms": [
+   "peak test",
+   "brief bursts"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/ux-connected-products/device-power-budgets.html"
+ },
+ "meta": {
+  "title": "Locate a Radio Burst Brownout",
+  "description": "See how a brief radio burst can reset a device when its power source is nearly empty.",
+  "tags": [
+   "power",
+   "battery",
+   "radio",
+   "voltage",
+   "devices",
+   "brownout"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 3
+}

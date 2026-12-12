@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What does signing in actually check?
+
+2
+00:00:04,500 --> 00:00:09,500
+Signing in checks who you are.
+
+3
+00:00:09,500 --> 00:00:15,200
+Your assigned permissions (role) let you read the report.
+
+4
+00:00:15,200 --> 00:00:21,200
+After removing permission, check that another report read is denied.
+
+5
+00:00:21,200 --> 00:00:27,800
+Signing in checks who you are; permissions control what you can do.
+
+6
+00:00:27,800 --> 00:00:31,800
+Read the full lesson on iotclass.org

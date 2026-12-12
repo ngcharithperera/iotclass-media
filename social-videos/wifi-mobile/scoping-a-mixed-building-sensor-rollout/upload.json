@@ -1,0 +1,56 @@
+{
+ "id": "scoping-a-mixed-building-sensor-rollout",
+ "module": "wifi-mobile",
+ "language": "en",
+ "title": "Scoping a Mixed Building Wi-Fi Rollout",
+ "description": "The proposal puts every new building sensor on the Wi-Fi used by laptops. Both device classes need installed coverage, delivery and policy evidence. Mains devices need commissioning and power-interruption recovery checks. Battery devices need energy evidence across sleep, normal operation, reconnect and support. Repeat the bench test in the installed position with the same sensor, antenna, enclosure and traffic. For the selected installation, record coverage, joining, network policy and power evidence. Identify who handles replacement and faults, then record what happens during the corresponding site tests. If the cabinet tests pass, limit approval to that recorded installation. Request separate evidence for the other planned installations and retest the selected one after an enclosure change.\n\nRead the chapter: https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html\nInteractive animation: https://iotclass.org/animations/scoping-a-mixed-building-sensor-rollout.html",
+ "chapter_link": "https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html",
+ "animation_link": "https://iotclass.org/animations/scoping-a-mixed-building-sensor-rollout.html",
+ "playlist": "IoT Class: wifi-mobile",
+ "thumbnail": "scoping-a-mixed-building-sensor-rollout-16x9-thumb.png",
+ "source_ref": "MD-11365",
+ "platforms": {
+  "youtube": {
+   "file": "scoping-a-mixed-building-sensor-rollout-16x9.mp4",
+   "captions": "scoping-a-mixed-building-sensor-rollout-16x9.srt",
+   "title": "Scoping a Mixed Building Wi-Fi Rollout",
+   "description": "The proposal puts every new building sensor on the Wi-Fi used by laptops. Both device classes need installed coverage, delivery and policy evidence. Mains devices need commissioning and power-interruption recovery checks. Battery devices need energy evidence across sleep, normal operation, reconnect and support. Repeat the bench test in the installed position with the same sensor, antenna, enclosure and traffic. For the selected installation, record coverage, joining, network policy and power evidence. Identify who handles replacement and faults, then record what happens during the corresponding site tests. If the cabinet tests pass, limit approval to that recorded installation. Request separate evidence for the other planned installations and retest the selected one after an enclosure change.\n\nRead the chapter: https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html\nInteractive animation: https://iotclass.org/animations/scoping-a-mixed-building-sensor-rollout.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile"
+   ],
+   "playlist": "IoT Class: wifi-mobile",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "scoping-a-mixed-building-sensor-rollout-9x16.mp4",
+   "captions": "scoping-a-mixed-building-sensor-rollout-9x16.srt",
+   "title": "Scoping a Mixed Building Wi-Fi Rollout #Shorts",
+   "description": "The proposal puts every new building sensor on the Wi-Fi used by laptops. Both device classes need installed coverage, delivery and policy evidence. Mains devices need commissioning and power-interruption recovery checks. Battery devices need energy evidence across sleep, normal operation, reconnect and support. Repeat the bench test in the installed position with the same sensor, antenna, enclosure and traffic. For the selected installation, record coverage, joining, network policy and power evidence. Identify who handles replacement and faults, then record what happens during the corresponding site tests. If the cabinet tests pass, limit approval to that recorded installation. Request separate evidence for the other planned installations and retest the selected one after an enclosure change.\n\nRead the chapter: https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html\nInteractive animation: https://iotclass.org/animations/scoping-a-mixed-building-sensor-rollout.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "scoping-a-mixed-building-sensor-rollout-9x16.mp4",
+   "caption": "Scoping a Mixed Building Wi-Fi Rollout #IoT #InternetOfThings #IoTClass #WifiMobile https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html"
+  },
+  "instagram_reels": {
+   "file": "scoping-a-mixed-building-sensor-rollout-9x16.mp4",
+   "caption": "Scoping a Mixed Building Wi-Fi Rollout\n\nThe proposal puts every new building sensor on the Wi-Fi used by laptops. Both device classes need installed coverage, delivery and policy evidence. Mains devices need commissioning and power-interruption recovery checks. Battery devices need energy evidence across sleep, normal operation, reconnect and support. Repeat the bench test in the installed position with the same sensor, antenna, enclosure and traffic. For the selected installation, record coverage, joining, network policy and power evidence. Identify who handles replacement and faults, then record what happens during the corresponding site tests. If the cabinet tests pass, limit approval to that recorded installation. Request separate evidence for the other planned installations and retest the selected one after an enclosure change.\n\n#IoT #InternetOfThings #IoTClass #WifiMobile\nChapter link: https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can a working device still be linked to its previous user?
+
+2
+00:00:04,500 --> 00:00:11,700
+The previous tenant can still access the shared device, even while it shows active.
+
+3
+00:00:11,700 --> 00:00:19,200
+The handoff is on hold: removing the old account and resetting are not yet verified.
+
+4
+00:00:19,200 --> 00:00:26,400
+After removing the old account and changing its access keys, its commands are denied.
+
+5
+00:00:26,400 --> 00:00:33,000
+A working device still needs its old access checked before a handoff.
+
+6
+00:00:33,000 --> 00:00:37,000
+Read the full lesson on iotclass.org

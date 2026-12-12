@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:08,100
+The thermostat and service share the keys and state for protecting and verifying the request content.
+
+2
+00:00:08,100 --> 00:00:16,200
+The thermostat protects the reading, request method and inner resource path inside an outer CoAP message.
+
+3
+00:00:16,200 --> 00:00:25,200
+The gateway sees the traffic and the fields it needs to forward the message. It lacks the keys to open the protected content.
+
+4
+00:00:25,200 --> 00:00:32,600
+The service verifies and decrypts the protected content using the shared OSCORE security context.
+
+5
+00:00:32,600 --> 00:00:41,600
+The terminating gateway can read the outer fields after removing DTLS protection, while the OSCORE content stays sealed on the outgoing hop.

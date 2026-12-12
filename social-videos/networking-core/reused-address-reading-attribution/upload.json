@@ -1,0 +1,56 @@
+{
+ "id": "reused-address-reading-attribution",
+ "module": "networking-core",
+ "language": "en",
+ "title": "When a Reused Address Misattributes a Reading",
+ "description": "The original reading belongs to the old record because the original unit was enrolled for that measurement point. The managed enrollment gives the replacement its own identity and intended record. The address now belongs to the replacement’s interface. The dashboard still has a rule left over from the original unit. The dashboard receives the reading and can separately reach the reused address. Its old address rule puts the reading under the wrong measurement point. The application verifies who sent the reading and checks the enrollment before attributing it to the intended record. After restart, check both delivery to the dashboard and the verified attribution to the intended measurement point.\n\nRead the chapter: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html\nInteractive animation: https://iotclass.org/animations/reused-address-reading-attribution.html",
+ "chapter_link": "https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html",
+ "animation_link": "https://iotclass.org/animations/reused-address-reading-attribution.html",
+ "playlist": "IoT Class: networking-core",
+ "thumbnail": "reused-address-reading-attribution-16x9-thumb.png",
+ "source_ref": "MD-11117",
+ "platforms": {
+  "youtube": {
+   "file": "reused-address-reading-attribution-16x9.mp4",
+   "captions": "reused-address-reading-attribution-16x9.srt",
+   "title": "When a Reused Address Misattributes a Reading",
+   "description": "The original reading belongs to the old record because the original unit was enrolled for that measurement point. The managed enrollment gives the replacement its own identity and intended record. The address now belongs to the replacement’s interface. The dashboard still has a rule left over from the original unit. The dashboard receives the reading and can separately reach the reused address. Its old address rule puts the reading under the wrong measurement point. The application verifies who sent the reading and checks the enrollment before attributing it to the intended record. After restart, check both delivery to the dashboard and the verified attribution to the intended measurement point.\n\nRead the chapter: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html\nInteractive animation: https://iotclass.org/animations/reused-address-reading-attribution.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore"
+   ],
+   "playlist": "IoT Class: networking-core",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "reused-address-reading-attribution-9x16.mp4",
+   "captions": "reused-address-reading-attribution-9x16.srt",
+   "title": "When a Reused Address Misattributes a Reading #Shorts",
+   "description": "The original reading belongs to the old record because the original unit was enrolled for that measurement point. The managed enrollment gives the replacement its own identity and intended record. The address now belongs to the replacement’s interface. The dashboard still has a rule left over from the original unit. The dashboard receives the reading and can separately reach the reused address. Its old address rule puts the reading under the wrong measurement point. The application verifies who sent the reading and checks the enrollment before attributing it to the intended record. After restart, check both delivery to the dashboard and the verified attribution to the intended measurement point.\n\nRead the chapter: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html\nInteractive animation: https://iotclass.org/animations/reused-address-reading-attribution.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "NetworkingCore",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "reused-address-reading-attribution-9x16.mp4",
+   "caption": "When a Reused Address Misattributes a Reading #IoT #InternetOfThings #IoTClass #NetworkingCore https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html"
+  },
+  "instagram_reels": {
+   "file": "reused-address-reading-attribution-9x16.mp4",
+   "caption": "When a Reused Address Misattributes a Reading\n\nThe original reading belongs to the old record because the original unit was enrolled for that measurement point. The managed enrollment gives the replacement its own identity and intended record. The address now belongs to the replacement’s interface. The dashboard still has a rule left over from the original unit. The dashboard receives the reading and can separately reach the reused address. Its old address rule puts the reading under the wrong measurement point. The application verifies who sent the reading and checks the enrollment before attributing it to the intended record. After restart, check both delivery to the dashboard and the verified attribution to the intended measurement point.\n\n#IoT #InternetOfThings #IoTClass #NetworkingCore\nChapter link: https://iotclass.org/networking-core/networking-addr-dhcp-resolution.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

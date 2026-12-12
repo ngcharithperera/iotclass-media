@@ -1,0 +1,56 @@
+{
+ "id": "missing-vendor-interface-contract-retest",
+ "module": "testing-validation",
+ "language": "en",
+ "title": "Testing a Missing Vendor Interface",
+ "description": "The other building systems depended on Vendor E's energy interface, which was missing when the team needed it. Vendor E delivered later than promised. The energy integration took 16 weeks against an estimate of 4 weeks, a 12-week gap. Agree on the interface the building code will use. The adapter translates between that contract and the vendor API when it arrives. A mock stands in for the missing interface so the building-side code can be exercised while real vendor compatibility remains pending. The mock passed against the agreed contract. The real API exposes a reply the adapter has to translate. Reopen the plan, reserve integration and commissioning time, and correct the adapter against the pinned contract. Release evidence becomes available only after the corrected real integration passes compatibility and commissioning checks.\n\nRead the chapter: https://iotclass.org/testing-validation/iot-deployment-failures-power-recovery.html\nInteractive animation: https://iotclass.org/animations/missing-vendor-interface-contract-retest.html",
+ "chapter_link": "https://iotclass.org/testing-validation/iot-deployment-failures-power-recovery.html",
+ "animation_link": "https://iotclass.org/animations/missing-vendor-interface-contract-retest.html",
+ "playlist": "IoT Class: testing-validation",
+ "thumbnail": "missing-vendor-interface-contract-retest-16x9-thumb.png",
+ "source_ref": "MD-11125",
+ "platforms": {
+  "youtube": {
+   "file": "missing-vendor-interface-contract-retest-16x9.mp4",
+   "captions": "missing-vendor-interface-contract-retest-16x9.srt",
+   "title": "Testing a Missing Vendor Interface",
+   "description": "The other building systems depended on Vendor E's energy interface, which was missing when the team needed it. Vendor E delivered later than promised. The energy integration took 16 weeks against an estimate of 4 weeks, a 12-week gap. Agree on the interface the building code will use. The adapter translates between that contract and the vendor API when it arrives. A mock stands in for the missing interface so the building-side code can be exercised while real vendor compatibility remains pending. The mock passed against the agreed contract. The real API exposes a reply the adapter has to translate. Reopen the plan, reserve integration and commissioning time, and correct the adapter against the pinned contract. Release evidence becomes available only after the corrected real integration passes compatibility and commissioning checks.\n\nRead the chapter: https://iotclass.org/testing-validation/iot-deployment-failures-power-recovery.html\nInteractive animation: https://iotclass.org/animations/missing-vendor-interface-contract-retest.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "TestingValidation"
+   ],
+   "playlist": "IoT Class: testing-validation",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "missing-vendor-interface-contract-retest-9x16.mp4",
+   "captions": "missing-vendor-interface-contract-retest-9x16.srt",
+   "title": "Testing a Missing Vendor Interface #Shorts",
+   "description": "The other building systems depended on Vendor E's energy interface, which was missing when the team needed it. Vendor E delivered later than promised. The energy integration took 16 weeks against an estimate of 4 weeks, a 12-week gap. Agree on the interface the building code will use. The adapter translates between that contract and the vendor API when it arrives. A mock stands in for the missing interface so the building-side code can be exercised while real vendor compatibility remains pending. The mock passed against the agreed contract. The real API exposes a reply the adapter has to translate. Reopen the plan, reserve integration and commissioning time, and correct the adapter against the pinned contract. Release evidence becomes available only after the corrected real integration passes compatibility and commissioning checks.\n\nRead the chapter: https://iotclass.org/testing-validation/iot-deployment-failures-power-recovery.html\nInteractive animation: https://iotclass.org/animations/missing-vendor-interface-contract-retest.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "TestingValidation",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "missing-vendor-interface-contract-retest-9x16.mp4",
+   "caption": "Testing a Missing Vendor Interface #IoT #InternetOfThings #IoTClass #TestingValidation https://iotclass.org/testing-validation/iot-deployment-failures-power-recovery.html"
+  },
+  "instagram_reels": {
+   "file": "missing-vendor-interface-contract-retest-9x16.mp4",
+   "caption": "Testing a Missing Vendor Interface\n\nThe other building systems depended on Vendor E's energy interface, which was missing when the team needed it. Vendor E delivered later than promised. The energy integration took 16 weeks against an estimate of 4 weeks, a 12-week gap. Agree on the interface the building code will use. The adapter translates between that contract and the vendor API when it arrives. A mock stands in for the missing interface so the building-side code can be exercised while real vendor compatibility remains pending. The mock passed against the agreed contract. The real API exposes a reply the adapter has to translate. Reopen the plan, reserve integration and commissioning time, and correct the adapter against the pinned contract. Release evidence becomes available only after the corrected real integration passes compatibility and commissioning checks.\n\n#IoT #InternetOfThings #IoTClass #TestingValidation\nChapter link: https://iotclass.org/testing-validation/iot-deployment-failures-power-recovery.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

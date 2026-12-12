@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Small readings, but what else is using the network?
+
+2
+00:00:04,500 --> 00:00:11,100
+Adding devices to the network (commissioning) can make their setup messages overlap.
+
+3
+00:00:11,100 --> 00:00:18,600
+Messages wait in a line (queue) when a shared connection cannot send them fast enough.
+
+4
+00:00:18,600 --> 00:00:26,400
+Start devices at different times; compare waiting messages and how long the same test alarm takes.
+
+5
+00:00:26,400 --> 00:00:33,600
+Test different device start times to see how message waiting and alarm delays compare.
+
+6
+00:00:33,600 --> 00:00:37,600
+Read the full lesson on iotclass.org

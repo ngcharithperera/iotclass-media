@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+Can every receiver rebuild the same multicast message?
+
+2
+00:00:04,500 --> 00:00:11,400
+Multicast sends one message to many receivers; each must rebuild its own copy.
+
+3
+00:00:11,400 --> 00:00:19,200
+A gets the start; B misses it, then gets a later piece. Both lack different ranges.
+
+4
+00:00:19,200 --> 00:00:25,800
+Neither receiver has every piece, so neither sends a complete message onward.
+
+5
+00:00:25,800 --> 00:00:32,100
+Check every receiver: missing pieces mean no complete message is delivered.
+
+6
+00:00:32,100 --> 00:00:36,100
+Read the full lesson on iotclass.org

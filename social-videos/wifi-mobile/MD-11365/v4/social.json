@@ -1,0 +1,117 @@
+{
+ "slug": "scoping-a-mixed-building-sensor-rollout",
+ "hook": "Should every building sensor share the laptops' Wi-Fi?",
+ "beats": [
+  {
+   "text": "Check battery use while devices sleep, work and reconnect to the network.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "Battery",
+    "sleep",
+    "reconnect"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Sleep"
+     },
+     {
+      "icon": "chip",
+      "label": "Work"
+     },
+     {
+      "icon": "wifi",
+      "label": "Reconnect"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Repeat the test where the sensor will actually sit, keeping its parts, case and messages the same.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "sensor",
+    "antenna",
+    "enclosure"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "magnifier",
+      "label": "Test site"
+     },
+     {
+      "icon": "sensor",
+      "label": "Same setup"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "If tests pass, approve only the exact setup tested in that location.",
+   "cites": [
+    6
+   ],
+   "key_terms": [
+    "installation"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "check",
+      "label": "Pass"
+     },
+     {
+      "icon": "sensor",
+      "label": "Tested setup"
+     },
+     {
+      "icon": "check",
+      "label": "Approve"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Approval covers only the setup tested; changing the sensor's case means testing again.",
+  "cites": [
+   6
+  ],
+  "key_terms": [
+   "enclosure"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/wifi-mobile/mobile-wireless-technologies-basics.html"
+ },
+ "meta": {
+  "title": "Can Building Sensors Share the Laptops' Wi-Fi?",
+  "description": "Check battery use, test sensors where they will sit, and limit approval to the exact setup that passed. A different case needs another test.",
+  "tags": [
+   "iot",
+   "wifi",
+   "sensors",
+   "buildings",
+   "batteries",
+   "testing"
+  ]
+ },
+ "hook_score": 4,
+ "hook_scores_3_runs": [
+  4,
+  4,
+  4
+ ],
+ "batch": 1,
+ "novice_clean_runs_of_3": 2
+}

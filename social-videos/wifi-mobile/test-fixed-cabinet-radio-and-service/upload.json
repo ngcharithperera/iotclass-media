@@ -1,0 +1,56 @@
+{
+ "id": "test-fixed-cabinet-radio-and-service",
+ "module": "wifi-mobile",
+ "language": "en",
+ "title": "Test the cabinet sensor at its installed site",
+ "description": "Follow a small sensor report from the cabinet, through the access point, to the service that receives it. Measure at the final sensor position with the fitted case and normal door positions. Repeat under busy office load. Compare only supported bands and profiles. For a 2.4 GHz candidate, check the local plan. Devices on a shared channel may hear each other and wait, while devices on partly overlapping channels may fail to take turns. Log what happens on the radio hop and at the service. Check retries, missing reports, delay, energy and whether the service reading is current. In this test the local Wi-Fi signal is still visible while new reports stop reaching the outside service. Check the reading at the service itself. Test restart and failed-join recovery, support reset and updates. Record return time, lost work and whether current reports reach the service again. Limit approval to the tested installation and service path. Record who monitors it and which changes trigger a retest.\n\nRead the chapter: https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html\nInteractive animation: https://iotclass.org/animations/test-fixed-cabinet-radio-and-service.html",
+ "chapter_link": "https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html",
+ "animation_link": "https://iotclass.org/animations/test-fixed-cabinet-radio-and-service.html",
+ "playlist": "IoT Class: wifi-mobile",
+ "thumbnail": "test-fixed-cabinet-radio-and-service-16x9-thumb.png",
+ "source_ref": "MD-11453",
+ "platforms": {
+  "youtube": {
+   "file": "test-fixed-cabinet-radio-and-service-16x9.mp4",
+   "captions": "test-fixed-cabinet-radio-and-service-16x9.srt",
+   "title": "Test the cabinet sensor at its installed site",
+   "description": "Follow a small sensor report from the cabinet, through the access point, to the service that receives it. Measure at the final sensor position with the fitted case and normal door positions. Repeat under busy office load. Compare only supported bands and profiles. For a 2.4 GHz candidate, check the local plan. Devices on a shared channel may hear each other and wait, while devices on partly overlapping channels may fail to take turns. Log what happens on the radio hop and at the service. Check retries, missing reports, delay, energy and whether the service reading is current. In this test the local Wi-Fi signal is still visible while new reports stop reaching the outside service. Check the reading at the service itself. Test restart and failed-join recovery, support reset and updates. Record return time, lost work and whether current reports reach the service again. Limit approval to the tested installation and service path. Record who monitors it and which changes trigger a retest.\n\nRead the chapter: https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html\nInteractive animation: https://iotclass.org/animations/test-fixed-cabinet-radio-and-service.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile"
+   ],
+   "playlist": "IoT Class: wifi-mobile",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "test-fixed-cabinet-radio-and-service-9x16.mp4",
+   "captions": "test-fixed-cabinet-radio-and-service-9x16.srt",
+   "title": "Test the cabinet sensor at its installed site #Shorts",
+   "description": "Follow a small sensor report from the cabinet, through the access point, to the service that receives it. Measure at the final sensor position with the fitted case and normal door positions. Repeat under busy office load. Compare only supported bands and profiles. For a 2.4 GHz candidate, check the local plan. Devices on a shared channel may hear each other and wait, while devices on partly overlapping channels may fail to take turns. Log what happens on the radio hop and at the service. Check retries, missing reports, delay, energy and whether the service reading is current. In this test the local Wi-Fi signal is still visible while new reports stop reaching the outside service. Check the reading at the service itself. Test restart and failed-join recovery, support reset and updates. Record return time, lost work and whether current reports reach the service again. Limit approval to the tested installation and service path. Record who monitors it and which changes trigger a retest.\n\nRead the chapter: https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html\nInteractive animation: https://iotclass.org/animations/test-fixed-cabinet-radio-and-service.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "WifiMobile",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "test-fixed-cabinet-radio-and-service-9x16.mp4",
+   "caption": "Test the cabinet sensor at its installed site #IoT #InternetOfThings #IoTClass #WifiMobile https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html"
+  },
+  "instagram_reels": {
+   "file": "test-fixed-cabinet-radio-and-service-9x16.mp4",
+   "caption": "Test the cabinet sensor at its installed site\n\nFollow a small sensor report from the cabinet, through the access point, to the service that receives it. Measure at the final sensor position with the fitted case and normal door positions. Repeat under busy office load. Compare only supported bands and profiles. For a 2.4 GHz candidate, check the local plan. Devices on a shared channel may hear each other and wait, while devices on partly overlapping channels may fail to take turns. Log what happens on the radio hop and at the service. Check retries, missing reports, delay, energy and whether the service reading is current. In this test the local Wi-Fi signal is still visible while new reports stop reaching the outside service. Check the reading at the service itself. Test restart and failed-join recovery, support reset and updates. Record return time, lost work and whether current reports reach the service again. Limit approval to the tested installation and service path. Record who monitors it and which changes trigger a retest.\n\n#IoT #InternetOfThings #IoTClass #WifiMobile\nChapter link: https://iotclass.org/wifi-mobile/wifi-band-fit-site-evidence.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

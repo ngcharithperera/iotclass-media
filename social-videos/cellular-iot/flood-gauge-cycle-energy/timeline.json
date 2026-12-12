@@ -1,0 +1,42 @@
+{
+ "slug": "flood-gauge-cycle-energy",
+ "frames": [
+  {
+   "heading": "Flood Gauge Cycle Energy",
+   "caption": "The gauge wakes every hour. Use the event log to identify what the whole device is doing between scheduled wakes.",
+   "start": 0,
+   "end": 9
+  },
+  {
+   "heading": "Flood Gauge Cycle Energy",
+   "caption": "Follow the reference cycle from boot to the receiver’s record, then check what the complete gauge draws after the upload.",
+   "start": 9,
+   "end": 18
+  },
+  {
+   "heading": "Flood Gauge Cycle Energy",
+   "caption": "Longer registration and bounded retries leave less time for sleep in this cycle. Both traces can still have similar sleep current.",
+   "start": 18,
+   "end": 27
+  },
+  {
+   "heading": "Flood Gauge Cycle Energy",
+   "caption": "In this comparison, longer radio activity replaces low-current sleep and raises the cycle total. Use measured voltage and current to find the actual energy.",
+   "start": 27,
+   "end": 36
+  },
+  {
+   "heading": "Flood Gauge Cycle Energy",
+   "caption": "Follow the PSM request through the network outcome, the modem state actually reached and the whole-board current measured in that state.",
+   "start": 36,
+   "end": 45
+  },
+  {
+   "heading": "Flood Gauge Cycle Energy",
+   "caption": "Use the log and trace together to check delivery, recovery without a technician, and the energy spent along the way.",
+   "start": 45,
+   "end": 54
+  }
+ ],
+ "title": "Flood Gauge Cycle Energy"
+}

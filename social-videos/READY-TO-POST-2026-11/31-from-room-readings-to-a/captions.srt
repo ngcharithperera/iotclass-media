@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What leaves a room sensor when only a room count is needed?
+
+2
+00:00:04,500 --> 00:00:10,800
+Raw readings start inside the room sensor; they are still local.
+
+3
+00:00:10,800 --> 00:00:18,300
+The sensor derives a room count on the device; both count and readings stay there.
+
+4
+00:00:18,300 --> 00:00:24,900
+After checking the count, discard raw readings and send only the count.
+
+5
+00:00:24,900 --> 00:00:31,800
+Design each feature around the smallest useful result, and discard inputs once checked.
+
+6
+00:00:31,800 --> 00:00:35,800
+Read the full lesson on iotclass.org

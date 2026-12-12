@@ -1,0 +1,56 @@
+{
+ "id": "track-fusion-source-dependence",
+ "module": "analytics-ml",
+ "language": "en",
+ "title": "Combining Tracks With Shared or Independent Evidence",
+ "description": "The trackers report nearby positions. Inspect which observations support each report before combining their uncertainties. Assume both reports are unbiased estimates of the same position, time and coordinate frame, with independent errors. Each contributes precision 1 / 0.4² = 6.25 per square metre. Under these assumptions, the fused position is 10.3 m and its standard deviation is about 0.28 m. Now both reports used the same anchor observation. Following the source tags reveals evidence that would enter the calculation twice. The 0.28 m result assumes independent errors. A shared observation can make that uncertainty too small if it induces positive error correlation. The common source alone leaves the correlation and corrected uncertainty unknown. When independence is unknown, the design can keep the larger input uncertainty, flag the common source, or route the result for review before actuation.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-architectures.html\nInteractive animation: https://iotclass.org/animations/track-fusion-source-dependence.html",
+ "chapter_link": "https://iotclass.org/analytics-ml/data-fusion-architectures.html",
+ "animation_link": "https://iotclass.org/animations/track-fusion-source-dependence.html",
+ "playlist": "IoT Class: analytics-ml",
+ "thumbnail": "track-fusion-source-dependence-16x9-thumb.png",
+ "source_ref": "MD-11217",
+ "platforms": {
+  "youtube": {
+   "file": "track-fusion-source-dependence-16x9.mp4",
+   "captions": "track-fusion-source-dependence-16x9.srt",
+   "title": "Combining Tracks With Shared or Independent Evidence",
+   "description": "The trackers report nearby positions. Inspect which observations support each report before combining their uncertainties. Assume both reports are unbiased estimates of the same position, time and coordinate frame, with independent errors. Each contributes precision 1 / 0.4² = 6.25 per square metre. Under these assumptions, the fused position is 10.3 m and its standard deviation is about 0.28 m. Now both reports used the same anchor observation. Following the source tags reveals evidence that would enter the calculation twice. The 0.28 m result assumes independent errors. A shared observation can make that uncertainty too small if it induces positive error correlation. The common source alone leaves the correlation and corrected uncertainty unknown. When independence is unknown, the design can keep the larger input uncertainty, flag the common source, or route the result for review before actuation.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-architectures.html\nInteractive animation: https://iotclass.org/animations/track-fusion-source-dependence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl"
+   ],
+   "playlist": "IoT Class: analytics-ml",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "track-fusion-source-dependence-9x16.mp4",
+   "captions": "track-fusion-source-dependence-9x16.srt",
+   "title": "Combining Tracks With Shared or Independent Evidence #Shorts",
+   "description": "The trackers report nearby positions. Inspect which observations support each report before combining their uncertainties. Assume both reports are unbiased estimates of the same position, time and coordinate frame, with independent errors. Each contributes precision 1 / 0.4² = 6.25 per square metre. Under these assumptions, the fused position is 10.3 m and its standard deviation is about 0.28 m. Now both reports used the same anchor observation. Following the source tags reveals evidence that would enter the calculation twice. The 0.28 m result assumes independent errors. A shared observation can make that uncertainty too small if it induces positive error correlation. The common source alone leaves the correlation and corrected uncertainty unknown. When independence is unknown, the design can keep the larger input uncertainty, flag the common source, or route the result for review before actuation.\n\nRead the chapter: https://iotclass.org/analytics-ml/data-fusion-architectures.html\nInteractive animation: https://iotclass.org/animations/track-fusion-source-dependence.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "AnalyticsMl",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "track-fusion-source-dependence-9x16.mp4",
+   "caption": "Combining Tracks With Shared or Independent Evidence #IoT #InternetOfThings #IoTClass #AnalyticsMl https://iotclass.org/analytics-ml/data-fusion-architectures.html"
+  },
+  "instagram_reels": {
+   "file": "track-fusion-source-dependence-9x16.mp4",
+   "caption": "Combining Tracks With Shared or Independent Evidence\n\nThe trackers report nearby positions. Inspect which observations support each report before combining their uncertainties. Assume both reports are unbiased estimates of the same position, time and coordinate frame, with independent errors. Each contributes precision 1 / 0.4² = 6.25 per square metre. Under these assumptions, the fused position is 10.3 m and its standard deviation is about 0.28 m. Now both reports used the same anchor observation. Following the source tags reveals evidence that would enter the calculation twice. The 0.28 m result assumes independent errors. A shared observation can make that uncertainty too small if it induces positive error correlation. The common source alone leaves the correlation and corrected uncertainty unknown. When independence is unknown, the design can keep the larger input uncertainty, flag the common source, or route the result for review before actuation.\n\n#IoT #InternetOfThings #IoTClass #AnalyticsMl\nChapter link: https://iotclass.org/analytics-ml/data-fusion-architectures.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

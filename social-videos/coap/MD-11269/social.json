@@ -1,0 +1,113 @@
+{
+ "slug": "oscore-visibility-at-the-gateway",
+ "hook": "Who gets the keys to your temperature reading?",
+ "beats": [
+  {
+   "text": "The thermostat and service share keys to protect and check the reading.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "keys"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Thermostat"
+     },
+     {
+      "icon": "key",
+      "label": "Shared keys"
+     },
+     {
+      "icon": "server",
+      "label": "Service"
+     }
+    ],
+    "arrows": false
+   }
+  },
+  {
+   "text": "The thermostat seals the reading inside a message.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "CoAP"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Thermostat"
+     },
+     {
+      "icon": "lock",
+      "label": "Reading"
+     },
+     {
+      "icon": "packet",
+      "label": "Message"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The forwarding device can pass the message on, but lacks the keys to open it.",
+   "cites": [
+    3
+   ],
+   "key_terms": [
+    "gateway",
+    "keys"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "packet",
+      "label": "Sealed message"
+     },
+     {
+      "icon": "gateway",
+      "label": "Forwarder"
+     },
+     {
+      "icon": "server",
+      "label": "Service"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "A device can forward your reading without being able to read it.",
+  "cites": [
+   3
+  ],
+  "key_terms": [
+   "gateway"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/coap/coap-security-dtls-oscore-contracts.html"
+ },
+ "meta": {
+  "title": "Who Can Read a Protected Temperature Reading?",
+  "description": "See how a thermostat keeps a reading sealed while a forwarding device passes it to a service.",
+  "tags": [
+   "iot",
+   "security",
+   "privacy",
+   "oscore",
+   "thermostat",
+   "coap"
+  ]
+ },
+ "hook_score": 4,
+ "hook_reason": "It raises a clear privacy question about who can access a familiar temperature reading, which invites curiosity.",
+ "batch": 1
+}

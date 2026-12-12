@@ -1,0 +1,56 @@
+{
+ "id": "zigbee-frame-counter-restart-check",
+ "module": "zigbee-thread",
+ "language": "en",
+ "title": "Checking Zigbee Frame Counters Across Restarts",
+ "description": "The receiver remembers the last counter it accepted from this sender. We’ll call that value L. H is greater than L, so it passes the counter check. Once the frame is accepted, the receiver remembers H. An equal or lower counter is rejected. The receiver still remembers H. In this reset case the sender goes back to zero, but the receiver still remembers H. The counter check can reject legitimate traffic. After a rejoin, replacement, or restore, verify which sender identity and counter state apply. Retest the behavior you intend to approve. Plan key action before the counter wraps. Record which lifecycle behavior was tested and who owns the next retest.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-security.html\nInteractive animation: https://iotclass.org/animations/zigbee-frame-counter-restart-check.html",
+ "chapter_link": "https://iotclass.org/zigbee-thread/zigbee-security.html",
+ "animation_link": "https://iotclass.org/animations/zigbee-frame-counter-restart-check.html",
+ "playlist": "IoT Class: zigbee-thread",
+ "thumbnail": "zigbee-frame-counter-restart-check-16x9-thumb.png",
+ "source_ref": "MD-11166",
+ "platforms": {
+  "youtube": {
+   "file": "zigbee-frame-counter-restart-check-16x9.mp4",
+   "captions": "zigbee-frame-counter-restart-check-16x9.srt",
+   "title": "Checking Zigbee Frame Counters Across Restarts",
+   "description": "The receiver remembers the last counter it accepted from this sender. We’ll call that value L. H is greater than L, so it passes the counter check. Once the frame is accepted, the receiver remembers H. An equal or lower counter is rejected. The receiver still remembers H. In this reset case the sender goes back to zero, but the receiver still remembers H. The counter check can reject legitimate traffic. After a rejoin, replacement, or restore, verify which sender identity and counter state apply. Retest the behavior you intend to approve. Plan key action before the counter wraps. Record which lifecycle behavior was tested and who owns the next retest.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-security.html\nInteractive animation: https://iotclass.org/animations/zigbee-frame-counter-restart-check.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread"
+   ],
+   "playlist": "IoT Class: zigbee-thread",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "zigbee-frame-counter-restart-check-9x16.mp4",
+   "captions": "zigbee-frame-counter-restart-check-9x16.srt",
+   "title": "Checking Zigbee Frame Counters Across Restarts #Shorts",
+   "description": "The receiver remembers the last counter it accepted from this sender. We’ll call that value L. H is greater than L, so it passes the counter check. Once the frame is accepted, the receiver remembers H. An equal or lower counter is rejected. The receiver still remembers H. In this reset case the sender goes back to zero, but the receiver still remembers H. The counter check can reject legitimate traffic. After a rejoin, replacement, or restore, verify which sender identity and counter state apply. Retest the behavior you intend to approve. Plan key action before the counter wraps. Record which lifecycle behavior was tested and who owns the next retest.\n\nRead the chapter: https://iotclass.org/zigbee-thread/zigbee-security.html\nInteractive animation: https://iotclass.org/animations/zigbee-frame-counter-restart-check.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "ZigbeeThread",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "zigbee-frame-counter-restart-check-9x16.mp4",
+   "caption": "Checking Zigbee Frame Counters Across Restarts #IoT #InternetOfThings #IoTClass #ZigbeeThread https://iotclass.org/zigbee-thread/zigbee-security.html"
+  },
+  "instagram_reels": {
+   "file": "zigbee-frame-counter-restart-check-9x16.mp4",
+   "caption": "Checking Zigbee Frame Counters Across Restarts\n\nThe receiver remembers the last counter it accepted from this sender. We’ll call that value L. H is greater than L, so it passes the counter check. Once the frame is accepted, the receiver remembers H. An equal or lower counter is rejected. The receiver still remembers H. In this reset case the sender goes back to zero, but the receiver still remembers H. The counter check can reject legitimate traffic. After a rejoin, replacement, or restore, verify which sender identity and counter state apply. Retest the behavior you intend to approve. Plan key action before the counter wraps. Record which lifecycle behavior was tested and who owns the next retest.\n\n#IoT #InternetOfThings #IoTClass #ZigbeeThread\nChapter link: https://iotclass.org/zigbee-thread/zigbee-security.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

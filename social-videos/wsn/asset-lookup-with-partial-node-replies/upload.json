@@ -1,0 +1,56 @@
+{
+ "id": "asset-lookup-with-partial-node-replies",
+ "module": "wsn",
+ "language": "en",
+ "title": "Asset Lookup with Partial Node Replies",
+ "description": "At an earlier time, the North node saw the tool in this zone and saved the observation. The gateway asks the fixed nodes in the selected zone for stored evidence about the tag. The North node replies now with an earlier sighting. The reply time tells us when the gateway received the message. The sighting tells us where the tool was seen earlier. The missing reply leaves part of the zone unchecked, so its present position is unknown. The North node replied without a stored match. The South node did not reply, so we still cannot say whether the tool is in the zone.\n\nRead the chapter: https://iotclass.org/wsn/wsn-tracking-formulations.html\nInteractive animation: https://iotclass.org/animations/asset-lookup-with-partial-node-replies.html",
+ "chapter_link": "https://iotclass.org/wsn/wsn-tracking-formulations.html",
+ "animation_link": "https://iotclass.org/animations/asset-lookup-with-partial-node-replies.html",
+ "playlist": "IoT Class: wsn",
+ "thumbnail": "asset-lookup-with-partial-node-replies-16x9-thumb.png",
+ "source_ref": "MD-11386",
+ "platforms": {
+  "youtube": {
+   "file": "asset-lookup-with-partial-node-replies-16x9.mp4",
+   "captions": "asset-lookup-with-partial-node-replies-16x9.srt",
+   "title": "Asset Lookup with Partial Node Replies",
+   "description": "At an earlier time, the North node saw the tool in this zone and saved the observation. The gateway asks the fixed nodes in the selected zone for stored evidence about the tag. The North node replies now with an earlier sighting. The reply time tells us when the gateway received the message. The sighting tells us where the tool was seen earlier. The missing reply leaves part of the zone unchecked, so its present position is unknown. The North node replied without a stored match. The South node did not reply, so we still cannot say whether the tool is in the zone.\n\nRead the chapter: https://iotclass.org/wsn/wsn-tracking-formulations.html\nInteractive animation: https://iotclass.org/animations/asset-lookup-with-partial-node-replies.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn"
+   ],
+   "playlist": "IoT Class: wsn",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "asset-lookup-with-partial-node-replies-9x16.mp4",
+   "captions": "asset-lookup-with-partial-node-replies-9x16.srt",
+   "title": "Asset Lookup with Partial Node Replies #Shorts",
+   "description": "At an earlier time, the North node saw the tool in this zone and saved the observation. The gateway asks the fixed nodes in the selected zone for stored evidence about the tag. The North node replies now with an earlier sighting. The reply time tells us when the gateway received the message. The sighting tells us where the tool was seen earlier. The missing reply leaves part of the zone unchecked, so its present position is unknown. The North node replied without a stored match. The South node did not reply, so we still cannot say whether the tool is in the zone.\n\nRead the chapter: https://iotclass.org/wsn/wsn-tracking-formulations.html\nInteractive animation: https://iotclass.org/animations/asset-lookup-with-partial-node-replies.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "asset-lookup-with-partial-node-replies-9x16.mp4",
+   "caption": "Asset Lookup with Partial Node Replies #IoT #InternetOfThings #IoTClass #Wsn https://iotclass.org/wsn/wsn-tracking-formulations.html"
+  },
+  "instagram_reels": {
+   "file": "asset-lookup-with-partial-node-replies-9x16.mp4",
+   "caption": "Asset Lookup with Partial Node Replies\n\nAt an earlier time, the North node saw the tool in this zone and saved the observation. The gateway asks the fixed nodes in the selected zone for stored evidence about the tag. The North node replies now with an earlier sighting. The reply time tells us when the gateway received the message. The sighting tells us where the tool was seen earlier. The missing reply leaves part of the zone unchecked, so its present position is unknown. The North node replied without a stored match. The South node did not reply, so we still cannot say whether the tool is in the zone.\n\n#IoT #InternetOfThings #IoTClass #Wsn\nChapter link: https://iotclass.org/wsn/wsn-tracking-formulations.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

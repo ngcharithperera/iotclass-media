@@ -1,0 +1,56 @@
+{
+ "id": "verifying-sensor-rotation-handoffs-and-coverage-gaps",
+ "module": "wsn",
+ "language": "en",
+ "title": "Verifying Coverage During a Sensor Rotation",
+ "description": "Set A is active. Its two independent sensing paths meet the zone’s k = 2 requirement at the marked point. Request B’s wake while A continues to cover the zone. Verify B against the zone’s coverage requirement while A is still live. Confirm B as the live set, then let A sleep. The required coverage holds through the handoff. A weak cell prevents B from waking in this replay. Hold A awake and flag B for repair review. A sleeps too early. The app still shows its last report until the independent controller detects the gap, raises an alert and requests the reserve wake. Log how long the marked point stayed below the required coverage. Record B in the app after whole-zone verification and keep repair and retest open.\n\nRead the chapter: https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html\nInteractive animation: https://iotclass.org/animations/verifying-sensor-rotation-handoffs-and-coverage-gaps.html",
+ "chapter_link": "https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html",
+ "animation_link": "https://iotclass.org/animations/verifying-sensor-rotation-handoffs-and-coverage-gaps.html",
+ "playlist": "IoT Class: wsn",
+ "thumbnail": "verifying-sensor-rotation-handoffs-and-coverage-gaps-16x9-thumb.png",
+ "source_ref": "MD-11460",
+ "platforms": {
+  "youtube": {
+   "file": "verifying-sensor-rotation-handoffs-and-coverage-gaps-16x9.mp4",
+   "captions": "verifying-sensor-rotation-handoffs-and-coverage-gaps-16x9.srt",
+   "title": "Verifying Coverage During a Sensor Rotation",
+   "description": "Set A is active. Its two independent sensing paths meet the zone’s k = 2 requirement at the marked point. Request B’s wake while A continues to cover the zone. Verify B against the zone’s coverage requirement while A is still live. Confirm B as the live set, then let A sleep. The required coverage holds through the handoff. A weak cell prevents B from waking in this replay. Hold A awake and flag B for repair review. A sleeps too early. The app still shows its last report until the independent controller detects the gap, raises an alert and requests the reserve wake. Log how long the marked point stayed below the required coverage. Record B in the app after whole-zone verification and keep repair and retest open.\n\nRead the chapter: https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html\nInteractive animation: https://iotclass.org/animations/verifying-sensor-rotation-handoffs-and-coverage-gaps.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn"
+   ],
+   "playlist": "IoT Class: wsn",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "verifying-sensor-rotation-handoffs-and-coverage-gaps-9x16.mp4",
+   "captions": "verifying-sensor-rotation-handoffs-and-coverage-gaps-9x16.srt",
+   "title": "Verifying Coverage During a Sensor Rotation #Shorts",
+   "description": "Set A is active. Its two independent sensing paths meet the zone’s k = 2 requirement at the marked point. Request B’s wake while A continues to cover the zone. Verify B against the zone’s coverage requirement while A is still live. Confirm B as the live set, then let A sleep. The required coverage holds through the handoff. A weak cell prevents B from waking in this replay. Hold A awake and flag B for repair review. A sleeps too early. The app still shows its last report until the independent controller detects the gap, raises an alert and requests the reserve wake. Log how long the marked point stayed below the required coverage. Record B in the app after whole-zone verification and keep repair and retest open.\n\nRead the chapter: https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html\nInteractive animation: https://iotclass.org/animations/verifying-sensor-rotation-handoffs-and-coverage-gaps.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "Wsn",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "verifying-sensor-rotation-handoffs-and-coverage-gaps-9x16.mp4",
+   "caption": "Verifying Coverage During a Sensor Rotation #IoT #InternetOfThings #IoTClass #Wsn https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html"
+  },
+  "instagram_reels": {
+   "file": "verifying-sensor-rotation-handoffs-and-coverage-gaps-9x16.mp4",
+   "caption": "Verifying Coverage During a Sensor Rotation\n\nSet A is active. Its two independent sensing paths meet the zone’s k = 2 requirement at the marked point. Request B’s wake while A continues to cover the zone. Verify B against the zone’s coverage requirement while A is still live. Confirm B as the live set, then let A sleep. The required coverage holds through the handoff. A weak cell prevents B from waking in this replay. Hold A awake and flag B for repair review. A sleeps too early. The app still shows its last report until the independent controller detects the gap, raises an alert and requests the reserve wake. Log how long the marked point stayed below the required coverage. Record B in the app after whole-zone verification and keep repair and retest open.\n\n#IoT #InternetOfThings #IoTClass #Wsn\nChapter link: https://iotclass.org/wsn/wsn-cov-impl-k-coverage-rotation.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

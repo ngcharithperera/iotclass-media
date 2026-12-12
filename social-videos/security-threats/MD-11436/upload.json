@@ -1,0 +1,26 @@
+{
+ "id": "MD-11436",
+ "slug": "trace-tested-sample-to-supplied-lot",
+ "title": "One chip passed: which delivered parts does that cover?",
+ "description": "A written record links a tested chip to its delivered batch. Learn why a passing result still applies only to the chip and test reported.\n\nFull lesson: https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html",
+ "tags": [
+  "iot",
+  "hardware",
+  "security",
+  "chips",
+  "testing",
+  "supplychain"
+ ],
+ "chapter_link": "https://iotclass.org/security-threats/iot-security-hardware-trojans-assurance.html",
+ "playlist": "IoT Class: Security Threats",
+ "language": "en",
+ "files": {
+  "landscape": "trace-tested-sample-to-supplied-lot-16x9.mp4",
+  "9x16": "trace-tested-sample-to-supplied-lot-9x16.mp4",
+  "captions": "trace-tested-sample-to-supplied-lot.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "shelly",
+ "hook_score": 4,
+ "batch": 1
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "spoken-lighting-correction",
+ "frames": [
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "Both replays start with the lamp off. The resident will say the same words in each.",
+   "start": 0,
+   "end": 8.1
+  },
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "The assistant has heard a possible light-on request. The resident pauses mid-utterance.",
+   "start": 8.1,
+   "end": 14.799999999999999
+  },
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "The short cutoff sends the command during the pause. The longer wait leaves time for more speech.",
+   "start": 14.799999999999999,
+   "end": 23.25
+  },
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "The correction arrives after the early send, while the other assistant is still listening.",
+   "start": 23.25,
+   "end": 30.65
+  },
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "The early lamp reports that it turned on. In the other replay, the correction stops the request before it reaches the lamp.",
+   "start": 30.65,
+   "end": 39.65
+  },
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "The resident can ask to undo the early action. The lamp’s last confirmed state is still on while the assistant requests the reversal.",
+   "start": 39.65,
+   "end": 48.65
+  },
+  {
+   "heading": "Tracing a Spoken Lighting Correction",
+   "caption": "Both lamps end up off. Read the traces to see which lamp turned on first and which request was stopped before sending.",
+   "start": 48.65,
+   "end": 57.65
+  }
+ ],
+ "title": "Tracing a Spoken Lighting Correction"
+}

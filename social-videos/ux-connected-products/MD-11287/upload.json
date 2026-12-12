@@ -1,0 +1,26 @@
+{
+ "id": "MD-11287",
+ "slug": "locate-a-radio-burst-brownout",
+ "title": "When a Radio Burst Resets a Device",
+ "description": "See why a device can reset during a radio burst when its power source is nearly empty, even when a daily estimate looks useful.\n\nFull lesson: https://iotclass.org/ux-connected-products/device-power-budgets.html",
+ "tags": [
+  "power",
+  "battery",
+  "radio",
+  "devices",
+  "brownout",
+  "testing"
+ ],
+ "chapter_link": "https://iotclass.org/ux-connected-products/device-power-budgets.html",
+ "playlist": "IoT Class: Ux Connected Products",
+ "language": "en",
+ "files": {
+  "landscape": "locate-a-radio-burst-brownout-16x9.mp4",
+  "9x16": "locate-a-radio-burst-brownout-9x16.mp4",
+  "captions": "locate-a-radio-burst-brownout.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "uma",
+ "hook_score": 4,
+ "batch": 1
+}

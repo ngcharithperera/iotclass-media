@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:06,700
+The initial CON starts the wait. The retry limit counts later sends.
+
+2
+00:00:06,700 --> 00:00:14,800
+The first wait expires at 2 seconds, so the sender retransmits and doubles the next wait.
+
+3
+00:00:14,800 --> 00:00:22,200
+With no ACK at 6 seconds, the sender retries and doubles the wait again.
+
+4
+00:00:22,200 --> 00:00:28,900
+At 14 seconds the sender retries again and starts a longer wait.
+
+5
+00:00:28,900 --> 00:00:37,350
+The last retry goes out at 30 seconds. The sender is still waiting for a matching ACK.
+
+6
+00:00:37,350 --> 00:00:46,150
+A matching ACK during the final wait confirms receipt even though the sender has used all its retries.
+
+7
+00:00:46,150 --> 00:00:54,950
+With no matching ACK or RST, the final wait expires at 62 seconds and delivery is still unconfirmed.

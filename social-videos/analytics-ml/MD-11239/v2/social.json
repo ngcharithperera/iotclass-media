@@ -1,0 +1,110 @@
+{
+ "slug": "firmware-change-and-model-release-evidence",
+ "hook": "What connects a motor decision to the tests behind it?",
+ "beats": [
+  {
+   "text": "A written approval history (release record) links the motor decision to tested inputs and device measurements.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "release record"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "chip",
+      "label": "Motor choice"
+     },
+     {
+      "icon": "check",
+      "label": "Test inputs"
+     },
+     {
+      "icon": "device",
+      "label": "Device data"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Device software (firmware) can change when readings happen, even when the prediction file stays unchanged.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "firmware"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "chip",
+      "label": "Code change"
+     },
+     {
+      "icon": "clock",
+      "label": "Read times"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Keep the changed version under review until new test results (retest evidence) are collected and evaluated.",
+   "cites": [
+    6
+   ],
+   "key_terms": [
+    "retest evidence"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "New version"
+     },
+     {
+      "icon": "document",
+      "label": "Test results"
+     },
+     {
+      "icon": "magnifier",
+      "label": "Check tests"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "After changing device software, collect and review fresh test results before approving the changed version.",
+  "cites": [
+   2,
+   6
+  ],
+  "key_terms": [
+   "firmware",
+   "retest evidence"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/modeling-edge-deployment.html"
+ },
+ "meta": {
+  "title": "Why Device Software Changes Need Fresh Tests",
+  "description": "Device software can change when readings happen while the prediction file stays unchanged. Keep the changed version under review until fresh test results are collected and evaluated.",
+  "tags": [
+   "iot",
+   "firmware",
+   "testing",
+   "machinelearning",
+   "devices",
+   "release"
+  ]
+ },
+ "hook_score": 3,
+ "hook_reason": "The motor decision raises a clear question, but it does not say what the tests are or why the connection matters.",
+ "batch": 2
+}

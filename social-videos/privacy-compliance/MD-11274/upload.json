@@ -1,0 +1,25 @@
+{
+ "id": "MD-11274",
+ "slug": "federated-update-visibility-and-privacy-checks",
+ "title": "Federated Updates and Privacy Checks",
+ "description": "See why changes sent by devices can reveal information and how combining them securely limits what the central computer sees.\n\nFull lesson: https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html",
+ "tags": [
+  "privacy",
+  "devices",
+  "machine learning",
+  "data protection",
+  "secure aggregation"
+ ],
+ "chapter_link": "https://iotclass.org/privacy-compliance/introduction-to-privacy-techniques.html",
+ "playlist": "IoT Class: Privacy Compliance",
+ "language": "en",
+ "files": {
+  "landscape": "federated-update-visibility-and-privacy-checks-16x9.mp4",
+  "9x16": "federated-update-visibility-and-privacy-checks-9x16.mp4",
+  "captions": "federated-update-visibility-and-privacy-checks.srt"
+ },
+ "audio": "silent (narration later)",
+ "guide": "priya",
+ "hook_score": 3,
+ "batch": 2
+}

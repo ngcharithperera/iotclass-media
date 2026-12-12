@@ -1,0 +1,36 @@
+{
+ "slug": "checking-an-lldp-switch-port-mismatch",
+ "frames": [
+  {
+   "heading": "Read the planned cable map",
+   "caption": "The cable map records the switch and port where the gateway is expected to connect.",
+   "start": 0,
+   "end": 7.75
+  },
+  {
+   "heading": "Read the received advertisement",
+   "caption": "The gateway can read the switch identity and sending port from the switch's LLDP advertisement.",
+   "start": 7.75,
+   "end": 15.5
+  },
+  {
+   "heading": "Move the cable end",
+   "caption": "The cable has moved. Read a fresh advertisement to check where it now ends.",
+   "start": 15.5,
+   "end": 22.9
+  },
+  {
+   "heading": "Compare fresh LLDP with the plan",
+   "caption": "The switch identity still matches the plan. The advertised port shows where the gateway is now connected.",
+   "start": 22.9,
+   "end": 31.349999999999998
+  },
+  {
+   "heading": "Scope the result",
+   "caption": "LLDP identifies the neighboring switch port. Check application health separately by testing whether the gateway's data reaches the application.",
+   "start": 31.349999999999998,
+   "end": 40.349999999999994
+  }
+ ],
+ "title": "Checking an LLDP Switch-Port Mismatch"
+}

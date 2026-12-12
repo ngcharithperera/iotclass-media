@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:09,000
+Measure at the sensor supply pin. Start by comparing the full expected rail range, including regulator tolerance, with the recommended operating range.
+
+2
+00:00:09,000 --> 00:00:18,000
+Capture the boot ramp and peak. Check the transient against the applicable stress limits, check the startup requirements and verify when readings can begin.
+
+3
+00:00:18,000 --> 00:00:27,000
+Capture the rail going into and out of sleep. Check the lowest point and the supply limits that apply in each state.
+
+4
+00:00:27,000 --> 00:00:36,000
+A short transmit dip can take the sensor outside its specified operating range even when the voltage before and after the burst is close to nominal.
+
+5
+00:00:36,000 --> 00:00:44,800
+After a low-voltage interruption, check the recovery and startup conditions and verify that firmware resumes valid sensor readings.
+
+6
+00:00:44,800 --> 00:00:53,800
+Keep the supply claim open until the board captures meet the actual part limits and the recovery check confirms valid readings.

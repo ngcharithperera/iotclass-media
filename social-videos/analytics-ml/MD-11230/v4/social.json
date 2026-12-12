@@ -1,0 +1,119 @@
+{
+ "slug": "trace-a-motor-vibration-reading-to-the-radio-payload",
+ "hook": "How does a sensor keep up with a vibrating motor?",
+ "beats": [
+  {
+   "text": "A motion sensor (IMU) takes 100 readings each second.",
+   "cites": [
+    1
+   ],
+   "key_terms": [
+    "IMU"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "sensor",
+      "label": "Motion sensor"
+     },
+     {
+      "icon": "document",
+      "label": "100 readings"
+     },
+     {
+      "icon": "clock",
+      "label": "Each second"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "The device waits until it has a full second of readings, called a window.",
+   "cites": [
+    2
+   ],
+   "key_terms": [
+    "window"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "document",
+      "label": "Readings"
+     },
+     {
+      "icon": "clock",
+      "label": "One full second"
+     },
+     {
+      "icon": "check",
+      "label": "Ready"
+     }
+    ],
+    "arrows": true
+   }
+  },
+  {
+   "text": "Nine summary numbers go to an online computer instead of all the individual readings.",
+   "cites": [
+    4,
+    6
+   ],
+   "key_terms": [
+    "summary"
+   ],
+   "visual": {
+    "items": [
+     {
+      "icon": "device",
+      "label": "Motor device"
+     },
+     {
+      "icon": "document",
+      "label": "Nine summary numbers"
+     },
+     {
+      "icon": "server",
+      "label": "Online computer"
+     }
+    ],
+    "arrows": true
+   }
+  }
+ ],
+ "takeaway": {
+  "text": "Sending a small summary instead of every reading cuts the amount of data sent.",
+  "cites": [
+   4,
+   5
+  ],
+  "key_terms": [
+   "summary"
+  ]
+ },
+ "cta": {
+  "text": "Read the full lesson on iotclass.org",
+  "url": "https://iotclass.org/analytics-ml/edge-acq-power-pipelines.html"
+ },
+ "meta": {
+  "title": "From Motor Vibration Readings to a Small Summary",
+  "description": "Follow a motor's motion readings from collection to a one-second summary. See how sending nine summary numbers replaces sending every individual reading.",
+  "tags": [
+   "iot",
+   "sensors",
+   "vibration",
+   "motors",
+   "data",
+   "engineering"
+  ]
+ },
+ "hook_score": 3,
+ "hook_scores_3_runs": [
+  3,
+  3,
+  3
+ ],
+ "batch": 2,
+ "novice_clean_runs_of_3": 2
+}

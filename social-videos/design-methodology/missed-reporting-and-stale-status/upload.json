@@ -1,0 +1,56 @@
+{
+ "id": "missed-reporting-and-stale-status",
+ "module": "design-methodology",
+ "language": "en",
+ "title": "Missed Reporting and Stale Status",
+ "description": "For this trace, a report and heartbeat arrive together at the start, and the interface begins in the Current state. The first expected report is missing. This gap is evidence of a missed report, and the example’s stale-status threshold has yet to be reached. The second expected report is missing. Choose what should happen to status and heartbeat if the next report is missing too.\n\nRead the chapter: https://iotclass.org/design-methodology/design-thinking-empathize-define.html\nInteractive animation: https://iotclass.org/animations/missed-reporting-and-stale-status.html",
+ "chapter_link": "https://iotclass.org/design-methodology/design-thinking-empathize-define.html",
+ "animation_link": "https://iotclass.org/animations/missed-reporting-and-stale-status.html",
+ "playlist": "IoT Class: design-methodology",
+ "thumbnail": "missed-reporting-and-stale-status-16x9-thumb.png",
+ "source_ref": "MD-11308",
+ "platforms": {
+  "youtube": {
+   "file": "missed-reporting-and-stale-status-16x9.mp4",
+   "captions": "missed-reporting-and-stale-status-16x9.srt",
+   "title": "Missed Reporting and Stale Status",
+   "description": "For this trace, a report and heartbeat arrive together at the start, and the interface begins in the Current state. The first expected report is missing. This gap is evidence of a missed report, and the example’s stale-status threshold has yet to be reached. The second expected report is missing. Choose what should happen to status and heartbeat if the next report is missing too.\n\nRead the chapter: https://iotclass.org/design-methodology/design-thinking-empathize-define.html\nInteractive animation: https://iotclass.org/animations/missed-reporting-and-stale-status.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology"
+   ],
+   "playlist": "IoT Class: design-methodology",
+   "category": "Education",
+   "visibility": "public"
+  },
+  "youtube_shorts": {
+   "file": "missed-reporting-and-stale-status-9x16.mp4",
+   "captions": "missed-reporting-and-stale-status-9x16.srt",
+   "title": "Missed Reporting and Stale Status #Shorts",
+   "description": "For this trace, a report and heartbeat arrive together at the start, and the interface begins in the Current state. The first expected report is missing. This gap is evidence of a missed report, and the example’s stale-status threshold has yet to be reached. The second expected report is missing. Choose what should happen to status and heartbeat if the next report is missing too.\n\nRead the chapter: https://iotclass.org/design-methodology/design-thinking-empathize-define.html\nInteractive animation: https://iotclass.org/animations/missed-reporting-and-stale-status.html",
+   "tags": [
+    "IoT",
+    "InternetOfThings",
+    "IoTClass",
+    "DesignMethodology",
+    "Shorts"
+   ]
+  },
+  "tiktok": {
+   "file": "missed-reporting-and-stale-status-9x16.mp4",
+   "caption": "Missed Reporting and Stale Status #IoT #InternetOfThings #IoTClass #DesignMethodology https://iotclass.org/design-methodology/design-thinking-empathize-define.html"
+  },
+  "instagram_reels": {
+   "file": "missed-reporting-and-stale-status-9x16.mp4",
+   "caption": "Missed Reporting and Stale Status\n\nFor this trace, a report and heartbeat arrive together at the start, and the interface begins in the Current state. The first expected report is missing. This gap is evidence of a missed report, and the example’s stale-status threshold has yet to be reached. The second expected report is missing. Choose what should happen to status and heartbeat if the next report is missing too.\n\n#IoT #InternetOfThings #IoTClass #DesignMethodology\nChapter link: https://iotclass.org/design-methodology/design-thinking-empathize-define.html"
+  }
+ },
+ "uploaded": {
+  "youtube": "",
+  "youtube_shorts": "",
+  "tiktok": "",
+  "instagram_reels": ""
+ }
+}

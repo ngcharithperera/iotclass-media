@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,500
+What counts as one full firmware cycle?
+
+2
+00:00:04,500 --> 00:00:10,500
+Mark one update, then the next update ends the cycle.
+
+3
+00:00:10,500 --> 00:00:18,000
+Include startup and warm-up each time they happen; note when the reading first becomes usable.
+
+4
+00:00:18,000 --> 00:00:24,900
+Count the whole board’s current, even for parts that stay powered during sleep.
+
+5
+00:00:24,900 --> 00:00:31,500
+Average current depends on every board state and how long it lasts.
+
+6
+00:00:31,500 --> 00:00:35,500
+Read the full lesson on iotclass.org

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:07,750
+Start with the room sensor’s intermittent report and mark the window you want to review.
+
+2
+00:00:07,750 --> 00:00:15,850
+The analyzer records repeated attempts, a parent-path change and a device-health clue within the reviewed window.
+
+3
+00:00:15,850 --> 00:00:24,850
+The gateway log records a support-visible gap. Establish a common review window before comparing it with the analyzer activity.
+
+4
+00:00:24,850 --> 00:00:32,600
+The analyzer activity and gateway gap fall within the same review window for this endpoint.
+
+5
+00:00:32,600 --> 00:00:41,600
+Name the owner, record the chosen retest and collect field context before changing the deployment record. Placement retest, parent-dependency review and continued observation remain options.

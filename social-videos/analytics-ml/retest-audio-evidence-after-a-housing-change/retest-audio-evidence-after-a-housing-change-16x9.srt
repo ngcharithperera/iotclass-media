@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,800
+Pin a reference setup Start with labelled cases from the existing setup so the retest has a reference.
+
+2
+00:00:08,800 --> 00:00:17,600
+Change the acoustic boundary A sealed housing can attenuate high frequencies before the feature extractor receives the sound.
+
+3
+00:00:17,600 --> 00:00:26,600
+Run the fast loop The fast loop checks for capture problems and shifts in confidence or latency while the device runs.
+
+4
+00:00:26,600 --> 00:00:35,600
+Review labelled hard cases The slower loop checks hard cases against their labels to see which mistakes the changed setup can make.
+
+5
+00:00:35,600 --> 00:00:44,600
+Open the case evidence drawer Keep only the evidence needed to explain a decision. For safety-sensitive use, check that it can also reproduce false accepts and false rejects.
+
+6
+00:00:44,600 --> 00:00:53,600
+Assess the changed deployment Use results from the changed setup to decide whether its deployment claim is supported and record the tested boundary and next retest trigger.
