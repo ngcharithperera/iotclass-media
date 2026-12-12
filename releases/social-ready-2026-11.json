@@ -1,0 +1,1160 @@
+{
+ "tag": "social-ready-2026-11",
+ "what": "48 ready-to-post social videos (16x9 and 9x16) with thumbnails, November 2026 selection (MANIFEST-v4.1.tsv)",
+ "source_repo": "ngcharithperera/iotclass-media branch box-intake/REST-717 (archived as tag archive/box-intake/REST-717)",
+ "sha256_source": "social-videos/READY-TO-POST-2026-11/ASSET-SHA256SUMS, checked before upload",
+ "files": [
+  {
+   "bytes": 726772,
+   "mime": "video/mp4",
+   "name": "01-finding-a-tool-when-some--16x9.mp4",
+   "sha256": "bfa0693c6acdecca1fa0ffc51f2507b0d6707a20c181a2ea74f2507c32fa3db9"
+  },
+  {
+   "bytes": 677120,
+   "mime": "video/mp4",
+   "name": "01-finding-a-tool-when-some--9x16.mp4",
+   "sha256": "8b181dba980824eb4e8f62604a974378e40edfa146ecdaa95fc14733607b7ab0"
+  },
+  {
+   "bytes": 556079,
+   "mime": "image/png",
+   "name": "01-finding-a-tool-when-some--thumbnail-16x9.png",
+   "sha256": "9f40391df9cb9eb01bea43327ba74b6edb21d4c426e7dea449e2915b83a2816b"
+  },
+  {
+   "bytes": 542611,
+   "mime": "image/png",
+   "name": "01-finding-a-tool-when-some--thumbnail-9x16.png",
+   "sha256": "65f875cd0cc6abc6120aeeb8bdc3a8ff236b78a1060a088f0bf416a7ba2b0d78"
+  },
+  {
+   "bytes": 696276,
+   "mime": "video/mp4",
+   "name": "02-check-power-where-it-reaches--16x9.mp4",
+   "sha256": "811dc4946d775be605136201d1f5274db7c8e7fb1b5ab22f6805c96966be9c93"
+  },
+  {
+   "bytes": 684848,
+   "mime": "video/mp4",
+   "name": "02-check-power-where-it-reaches--9x16.mp4",
+   "sha256": "8a6b123b71d8336cffd920f684f7b081daee837116b609a1ebddb65ca22813c5"
+  },
+  {
+   "bytes": 561799,
+   "mime": "image/png",
+   "name": "02-check-power-where-it-reaches--thumbnail-16x9.png",
+   "sha256": "8aa55651fe95be162ead8bf311eab9376dd3a739f66a4d02ca41ce2abb878912"
+  },
+  {
+   "bytes": 552079,
+   "mime": "image/png",
+   "name": "02-check-power-where-it-reaches--thumbnail-9x16.png",
+   "sha256": "bc5d873a44660c2ecb41362135e725c8555a748a5fd11c46de16855214e98307"
+  },
+  {
+   "bytes": 761571,
+   "mime": "video/mp4",
+   "name": "03-are-your-sensor-readings-too--16x9.mp4",
+   "sha256": "d95426d3a10b8414b892b20f274a7be1d20ddafa215a051f874c4b4e5e24024f"
+  },
+  {
+   "bytes": 721056,
+   "mime": "video/mp4",
+   "name": "03-are-your-sensor-readings-too--9x16.mp4",
+   "sha256": "6c451bee567aec948ff6a589f22af7c5e44e65d92b8eea7b186c6f340826782f"
+  },
+  {
+   "bytes": 624466,
+   "mime": "image/png",
+   "name": "03-are-your-sensor-readings-too--thumbnail-16x9.png",
+   "sha256": "d3e028379efb70f7608fc5d3c2d1f19370ead1a75e80659341080cdc2f4e4d51"
+  },
+  {
+   "bytes": 621507,
+   "mime": "image/png",
+   "name": "03-are-your-sensor-readings-too--thumbnail-9x16.png",
+   "sha256": "8927641df48bb424f3538e29ad14d97396cd13938d872686e3ed389bb6f3e716"
+  },
+  {
+   "bytes": 689119,
+   "mime": "video/mp4",
+   "name": "04-who-controls-cooling-when-the--16x9.mp4",
+   "sha256": "8d6346082b287584a3b109e0a0bbb6eb03cd75d4d0bb882eb9288cbe99db06ad"
+  },
+  {
+   "bytes": 657915,
+   "mime": "video/mp4",
+   "name": "04-who-controls-cooling-when-the--9x16.mp4",
+   "sha256": "5fd9600d510caa5cfdaa6c945828ce13ab1a80345934130da12bc72392e3ea2c"
+  },
+  {
+   "bytes": 622939,
+   "mime": "image/png",
+   "name": "04-who-controls-cooling-when-the--thumbnail-16x9.png",
+   "sha256": "201c597a9b4d0980bcf7a58c6d3e056f492a5340ef191548abe3a7e93eb6b2c5"
+  },
+  {
+   "bytes": 623489,
+   "mime": "image/png",
+   "name": "04-who-controls-cooling-when-the--thumbnail-9x16.png",
+   "sha256": "c53f4cfde9a3e5ecf7536b46f0a3763fa37c9f1c5191bcbaf3962ad37193b3b2"
+  },
+  {
+   "bytes": 735772,
+   "mime": "video/mp4",
+   "name": "05-does-sending-less-often-mean--16x9.mp4",
+   "sha256": "2df57c9843b34bdfcf773eae32661d0485c7291843a55220562e3afe2a4e8bc2"
+  },
+  {
+   "bytes": 715919,
+   "mime": "video/mp4",
+   "name": "05-does-sending-less-often-mean--9x16.mp4",
+   "sha256": "3ff751bf0e5eb451a401f8dab287a25c6abf2b9891b50437fbb9c8c1655ca640"
+  },
+  {
+   "bytes": 617463,
+   "mime": "image/png",
+   "name": "05-does-sending-less-often-mean--thumbnail-16x9.png",
+   "sha256": "2c0d18f2e3e233dc6eb8ebbf78f53eafd31b29037794b20bd77ebfc19adf44d4"
+  },
+  {
+   "bytes": 614029,
+   "mime": "image/png",
+   "name": "05-does-sending-less-often-mean--thumbnail-9x16.png",
+   "sha256": "c5f8f3e5c9b9f2341805dcd6786486867b76d129f5354fa246b99db9d75dd17d"
+  },
+  {
+   "bytes": 671385,
+   "mime": "video/mp4",
+   "name": "06-is-your-device-ready-for--16x9.mp4",
+   "sha256": "f20aeaff363c08f7d47dca13ccf9b1cf5e533200ac9e664aefd4352345edf513"
+  },
+  {
+   "bytes": 665728,
+   "mime": "video/mp4",
+   "name": "06-is-your-device-ready-for--9x16.mp4",
+   "sha256": "4593c9a4f41ffee7aefc4c43f9de961cf70e93387c81d9c63dbe27fccd1ff179"
+  },
+  {
+   "bytes": 565056,
+   "mime": "image/png",
+   "name": "06-is-your-device-ready-for--thumbnail-16x9.png",
+   "sha256": "3f39fb7c26a8a0921e3d2d5bb26cfc5838b2bf544d656288668357f1c0162b72"
+  },
+  {
+   "bytes": 547809,
+   "mime": "image/png",
+   "name": "06-is-your-device-ready-for--thumbnail-9x16.png",
+   "sha256": "ac0eae2087519df270431d1443cfe5fc2a81286d0dc141dec9825cc001ed3cda"
+  },
+  {
+   "bytes": 651520,
+   "mime": "video/mp4",
+   "name": "07-when-different-routes-share-one--16x9.mp4",
+   "sha256": "143913fd29fbb9fac46c19a526f754666b1e4a28fede0ea9b2156402254d992c"
+  },
+  {
+   "bytes": 653017,
+   "mime": "video/mp4",
+   "name": "07-when-different-routes-share-one--9x16.mp4",
+   "sha256": "a19759f54d1fdfdcc96b823c0736d361e27ff5ee7e0afe51710e7f7291e36e9b"
+  },
+  {
+   "bytes": 545365,
+   "mime": "image/png",
+   "name": "07-when-different-routes-share-one--thumbnail-16x9.png",
+   "sha256": "0940ce5c53d331561faaaba046acc510da41dc1fdcfb41fa40599a744a84a777"
+  },
+  {
+   "bytes": 533893,
+   "mime": "image/png",
+   "name": "07-when-different-routes-share-one--thumbnail-9x16.png",
+   "sha256": "682a38644e78da505fd9fb266d5308585941f9c4baf5aaeb89e1348ad2dc05ff"
+  },
+  {
+   "bytes": 667498,
+   "mime": "video/mp4",
+   "name": "08-stopped-pump-or-missing-readings--16x9.mp4",
+   "sha256": "349857ed0d75cf494ce917a54060fdce7bfd4c0dee29cbb277f2d3eea7451ed3"
+  },
+  {
+   "bytes": 657915,
+   "mime": "video/mp4",
+   "name": "08-stopped-pump-or-missing-readings--9x16.mp4",
+   "sha256": "4ea0f35e8b88bd43e689be68755f5716ea52ecc8907b822d2e91ec2c4a91b3f5"
+  },
+  {
+   "bytes": 621120,
+   "mime": "image/png",
+   "name": "08-stopped-pump-or-missing-readings--thumbnail-16x9.png",
+   "sha256": "3f50623c999c542cd25c89e1fcb423ab8665c4a6a0d5fe905e1d2f30d2f68a72"
+  },
+  {
+   "bytes": 617786,
+   "mime": "image/png",
+   "name": "08-stopped-pump-or-missing-readings--thumbnail-9x16.png",
+   "sha256": "2291088f2ba6f0bd7c2e58785fd99958790f84d86236def148f1b4acf4f441f6"
+  },
+  {
+   "bytes": 617588,
+   "mime": "video/mp4",
+   "name": "09-message-receipt-is-not-screen--16x9.mp4",
+   "sha256": "4dc3474ec67b7a74782872b928c5baad2fe3d75d0d6ce0bcdc139d558ef71696"
+  },
+  {
+   "bytes": 657191,
+   "mime": "video/mp4",
+   "name": "09-message-receipt-is-not-screen--9x16.mp4",
+   "sha256": "7b44551000099a2f517b0a09eb6ff7dc21bb038803d988b81d1e6cad753cc260"
+  },
+  {
+   "bytes": 579137,
+   "mime": "image/png",
+   "name": "09-message-receipt-is-not-screen--thumbnail-16x9.png",
+   "sha256": "21a457e8c50290d7ff640d843297e585b5603a4993888af1db793786f1462b3d"
+  },
+  {
+   "bytes": 565272,
+   "mime": "image/png",
+   "name": "09-message-receipt-is-not-screen--thumbnail-9x16.png",
+   "sha256": "b2adf7e4a13d626d56ffac985f1eacac807c1aa5a6854d08ed7c5fd55b19bc49"
+  },
+  {
+   "bytes": 709045,
+   "mime": "video/mp4",
+   "name": "10-where-is-your-devices-secret--16x9.mp4",
+   "sha256": "9f9bf112ee0eeb20129bd9e13018bc20446a4bbe92dc361e135fdb3dd34ad2a9"
+  },
+  {
+   "bytes": 636070,
+   "mime": "video/mp4",
+   "name": "10-where-is-your-devices-secret--9x16.mp4",
+   "sha256": "6d299d36bd6c4c3ed8f7d88b7df902c0482035bdb787bbe9a017d017821944f1"
+  },
+  {
+   "bytes": 600527,
+   "mime": "image/png",
+   "name": "10-where-is-your-devices-secret--thumbnail-16x9.png",
+   "sha256": "3fff43ef9b9f89f35c54cbd49420e13de9fee2c5e618495872513ee559c1e2a4"
+  },
+  {
+   "bytes": 597610,
+   "mime": "image/png",
+   "name": "10-where-is-your-devices-secret--thumbnail-9x16.png",
+   "sha256": "37c23b9aa2a97889299686db246657f892835e1b3dd8d0b7f7bfbf162a856b4d"
+  },
+  {
+   "bytes": 731522,
+   "mime": "video/mp4",
+   "name": "11-goodnight-started-did-the-door--16x9.mp4",
+   "sha256": "36a53a7ce166f7cab437b881cef3ed0a1e22f4fd675472ebbc463e5eb307fe60"
+  },
+  {
+   "bytes": 674312,
+   "mime": "video/mp4",
+   "name": "11-goodnight-started-did-the-door--9x16.mp4",
+   "sha256": "2ed3e30cd9a5cc354c554bc2808f2fc65e09ef2f4309bb1d5082ed09ea97babe"
+  },
+  {
+   "bytes": 567711,
+   "mime": "image/png",
+   "name": "11-goodnight-started-did-the-door--thumbnail-16x9.png",
+   "sha256": "775fe92648dcf8d2df16664ab55f50514cdc27482745149b271fc6afb00b3910"
+  },
+  {
+   "bytes": 551864,
+   "mime": "image/png",
+   "name": "11-goodnight-started-did-the-door--thumbnail-9x16.png",
+   "sha256": "4444901dd336341748293518e195b3e11875958786d2c179a90e12919a13d890"
+  },
+  {
+   "bytes": 766595,
+   "mime": "video/mp4",
+   "name": "12-when-an-hvac-temperature-warning--16x9.mp4",
+   "sha256": "83fbb1adbe10066af05c5772d1a66f58ab18c73c76067240934aaf352cd0461e"
+  },
+  {
+   "bytes": 746294,
+   "mime": "video/mp4",
+   "name": "12-when-an-hvac-temperature-warning--9x16.mp4",
+   "sha256": "181829f91b6675974bc5335f4437ffe79a6f62fd02d73136b48becf0fb6fd585"
+  },
+  {
+   "bytes": 573233,
+   "mime": "image/png",
+   "name": "12-when-an-hvac-temperature-warning--thumbnail-16x9.png",
+   "sha256": "abca967cfe25281e2cbc0a9f3584b76efb6ec4e8a61d8216934647e393f2c385"
+  },
+  {
+   "bytes": 558863,
+   "mime": "image/png",
+   "name": "12-when-an-hvac-temperature-warning--thumbnail-9x16.png",
+   "sha256": "0ccbb2fd21171aeac067bba6de892355ef55ff42c8e53724f7f55031c0f1ac86"
+  },
+  {
+   "bytes": 724638,
+   "mime": "video/mp4",
+   "name": "13-labelling-windows-across-a-movement--16x9.mp4",
+   "sha256": "cbef1b2769ebfa0b8e1912bfbd465cf8bb651b8a7d823e2c5e7d5ce25c2e7376"
+  },
+  {
+   "bytes": 668494,
+   "mime": "video/mp4",
+   "name": "13-labelling-windows-across-a-movement--9x16.mp4",
+   "sha256": "a359359dc6bfbacefcdd14a1af03b19ae3f03b3bf820c79d94f1a314657bcf2e"
+  },
+  {
+   "bytes": 617714,
+   "mime": "image/png",
+   "name": "13-labelling-windows-across-a-movement--thumbnail-16x9.png",
+   "sha256": "9e3500d7179991b75614381d00e0cf7cb79e17207f68686783412494eea52e0a"
+  },
+  {
+   "bytes": 616824,
+   "mime": "image/png",
+   "name": "13-labelling-windows-across-a-movement--thumbnail-9x16.png",
+   "sha256": "b94b3764109e1fd165da10f2175f28405158aab7ef9c17822404362be954610b"
+  },
+  {
+   "bytes": 699622,
+   "mime": "video/mp4",
+   "name": "14-when-a-radio-burst-resets--16x9.mp4",
+   "sha256": "bd8a70d18e2ead23b9f6621971c11bdd3faae4b66035bac48696b223fd23474f"
+  },
+  {
+   "bytes": 676737,
+   "mime": "video/mp4",
+   "name": "14-when-a-radio-burst-resets--9x16.mp4",
+   "sha256": "74b238559cb46505c7d494b8fb6850fe5b40df10151b0e85a150eaf18d1406bf"
+  },
+  {
+   "bytes": 564770,
+   "mime": "image/png",
+   "name": "14-when-a-radio-burst-resets--thumbnail-16x9.png",
+   "sha256": "862aa9e87bbecfd83c6c81af106e34037596004461af5083237343a0000422b5"
+  },
+  {
+   "bytes": 550456,
+   "mime": "image/png",
+   "name": "14-when-a-radio-burst-resets--thumbnail-9x16.png",
+   "sha256": "29a7369f5d39f1af7063132939e951eb7895e012a4c2ac725307af057810aa0e"
+  },
+  {
+   "bytes": 684187,
+   "mime": "video/mp4",
+   "name": "15-locate-failures-in-platform-planes--16x9.mp4",
+   "sha256": "286efb0c15badb3f1228f8d0397661df65d44a79300f4d3f203478cdbffce72f"
+  },
+  {
+   "bytes": 680123,
+   "mime": "video/mp4",
+   "name": "15-locate-failures-in-platform-planes--9x16.mp4",
+   "sha256": "b7b555a9f5acc6746e42c66619b4f1d1bd819c689867bb793c74ce03be416fe8"
+  },
+  {
+   "bytes": 554640,
+   "mime": "image/png",
+   "name": "15-locate-failures-in-platform-planes--thumbnail-16x9.png",
+   "sha256": "2657342a420fcf237d878c1974365b779ac30a84e5b5e5db9cb08e13a1f4c69c"
+  },
+  {
+   "bytes": 541733,
+   "mime": "image/png",
+   "name": "15-locate-failures-in-platform-planes--thumbnail-9x16.png",
+   "sha256": "5a073d6a9a10cd688189412aa7e78f692a183153244d2c39764e65d9032ebb42"
+  },
+  {
+   "bytes": 704541,
+   "mime": "video/mp4",
+   "name": "16-where-do-missing-monitoring-reports--16x9.mp4",
+   "sha256": "8b58d8d75c174a405ffa4fedcc13ed701e0ad790e2bbb44eb1e37d06f2f1c092"
+  },
+  {
+   "bytes": 669322,
+   "mime": "video/mp4",
+   "name": "16-where-do-missing-monitoring-reports--9x16.mp4",
+   "sha256": "6b7a0544286d9ce48e799b37622aaafb72c7573dc1b15eaf7ff67da4507b7dae"
+  },
+  {
+   "bytes": 551218,
+   "mime": "image/png",
+   "name": "16-where-do-missing-monitoring-reports--thumbnail-16x9.png",
+   "sha256": "7e16a58fd34a63e1313eea6f5c7e969cfdce77db5580416f24e9f055411339f7"
+  },
+  {
+   "bytes": 532129,
+   "mime": "image/png",
+   "name": "16-where-do-missing-monitoring-reports--thumbnail-9x16.png",
+   "sha256": "29a6751267508129e7bd4d685440ea67ea6ba5b2d1099575c206f6d9c1fa1db1"
+  },
+  {
+   "bytes": 694208,
+   "mime": "video/mp4",
+   "name": "17-when-reports-stop-what-should--16x9.mp4",
+   "sha256": "6e28fb6a7490fb936bffa83d3022ec57a00aead07fd1a8fa999b7c76f1704ec1"
+  },
+  {
+   "bytes": 641705,
+   "mime": "video/mp4",
+   "name": "17-when-reports-stop-what-should--9x16.mp4",
+   "sha256": "e694096f2d55efaa1f8faa1b38d7efe55277220ff0e09b3f3e14ee02ce601848"
+  },
+  {
+   "bytes": 565908,
+   "mime": "image/png",
+   "name": "17-when-reports-stop-what-should--thumbnail-16x9.png",
+   "sha256": "1b9eef314b68dbac3b6183fb0a72d71f93385a56ea58cd02993c878cceb4563f"
+  },
+  {
+   "bytes": 553287,
+   "mime": "image/png",
+   "name": "17-when-reports-stop-what-should--thumbnail-9x16.png",
+   "sha256": "723f1187b6b7e94e70221792e7f4357f485de7376ae84947dc117469458271b0"
+  },
+  {
+   "bytes": 666583,
+   "mime": "video/mp4",
+   "name": "18-when-multicast-receivers-miss-fragments--16x9.mp4",
+   "sha256": "0feda303170c66a911280394950c21dd853b92a3b35914d3cda4fce2a929ea52"
+  },
+  {
+   "bytes": 667313,
+   "mime": "video/mp4",
+   "name": "18-when-multicast-receivers-miss-fragments--9x16.mp4",
+   "sha256": "1d47ff971610b534357dbafd2438863c3ed0dbc7eccc15fa05c55da5411507cb"
+  },
+  {
+   "bytes": 556081,
+   "mime": "image/png",
+   "name": "18-when-multicast-receivers-miss-fragments--thumbnail-16x9.png",
+   "sha256": "906b22a6c4778adcdc21fee511cfe2bc2598bad65baf8ae017f9f02c9ee76bd3"
+  },
+  {
+   "bytes": 539996,
+   "mime": "image/png",
+   "name": "18-when-multicast-receivers-miss-fragments--thumbnail-9x16.png",
+   "sha256": "7bb2ba55258cdcdb8e20da661d5463d883ab14517cd2bcce188c94629988a283"
+  },
+  {
+   "bytes": 709433,
+   "mime": "video/mp4",
+   "name": "19-why-a-fictional-nursery-alert--16x9.mp4",
+   "sha256": "b4fbf15b2cefa9301abac768da23ab341231387d0e7c358d557aeb958bec814e"
+  },
+  {
+   "bytes": 695659,
+   "mime": "video/mp4",
+   "name": "19-why-a-fictional-nursery-alert--9x16.mp4",
+   "sha256": "7452a7c2035f1eb00baf047db8eea69fe9b10902a83c5dc091ef0b71a75b334c"
+  },
+  {
+   "bytes": 581046,
+   "mime": "image/png",
+   "name": "19-why-a-fictional-nursery-alert--thumbnail-16x9.png",
+   "sha256": "76b61e21bc21dfdadd09d1cafd0fa387e841bffa71c37c6e4503dda2094c8d91"
+  },
+  {
+   "bytes": 571797,
+   "mime": "image/png",
+   "name": "19-why-a-fictional-nursery-alert--thumbnail-9x16.png",
+   "sha256": "035f7ec2e1bfe54a617e9ea49a0d3b6fc1be1030591a8da14c4202f4bd19e454"
+  },
+  {
+   "bytes": 728714,
+   "mime": "video/mp4",
+   "name": "20-who-can-read-a-protected--16x9.mp4",
+   "sha256": "0c87d21c027e2a96a61e34b202a46cdbe75cf3f9c3bfc779916b709dbf364ae6"
+  },
+  {
+   "bytes": 696276,
+   "mime": "video/mp4",
+   "name": "20-who-can-read-a-protected--9x16.mp4",
+   "sha256": "27657659eb5f52874a8b92a418e19c0e0c953936f46b3fae81e1acf91f08a28e"
+  },
+  {
+   "bytes": 593610,
+   "mime": "image/png",
+   "name": "20-who-can-read-a-protected--thumbnail-16x9.png",
+   "sha256": "f18303d19f399b1c729596dbb8a5c6bf517543b36f368f3d01459ffa0feada2a"
+  },
+  {
+   "bytes": 586730,
+   "mime": "image/png",
+   "name": "20-who-can-read-a-protected--thumbnail-9x16.png",
+   "sha256": "f3f4a833116f39d7c831dca8af7738aac15217766678d8ffe84623c009b97a76"
+  },
+  {
+   "bytes": 713283,
+   "mime": "video/mp4",
+   "name": "21-why-a-faster-connection-may--16x9.mp4",
+   "sha256": "cafb19b847afe8993a16720b2e157025676c9ce4e9f1f15edcf83c0a48d6100d"
+  },
+  {
+   "bytes": 677929,
+   "mime": "video/mp4",
+   "name": "21-why-a-faster-connection-may--9x16.mp4",
+   "sha256": "cebda15adf730c700c95c02fbbcddb61d595a2b8354c60d8413eb596d440a27b"
+  },
+  {
+   "bytes": 574900,
+   "mime": "image/png",
+   "name": "21-why-a-faster-connection-may--thumbnail-16x9.png",
+   "sha256": "01405b03553194a97735547b413044b2879387689f22a5f33152beed6b0d61d2"
+  },
+  {
+   "bytes": 557897,
+   "mime": "image/png",
+   "name": "21-why-a-faster-connection-may--thumbnail-9x16.png",
+   "sha256": "3a8f793ee7f51a5c88670c452ad50a97c9e05e6b98b3c19dca6f43a6b9ae6246"
+  },
+  {
+   "bytes": 721506,
+   "mime": "video/mp4",
+   "name": "22-why-sleep-trends-need-repeated--16x9.mp4",
+   "sha256": "7f7c5a2dbbefa324293bf823c03799dc9eea6785a247f68e5076cccca7fb49b2"
+  },
+  {
+   "bytes": 677289,
+   "mime": "video/mp4",
+   "name": "22-why-sleep-trends-need-repeated--9x16.mp4",
+   "sha256": "f2ee61d96bde410a2ec4a8ba807be87f564dbd2d06fe38b97817e82ddb97c069"
+  },
+  {
+   "bytes": 585692,
+   "mime": "image/png",
+   "name": "22-why-sleep-trends-need-repeated--thumbnail-16x9.png",
+   "sha256": "8d65f9f04492b2f9dc0f3f88284a1fd7713983f000a28977445704ca8ad83f5e"
+  },
+  {
+   "bytes": 577589,
+   "mime": "image/png",
+   "name": "22-why-sleep-trends-need-repeated--thumbnail-9x16.png",
+   "sha256": "d65b814bba8fbd1325853ce111974827f23a03d1afa6218eb9c632f779c8cf95"
+  },
+  {
+   "bytes": 712368,
+   "mime": "video/mp4",
+   "name": "23-why-a-delayed-room-change--16x9.mp4",
+   "sha256": "72bee4196c2abd1d0cd86115a787170d0b1cdc7fee69721d28f362d0be64f2c1"
+  },
+  {
+   "bytes": 705031,
+   "mime": "video/mp4",
+   "name": "23-why-a-delayed-room-change--9x16.mp4",
+   "sha256": "8cb9dc055d22e6482022a981c5667801ed05746df7a665a0393f62613843c2a4"
+  },
+  {
+   "bytes": 578653,
+   "mime": "image/png",
+   "name": "23-why-a-delayed-room-change--thumbnail-16x9.png",
+   "sha256": "b0dc2275853f7a684a9aa74fcf5108971bfc6623809bdbbb92e8e25646447392"
+  },
+  {
+   "bytes": 564439,
+   "mime": "image/png",
+   "name": "23-why-a-delayed-room-change--thumbnail-9x16.png",
+   "sha256": "c55c83358cfcde09fe606d0f373576913e3233e9a344183ee5ab0e66eaf8a2d5"
+  },
+  {
+   "bytes": 738028,
+   "mime": "video/mp4",
+   "name": "24-review-device-transfer-or-retirement--16x9.mp4",
+   "sha256": "d35f6859ae6b1dfafe4049c0362b3d2af065cd985b699a08ea160077cc82f69a"
+  },
+  {
+   "bytes": 712941,
+   "mime": "video/mp4",
+   "name": "24-review-device-transfer-or-retirement--9x16.mp4",
+   "sha256": "07c3878977845cb18dfe86b373827917a70bb32b74a5bf955b2da92367ddfbc1"
+  },
+  {
+   "bytes": 577052,
+   "mime": "image/png",
+   "name": "24-review-device-transfer-or-retirement--thumbnail-16x9.png",
+   "sha256": "fa2b37583b5c3facc076717109eb3e9b613a0e173ce8556927a8dbedeb85d274"
+  },
+  {
+   "bytes": 564357,
+   "mime": "image/png",
+   "name": "24-review-device-transfer-or-retirement--thumbnail-9x16.png",
+   "sha256": "e4a5cc8732e1a98e1191e522dded6f11a1b49a24b13142afd4011ca42ab8f59b"
+  },
+  {
+   "bytes": 661571,
+   "mime": "video/mp4",
+   "name": "25-can-building-sensors-share-the--16x9.mp4",
+   "sha256": "9dfdf3becdaab009e6003ac6f0d407f4b7a3dc4f3012df8e8cb1a67f25085a90"
+  },
+  {
+   "bytes": 656933,
+   "mime": "video/mp4",
+   "name": "25-can-building-sensors-share-the--9x16.mp4",
+   "sha256": "f1a41033f3e7d3cd3653dbe3ab1d8f8fc48e4abf5a5be9afc12f990c15053259"
+  },
+  {
+   "bytes": 548493,
+   "mime": "image/png",
+   "name": "25-can-building-sensors-share-the--thumbnail-16x9.png",
+   "sha256": "895d9bc3ea8ede3f3590b1149350939ef030f94aa5774e546beed148a491a3c7"
+  },
+  {
+   "bytes": 531791,
+   "mime": "image/png",
+   "name": "25-can-building-sensors-share-the--thumbnail-9x16.png",
+   "sha256": "36169709205c07742f432af9f2e0a61cdb50cfa62962a9cc94c8624fe06b7ec4"
+  },
+  {
+   "bytes": 672463,
+   "mime": "video/mp4",
+   "name": "26-did-the-light-actually-turn--16x9.mp4",
+   "sha256": "07244bc670c38fe3386b52f979f7494b621ab9065378823c3da15020df02f87e"
+  },
+  {
+   "bytes": 647480,
+   "mime": "video/mp4",
+   "name": "26-did-the-light-actually-turn--9x16.mp4",
+   "sha256": "85dbee29f810c48d032b1111b9c91f87884d6f418cfc6ab8650531159c667db2"
+  },
+  {
+   "bytes": 547382,
+   "mime": "image/png",
+   "name": "26-did-the-light-actually-turn--thumbnail-16x9.png",
+   "sha256": "850d018a135c40e93bf649c4ad282dcf3cc4dae1da728e44377681b4f8cceab2"
+  },
+  {
+   "bytes": 532904,
+   "mime": "image/png",
+   "name": "26-did-the-light-actually-turn--thumbnail-9x16.png",
+   "sha256": "b1dc7d030b62be4597b58d668d32e04626985a606572e0a8008db3fb0681756d"
+  },
+  {
+   "bytes": 673325,
+   "mime": "video/mp4",
+   "name": "27-test-a-cabinet-sensor-at--16x9.mp4",
+   "sha256": "1a59fb3fa97e55852d3052a57bea5b524019ee3755c82aa9dd05414887d189d6"
+  },
+  {
+   "bytes": 686651,
+   "mime": "video/mp4",
+   "name": "27-test-a-cabinet-sensor-at--9x16.mp4",
+   "sha256": "9ce648dde9ab9c7dd2a89d0cef2609be6cc3c403274e20a6904e1e9c08d15bb5"
+  },
+  {
+   "bytes": 566000,
+   "mime": "image/png",
+   "name": "27-test-a-cabinet-sensor-at--thumbnail-16x9.png",
+   "sha256": "b5c5d627945b0fa4edb1548a9ae62048b77a86216200b9bd491d82d355613c09"
+  },
+  {
+   "bytes": 549190,
+   "mime": "image/png",
+   "name": "27-test-a-cabinet-sensor-at--thumbnail-9x16.png",
+   "sha256": "670cbb4d23b931a4e6b222c5afe66084895c87aabf54201f43e147f65d7f5352"
+  },
+  {
+   "bytes": 683852,
+   "mime": "video/mp4",
+   "name": "28-can-an-outside-device-reach--16x9.mp4",
+   "sha256": "359eaeb8f1bbbc8036d37656a9d795b9356246a8065b8a86f21ec874d73a5e92"
+  },
+  {
+   "bytes": 677193,
+   "mime": "video/mp4",
+   "name": "28-can-an-outside-device-reach--9x16.mp4",
+   "sha256": "7d34ee3e983d2035089f3d674f07dae5d8354214641f785a87e5a6eaf0358e20"
+  },
+  {
+   "bytes": 549982,
+   "mime": "image/png",
+   "name": "28-can-an-outside-device-reach--thumbnail-16x9.png",
+   "sha256": "fff0c8054eb4f11aa9f6c8830149052dcd0c6f43aef0829a6bbf211176135c74"
+  },
+  {
+   "bytes": 531793,
+   "mime": "image/png",
+   "name": "28-can-an-outside-device-reach--thumbnail-9x16.png",
+   "sha256": "15c641a5262b98bace2a4b5b2966fe3d03c56e12d10bf83571d4a90c96898237"
+  },
+  {
+   "bytes": 684820,
+   "mime": "video/mp4",
+   "name": "29-from-scheduled-readings-to-rolling--16x9.mp4",
+   "sha256": "5d3b75f01f28519e8e3d47949c354468493b595afc7ac9f1e6372e8414f931b7"
+  },
+  {
+   "bytes": 661868,
+   "mime": "video/mp4",
+   "name": "29-from-scheduled-readings-to-rolling--9x16.mp4",
+   "sha256": "fa0236115da28e30197c58f990e7b487854e63a115ca2e1c0704dc8dc46e728a"
+  },
+  {
+   "bytes": 607124,
+   "mime": "image/png",
+   "name": "29-from-scheduled-readings-to-rolling--thumbnail-16x9.png",
+   "sha256": "2c668e428b8351634822bb2cc75128b33688928dea5c503b4150013e2c90ce0f"
+  },
+  {
+   "bytes": 605886,
+   "mime": "image/png",
+   "name": "29-from-scheduled-readings-to-rolling--thumbnail-9x16.png",
+   "sha256": "4f1b3127d14b91398e1666b2770ec2d4a664ea20f5618374bb5c81b089252a02"
+  },
+  {
+   "bytes": 727730,
+   "mime": "video/mp4",
+   "name": "30-can-you-trust-the-room--16x9.mp4",
+   "sha256": "3a0870f7455155335b27fbf4a2041784d766dbeeb26dff78370dac0814fbf2ef"
+  },
+  {
+   "bytes": 715197,
+   "mime": "video/mp4",
+   "name": "30-can-you-trust-the-room--9x16.mp4",
+   "sha256": "2a1d31fd5a93daa3c1c77201acfb6356d84b90701f10372731caa1d22ba0ded5"
+  },
+  {
+   "bytes": 566051,
+   "mime": "image/png",
+   "name": "30-can-you-trust-the-room--thumbnail-16x9.png",
+   "sha256": "76abbd13f58b85406598e300e3dff3445ea2e90c1b562afbdb23402f85784694"
+  },
+  {
+   "bytes": 550907,
+   "mime": "image/png",
+   "name": "30-can-you-trust-the-room--thumbnail-9x16.png",
+   "sha256": "2655ee33171cac9e62e077a74c8aa0e916e82e7aacea04876c93c0eff474c3dd"
+  },
+  {
+   "bytes": 661008,
+   "mime": "video/mp4",
+   "name": "31-from-room-readings-to-a--16x9.mp4",
+   "sha256": "9313c8fe1e87a17efb990a406f42a41a4724cd2c294934be4826cdae02637dde"
+  },
+  {
+   "bytes": 661889,
+   "mime": "video/mp4",
+   "name": "31-from-room-readings-to-a--9x16.mp4",
+   "sha256": "46ed5a2286b1cd2dfc44b34a4802b469fc77a72910435047144afa3f8429d2fa"
+  },
+  {
+   "bytes": 608640,
+   "mime": "image/png",
+   "name": "31-from-room-readings-to-a--thumbnail-16x9.png",
+   "sha256": "f0a2f634f91e4fe9838f9316fd3261e7033f4d8f7398c78101c9b1539c0e0892"
+  },
+  {
+   "bytes": 604130,
+   "mime": "image/png",
+   "name": "31-from-room-readings-to-a--thumbnail-9x16.png",
+   "sha256": "cbb856b13df0b4fc5844a0c936f5e82cd93ace07e929865dd50942922352cc95"
+  },
+  {
+   "bytes": 686973,
+   "mime": "video/mp4",
+   "name": "32-did-the-sleeping-device-follow--16x9.mp4",
+   "sha256": "7e5bde43cfcf0d53cdee85b8aa966023bb672689b6b44ba85c1f4a40c59d1eed"
+  },
+  {
+   "bytes": 675035,
+   "mime": "video/mp4",
+   "name": "32-did-the-sleeping-device-follow--9x16.mp4",
+   "sha256": "7a82f43a0385bb2476152d61b0f24ca7249c7976a81a2b1e711d850bc32341ca"
+  },
+  {
+   "bytes": 556291,
+   "mime": "image/png",
+   "name": "32-did-the-sleeping-device-follow--thumbnail-16x9.png",
+   "sha256": "e88db5d1922272a837c65f0e947023441a7140ba64db927126b17de3f502133c"
+  },
+  {
+   "bytes": 544013,
+   "mime": "image/png",
+   "name": "32-did-the-sleeping-device-follow--thumbnail-9x16.png",
+   "sha256": "b28d987632c04f15000751a2a1fc279dfe99c9085d254012282c5bbcd014c16e"
+  },
+  {
+   "bytes": 750183,
+   "mime": "video/mp4",
+   "name": "33-one-chip-passed-which-delivered--16x9.mp4",
+   "sha256": "18d09a2735249c6de5a5c29e78d711fb61eaaa0b542db556d848ff9a6057400d"
+  },
+  {
+   "bytes": 699568,
+   "mime": "video/mp4",
+   "name": "33-one-chip-passed-which-delivered--9x16.mp4",
+   "sha256": "e560b9646a90640624787e0807fac8fe0d6ddc583717000fff680d51e2304fed"
+  },
+  {
+   "bytes": 615508,
+   "mime": "image/png",
+   "name": "33-one-chip-passed-which-delivered--thumbnail-16x9.png",
+   "sha256": "e5ec759a799ffd9e5fe3ba19b82c26645e2577da41ab4976c1bb55db9548de79"
+  },
+  {
+   "bytes": 613228,
+   "mime": "image/png",
+   "name": "33-one-chip-passed-which-delivered--thumbnail-9x16.png",
+   "sha256": "7651158ede42259bc3d1a995eff0e1c906a5ab2172a9d5520cba3886d74d0569"
+  },
+  {
+   "bytes": 736352,
+   "mime": "video/mp4",
+   "name": "34-a-door-reading-during-a--16x9.mp4",
+   "sha256": "49ef370d978f2c920ea1cf5cbea8cbe830b782b437240f02632a2e6f95876a3f"
+  },
+  {
+   "bytes": 670824,
+   "mime": "video/mp4",
+   "name": "34-a-door-reading-during-a--9x16.mp4",
+   "sha256": "f02ab4a7792007602118af17a3052c3b266caaf5eb5b1b9d776a96786e90d175"
+  },
+  {
+   "bytes": 578678,
+   "mime": "image/png",
+   "name": "34-a-door-reading-during-a--thumbnail-16x9.png",
+   "sha256": "f19fec63f160282738549dc7b43e452e1628e7feb27fb840752827c2789488a5"
+  },
+  {
+   "bytes": 566539,
+   "mime": "image/png",
+   "name": "34-a-door-reading-during-a--thumbnail-9x16.png",
+   "sha256": "71f2678ef5e68aa18f5c82f14fe7bcf04c869a35c0b3183d02def26271ab6799"
+  },
+  {
+   "bytes": 702862,
+   "mime": "video/mp4",
+   "name": "35-wearable-updates-power-and-recovery--16x9.mp4",
+   "sha256": "6ac1854e98b6e73937cc944cbede48c4c2324c97bb0ca201bf5b7285480c8dad"
+  },
+  {
+   "bytes": 662209,
+   "mime": "video/mp4",
+   "name": "35-wearable-updates-power-and-recovery--9x16.mp4",
+   "sha256": "a8b524fd2ba1b93bd1bfbfa5202e9ad8e2ef768ac37dddcc5d69066a5d369432"
+  },
+  {
+   "bytes": 579062,
+   "mime": "image/png",
+   "name": "35-wearable-updates-power-and-recovery--thumbnail-16x9.png",
+   "sha256": "16c755de164257c1d9d1b66dbeb6d5df93fa20fce41b0f9d8ac5c07f1a8c275e"
+  },
+  {
+   "bytes": 565492,
+   "mime": "image/png",
+   "name": "35-wearable-updates-power-and-recovery--thumbnail-9x16.png",
+   "sha256": "8508a622cf22ca4f67f7b74bbdc409697b9ef4830f0a1f3350d308b96ca2118b"
+  },
+  {
+   "bytes": 668704,
+   "mime": "video/mp4",
+   "name": "36-check-sensors-before-switching-who--16x9.mp4",
+   "sha256": "6f74c8ceb5aac3c26154a3b8ae997f4610219686a5017bbbdb0318fae9752067"
+  },
+  {
+   "bytes": 636237,
+   "mime": "video/mp4",
+   "name": "36-check-sensors-before-switching-who--9x16.mp4",
+   "sha256": "a8b938d78e3c6138cb3e90cf550b0ec756aaab20c81ac53540c1a085058f4767"
+  },
+  {
+   "bytes": 566401,
+   "mime": "image/png",
+   "name": "36-check-sensors-before-switching-who--thumbnail-16x9.png",
+   "sha256": "3b7838e4ea40b85843141d071c99ce1e776ed1749b8490f7faee27832bba50dd"
+  },
+  {
+   "bytes": 554514,
+   "mime": "image/png",
+   "name": "36-check-sensors-before-switching-who--thumbnail-9x16.png",
+   "sha256": "12093c31d917c0f65872603dba3e5da70bf46da011c7f8719a56d10d85b002b2"
+  },
+  {
+   "bytes": 681952,
+   "mime": "video/mp4",
+   "name": "37-wifi-7-two-paths-for--16x9.mp4",
+   "sha256": "3a6c24a77baa84566d8c7753cb92d98a89971a9fe4033bd9a5406bbf79574b61"
+  },
+  {
+   "bytes": 657559,
+   "mime": "video/mp4",
+   "name": "37-wifi-7-two-paths-for--9x16.mp4",
+   "sha256": "891174791cf3459bb9aeea78411a70e21ee64bc460fe355d4c93c77e019ea558"
+  },
+  {
+   "bytes": 540245,
+   "mime": "image/png",
+   "name": "37-wifi-7-two-paths-for--thumbnail-16x9.png",
+   "sha256": "88dde8e911ca586c3d85635469183f7f91e0f38e0219f879e79505f932cb0e3d"
+  },
+  {
+   "bytes": 528007,
+   "mime": "image/png",
+   "name": "37-wifi-7-two-paths-for--thumbnail-9x16.png",
+   "sha256": "ea69c5849202602f956ee18b006ca902d6f84d3a47b2778532f1bf2e5b33c204"
+  },
+  {
+   "bytes": 708506,
+   "mime": "video/mp4",
+   "name": "38-room-sensor-missing-reports-compare--16x9.mp4",
+   "sha256": "e1543d6873ea1b5469b6c10438db7f86c6b896360d3aca715527b0de0ba255ef"
+  },
+  {
+   "bytes": 682103,
+   "mime": "video/mp4",
+   "name": "38-room-sensor-missing-reports-compare--9x16.mp4",
+   "sha256": "7f4702afa3cc1c174c145916f10b1bbe6b3226ca3477047e8aa7c07ec73ad4bb"
+  },
+  {
+   "bytes": 549910,
+   "mime": "image/png",
+   "name": "38-room-sensor-missing-reports-compare--thumbnail-16x9.png",
+   "sha256": "9562f7ac31389ab5255bdd1a7669cf3a737a00829d5ce4834def165c09c5fe30"
+  },
+  {
+   "bytes": 537667,
+   "mime": "image/png",
+   "name": "38-room-sensor-missing-reports-compare--thumbnail-9x16.png",
+   "sha256": "2bb8c1640dbb9f4c55ee407e4013732b413c3314bac5caefbb5b0de59c13bcf5"
+  },
+  {
+   "bytes": 703795,
+   "mime": "video/mp4",
+   "name": "39-zigbee-replacement-moving-messages-are--16x9.mp4",
+   "sha256": "17b50d348bb1f5d9235d6a230219085cce363b585b2cda4b1f56ce3a1362d568"
+  },
+  {
+   "bytes": 663770,
+   "mime": "video/mp4",
+   "name": "39-zigbee-replacement-moving-messages-are--9x16.mp4",
+   "sha256": "b9ebb25bc611a8d144f5db0ac769994502670ab6753cbf1439f65077574b210a"
+  },
+  {
+   "bytes": 564229,
+   "mime": "image/png",
+   "name": "39-zigbee-replacement-moving-messages-are--thumbnail-16x9.png",
+   "sha256": "48bf14e98e213cd2c39dfbb03c852eb2ae247e71bc6118fc50dd59401e275fef"
+  },
+  {
+   "bytes": 546744,
+   "mime": "image/png",
+   "name": "39-zigbee-replacement-moving-messages-are--thumbnail-9x16.png",
+   "sha256": "01851674db49db0ca3996698915a549fbd1eecc963c9e99a6c7865720a96da9e"
+  },
+  {
+   "bytes": 684705,
+   "mime": "video/mp4",
+   "name": "40-why-zigbee-messages-can-fail--16x9.mp4",
+   "sha256": "287bec271b981d578599e0600278d02869efdfe1515fc4f338433061dddbc26b"
+  },
+  {
+   "bytes": 679392,
+   "mime": "video/mp4",
+   "name": "40-why-zigbee-messages-can-fail--9x16.mp4",
+   "sha256": "84cb29ba9f54e886e1e8c2476c9538f59c34cdae9c7d6b33ccd0325e30a6ea86"
+  },
+  {
+   "bytes": 557672,
+   "mime": "image/png",
+   "name": "40-why-zigbee-messages-can-fail--thumbnail-16x9.png",
+   "sha256": "36073eca182bfa04c63cf8724acc97a03d9b6f8f1f407ebfbb83adaf05699bcb"
+  },
+  {
+   "bytes": 540730,
+   "mime": "image/png",
+   "name": "40-why-zigbee-messages-can-fail--thumbnail-9x16.png",
+   "sha256": "38eb1abedf1b84e8e960cffc520015f0822c7fc4f11c64a42821a125000d8723"
+  },
+  {
+   "bytes": 682924,
+   "mime": "video/mp4",
+   "name": "41-signing-in-and-reading-a--16x9.mp4",
+   "sha256": "d09ee2aba24ede3837460263d1af1dc732d8e62b17348aeec385cb3138a3f6bd"
+  },
+  {
+   "bytes": 657723,
+   "mime": "video/mp4",
+   "name": "41-signing-in-and-reading-a--9x16.mp4",
+   "sha256": "8fc6759b5622c3f7d134f66b045fd457e2b618533d5f9dbd57bf66bffbc0eb77"
+  },
+  {
+   "bytes": 538029,
+   "mime": "image/png",
+   "name": "41-signing-in-and-reading-a--thumbnail-16x9.png",
+   "sha256": "a0aad465bf245b2853b969582eb891aafc86b5381ce29870122bd8ca27092b69"
+  },
+  {
+   "bytes": 516097,
+   "mime": "image/png",
+   "name": "41-signing-in-and-reading-a--thumbnail-9x16.png",
+   "sha256": "d2dec1fe56282e1a76679d5926d04abdce6b639f2da57068c7552af70fb57669"
+  },
+  {
+   "bytes": 730130,
+   "mime": "video/mp4",
+   "name": "42-the-last-send-and-the--16x9.mp4",
+   "sha256": "a1c482e91472b34fcbe86843d93357f1a323df9500a71ba65ab8c447b194c54c"
+  },
+  {
+   "bytes": 699402,
+   "mime": "video/mp4",
+   "name": "42-the-last-send-and-the--9x16.mp4",
+   "sha256": "bbd543e37518cf723f68daaade0d8d6c13fb5651503adfd9980c1ad5a659ca59"
+  },
+  {
+   "bytes": 585935,
+   "mime": "image/png",
+   "name": "42-the-last-send-and-the--thumbnail-16x9.png",
+   "sha256": "211901a872df0de323d1023f580f4acc058cf5e36f1b6ab3897d3d4650af0c60"
+  },
+  {
+   "bytes": 576304,
+   "mime": "image/png",
+   "name": "42-the-last-send-and-the--thumbnail-9x16.png",
+   "sha256": "5af24b5079550de896f1ee836964f550709f0c10e4dee3265015777944c03ef9"
+  },
+  {
+   "bytes": 643169,
+   "mime": "video/mp4",
+   "name": "43-estimate-current-from-a-firmware--16x9.mp4",
+   "sha256": "7da0e7ca99d0e699d9372c685cf04c53a362ee1003ffbcbe516b12cd31c65617"
+  },
+  {
+   "bytes": 644659,
+   "mime": "video/mp4",
+   "name": "43-estimate-current-from-a-firmware--9x16.mp4",
+   "sha256": "798afd7ac8d2da8c37db1f55c8df30c85264ad42d518323c678e645d5a640d0d"
+  },
+  {
+   "bytes": 541827,
+   "mime": "image/png",
+   "name": "43-estimate-current-from-a-firmware--thumbnail-16x9.png",
+   "sha256": "0279d231635c38b66ed2dafc770ab7217d06a9ea0d0df0e39be005ed22b99ab5"
+  },
+  {
+   "bytes": 532187,
+   "mime": "image/png",
+   "name": "43-estimate-current-from-a-firmware--thumbnail-9x16.png",
+   "sha256": "4e59e7ffc9f2d652aec62fcb373727b3270e590ffd5b4198061bbf16a67e7ba2"
+  },
+  {
+   "bytes": 614449,
+   "mime": "video/mp4",
+   "name": "44-what-happens-when-ds-path--16x9.mp4",
+   "sha256": "c83caf811403da71729c134825b23d57a422614724d96251989d21dcc8bcd4ae"
+  },
+  {
+   "bytes": 598348,
+   "mime": "video/mp4",
+   "name": "44-what-happens-when-ds-path--9x16.mp4",
+   "sha256": "ff0d957ed111ded53f13444c399268b713edc110adbd5526c3bae57e59724be8"
+  },
+  {
+   "bytes": 548569,
+   "mime": "image/png",
+   "name": "44-what-happens-when-ds-path--thumbnail-16x9.png",
+   "sha256": "a51c2e64664faad2b6d5e64fc139c4d4c8933669dc2f01f39a245da60beeb78d"
+  },
+  {
+   "bytes": 537873,
+   "mime": "image/png",
+   "name": "44-what-happens-when-ds-path--thumbnail-9x16.png",
+   "sha256": "d96b3e194d8679c6e390d69a21a6fa66dcc8f9a19864f583b3793e054243786a"
+  },
+  {
+   "bytes": 697483,
+   "mime": "video/mp4",
+   "name": "45-retest-audio-after-a-housing--16x9.mp4",
+   "sha256": "5437fe8b03b586fcc3aafca00e63ea658b59a8d93b8fc19e81cbba95b9c050f1"
+  },
+  {
+   "bytes": 650411,
+   "mime": "video/mp4",
+   "name": "45-retest-audio-after-a-housing--9x16.mp4",
+   "sha256": "5b9e012bbf3720131bedcd80f1e1da6c089155fbdab081b4e886c9c0d254ef06"
+  },
+  {
+   "bytes": 623608,
+   "mime": "image/png",
+   "name": "45-retest-audio-after-a-housing--thumbnail-16x9.png",
+   "sha256": "67a67194ca10c24a6378947eb3dcc40196ed6405647dbc5a74bab28e2c99df74"
+  },
+  {
+   "bytes": 624673,
+   "mime": "image/png",
+   "name": "45-retest-audio-after-a-housing--thumbnail-9x16.png",
+   "sha256": "dadee5f1354cb7db887dfe94bee9b57cf10854d90e3e01a7cffcd2103c202167"
+  },
+  {
+   "bytes": 758351,
+   "mime": "video/mp4",
+   "name": "46-when-battery-reports-dont-match--16x9.mp4",
+   "sha256": "0caffc5ac824e3f874a84d188af01cce5772f4cc68eb83816421f25c7e12c249"
+  },
+  {
+   "bytes": 685394,
+   "mime": "video/mp4",
+   "name": "46-when-battery-reports-dont-match--9x16.mp4",
+   "sha256": "9f43d0d42767b01195a932c2d71de473cd776034594493fd94b356f90c7653bb"
+  },
+  {
+   "bytes": 630087,
+   "mime": "image/png",
+   "name": "46-when-battery-reports-dont-match--thumbnail-16x9.png",
+   "sha256": "09fc11f8ca8b80c4f28e4a4062d92bc71962448510b23abdca416fed23abab09"
+  },
+  {
+   "bytes": 629907,
+   "mime": "image/png",
+   "name": "46-when-battery-reports-dont-match--thumbnail-9x16.png",
+   "sha256": "67adf221669803fa84310c4e499146ec1f3f716b1337d642c0bea931ada88602"
+  },
+  {
+   "bytes": 743927,
+   "mime": "video/mp4",
+   "name": "47-reviewing-resident-monitoring-changes--16x9.mp4",
+   "sha256": "30676f5e272f2b9c203cce013f626d5fe972cf6e0386f0e642ab82dd7728f710"
+  },
+  {
+   "bytes": 707629,
+   "mime": "video/mp4",
+   "name": "47-reviewing-resident-monitoring-changes--9x16.mp4",
+   "sha256": "1c5d7d05532ff936c960cf71675905d3197efd880694e1d67a72cffc5f8bcd12"
+  },
+  {
+   "bytes": 593700,
+   "mime": "image/png",
+   "name": "47-reviewing-resident-monitoring-changes--thumbnail-16x9.png",
+   "sha256": "3ab0c6f5ec82a5020f15f1637ffde0e714130ad9670ad66301811857135e74d4"
+  },
+  {
+   "bytes": 584571,
+   "mime": "image/png",
+   "name": "47-reviewing-resident-monitoring-changes--thumbnail-9x16.png",
+   "sha256": "66f8a8b5c7825736418c63cafafc2311731c349fdd8683de9fa1ab958aa5b235"
+  },
+  {
+   "bytes": 746656,
+   "mime": "video/mp4",
+   "name": "48-from-motor-vibration-to-a--16x9.mp4",
+   "sha256": "a88038f71a4e2e89fef2e136f82dd1cd1fc634bf2e7d12def674dee03f511bb4"
+  },
+  {
+   "bytes": 717720,
+   "mime": "video/mp4",
+   "name": "48-from-motor-vibration-to-a--9x16.mp4",
+   "sha256": "18dfd686a2ffa718168107c0206cdd208880c2e124bd53fff559f7ea51641e67"
+  },
+  {
+   "bytes": 607161,
+   "mime": "image/png",
+   "name": "48-from-motor-vibration-to-a--thumbnail-16x9.png",
+   "sha256": "06e23c6a2015ff733d459469fb30a72f9db3470db5af36b3515f97d43cbfa8cf"
+  },
+  {
+   "bytes": 607901,
+   "mime": "image/png",
+   "name": "48-from-motor-vibration-to-a--thumbnail-9x16.png",
+   "sha256": "083105366296caca3027c3048f2ccaa646e02ae758e06b63838cf8ca6057da37"
+  }
+ ]
+}
