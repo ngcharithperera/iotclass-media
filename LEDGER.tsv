@@ -1,0 +1,23 @@
+# LEDGER.tsv for iotclass-media: every tracked path, first matching glob wins.
+# Check: python3 agent-garage/scripts/repo_ledger.py scan --git . --ref main --repo iotclass-media --check
+# kinds: code, content, media, config, test, docs, generated, data, vendor, archive
+glob	kind	purpose	source_or_owner	keep_rule
+releases/*.json	data	manifests of published Release assets (audio sets, social-ready videos): tag, file, sha256	iotclass-media	keep; one per Release
+social-videos/READY-TO-POST-2026-11/	content	posting pack for the 2026-11 social batch: per-video UPLOAD.md, captions.srt, checksums, checklist	iotclass-media	keep until every video is posted; MP4s are on the Release
+social-videos/*/*/	data	per-video render records: UPLOAD.md, captions .srt, timeline/social/upload/render-report JSON, frames-manifest.tsv (MP4s are Release assets)	built by the social-video pipeline	keep: small text records needed to re-render or re-post; never commit MP4s here
+social-videos/*.tsv	data	batch manifests, change and failure lists per render round (v1-v4.1)	social-video pipeline	keep: audit trail of each render round
+social-videos/*.json	data	verification reports per render round	social-video pipeline	keep
+social-videos/*.md	docs	upload runbook and fix notes	iotclass-media	keep
+social-videos/*/*.md	docs	per-topic notes	iotclass-media	keep
+social-videos/*/*.tsv	data	per-topic manifests	social-video pipeline	keep
+social-videos/*/*.json	data	per-topic records	social-video pipeline	keep
+/LICENSES.md	docs	licences and attributions for published media	iotclass-media	keep
+/README.md	docs	what this repo is and how it fits the IoT Class ecosystem	repo owner	keep; update when the layout changes
+/AGENTS.md	docs	rules for agents and contributors working here	repo owner	keep
+/CLAUDE.md	docs	Claude Code entry point; points at AGENTS.md	repo owner	keep as a pointer, never a second copy of AGENTS.md
+/AGENTS-NO-LFS-NO-ACTIONS.md	docs	IoT Class rule: no Git LFS, no GitHub Actions	project-iotclass-org standard	keep; same text in every IoT Class repo
+/LEDGER.tsv	config	this ledger: every tracked path, its kind and keep rule	repo owner	keep; `repo_ledger.py scan --check` must exit 0
+/docs/README.md	docs	docs index (DOCS-STANDARD)	repo owner	keep
+/.gitignore	config	ignore build output, caches and local state	repo owner	keep
+/.gitattributes	config	line-ending and diff attributes	repo owner	keep
+/LICENSE	docs	licence	repo owner	keep
